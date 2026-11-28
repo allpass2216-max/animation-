@@ -2,10 +2,30 @@
 // neighbours laugh; at 2 AM the river embankment breaks; at dawn the village is on its roofs and Chhotu is safe on the tree.
 // Only Babulal had believed the radio warning. Every cue frame comes from ./words.json. Never hard-code times.
 import React from "react";
-import { AbsoluteFill, Audio, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
+import {
+  AbsoluteFill,
+  Audio,
+  interpolate,
+  Sequence,
+  staticFile,
+  useCurrentFrame,
+} from "remotion";
 import { Character, Cue, Expr, PoseName } from "../../lib/Character";
-import { Camera, Chip, Grain, makeCue, Vignette, WordsFile } from "../../lib/reel";
-import { KaraokeCaptions, Pill, ProfileCard, QuestionBanner } from "../../lib/style2";
+import {
+  Camera,
+  Chip,
+  Grain,
+  makeCue,
+  Vignette,
+  WordsFile,
+} from "../../lib/reel";
+import {
+  KaraokeCaptions,
+  Pill,
+  ProfileCard,
+  QuestionBanner,
+} from "../../lib/style2";
+import { CutOut, PaperDefs, PaperFibre } from "../../lib/paper";
 import wordsData from "./words.json";
 import {
   BigRadio,
@@ -20,11 +40,12 @@ import {
   RoofTop,
   StormSky,
   Umbrella,
-} from "./world";
+} from "./paperWorld"; // layered PAPER CUT-OUT look (user picked the PaperTest style); ./world.tsx = the flat v2 look
 
 const data = wordsData as unknown as WordsFile;
 const cue = makeCue(data);
-export const BAADHBAAP_DURATION = data.words[data.words.length - 1].endFrame + 60; // ends 2 s after the voice
+export const BAADHBAAP_DURATION =
+  data.words[data.words.length - 1].endFrame + 60; // ends 2 s after the voice
 
 const F = {
   toofani: cue(2, "toofani"),
@@ -76,25 +97,60 @@ type Act = {
   sweat?: Cue<boolean>[];
   look?: Cue<number>[];
 };
-const mk = (base: object) => (p: Act) => <Character {...base} {...p} />;
-const Babulal = mk({ skin: "#8D5A3B", shirt: "#f1f3f5", pants: "#c5a572", hair: "#1d1420", mustache: true, wrinkles: true, seed: 2 });
-const Chhotu = mk({ skin: "#B97A50", shirt: "#fcc419", pants: "#1c3d7a", hair: "#1d1420", hood: "#f59f00", seed: 6 });
-const Pados1 = mk({ skin: "#C68B59", shirt: "#4dabf7", pants: "#495057", hair: "#2b2118", mustache: true, seed: 9 });
-const Pados2 = mk({ skin: "#D9A066", shirt: "#e64980", pants: "#a61e4d", hair: "#1d1420", longHair: "#1d1420", earrings: true, bindi: true, seed: 4 });
+const mk = (base: object) => (p: Act) => (
+  <CutOut>
+    <Character {...base} {...p} />
+  </CutOut>
+);
+const Babulal = mk({
+  skin: "#8D5A3B",
+  shirt: "#f1f3f5",
+  pants: "#c5a572",
+  hair: "#1d1420",
+  mustache: true,
+  wrinkles: true,
+  seed: 2,
+});
+const Chhotu = mk({
+  skin: "#B97A50",
+  shirt: "#fcc419",
+  pants: "#1c3d7a",
+  hair: "#1d1420",
+  hood: "#f59f00",
+  seed: 6,
+});
+const Pados1 = mk({
+  skin: "#C68B59",
+  shirt: "#4dabf7",
+  pants: "#495057",
+  hair: "#2b2118",
+  mustache: true,
+  seed: 9,
+});
+const Pados2 = mk({
+  skin: "#D9A066",
+  shirt: "#e64980",
+  pants: "#a61e4d",
+  hair: "#1d1420",
+  longHair: "#1d1420",
+  earrings: true,
+  bindi: true,
+  seed: 4,
+});
 
 // Chhotu tied on the branch (screen coords inside the tree scene)
 const BRANCH = { x: 760, y: 760 };
 
 // ---------------- scenes ----------------
-const StormTree: React.FC<{ from: number; to: number; zoom: [number, number]; panY?: [number, number]; showDad?: boolean; dadAct?: Partial<Act>; kidAct?: Partial<Act> }> = ({
-  from,
-  to,
-  zoom,
-  panY = [0, 0],
-  showDad = true,
-  dadAct,
-  kidAct,
-}) => (
+const StormTree: React.FC<{
+  from: number;
+  to: number;
+  zoom: [number, number];
+  panY?: [number, number];
+  showDad?: boolean;
+  dadAct?: Partial<Act>;
+  kidAct?: Partial<Act>;
+}> = ({ from, to, zoom, panY = [0, 0], showDad = true, dadAct, kidAct }) => (
   <Camera from={from} to={to} zoom={zoom} panY={panY}>
     <StormSky />
     <Ground />
@@ -157,7 +213,12 @@ const THUNDER = [6, F.toofani, F.baandh - 4, F.s2 + 40, F.s4 + 20, F.toota];
 
 const speaking = new Float32Array(END + 1);
 for (const l of data.lines)
-  for (let f = Math.max(0, l.startFrame - 3); f <= Math.min(END, l.endFrame + 3); f++) speaking[f] = 1;
+  for (
+    let f = Math.max(0, l.startFrame - 3);
+    f <= Math.min(END, l.endFrame + 3);
+    f++
+  )
+    speaking[f] = 1;
 const musicVol = (f: number) => {
   let s = 0;
   let n = 0;
@@ -168,7 +229,10 @@ const musicVol = (f: number) => {
       n++;
     }
   }
-  const fadeOut = interpolate(f, [END - 20, END], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const fadeOut = interpolate(f, [END - 20, END], [1, 0], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
   return (0.18 - 0.08 * (s / n)) * fadeOut;
 };
 
@@ -178,12 +242,22 @@ export const BaadhBaap: React.FC = () => {
   const night = frame < F.s6;
   return (
     <AbsoluteFill style={{ background: "#000" }}>
+      <PaperDefs />
       {inRange(frame, 0, F.s2) && (
         <StormTree
           from={0}
           to={F.s2}
           zoom={[1.0, 1.08]}
-          dadAct={{ poses: [{ f: 0, v: "hold" }, { f: F.baandh, v: "point" }], exprs: [{ f: 0, v: "worried" }, { f: F.baandh, v: "sad" }] }}
+          dadAct={{
+            poses: [
+              { f: 0, v: "hold" },
+              { f: F.baandh, v: "point" },
+            ],
+            exprs: [
+              { f: 0, v: "worried" },
+              { f: F.baandh, v: "sad" },
+            ],
+          }}
           kidAct={{ exprs: [{ f: 0, v: "wow" }] }}
         />
       )}
@@ -193,8 +267,19 @@ export const BaadhBaap: React.FC = () => {
           to={F.s3}
           zoom={[1.4, 1.55]}
           panY={[300, 330]}
-          dadAct={{ poses: [{ f: 0, v: "hold" }, { f: F.oonchi, v: "point" }] }}
-          kidAct={{ poses: [{ f: 0, v: "hold" }, { f: F.chhotu, v: "wave" }], exprs: [{ f: 0, v: "worried" }] }}
+          dadAct={{
+            poses: [
+              { f: 0, v: "hold" },
+              { f: F.oonchi, v: "point" },
+            ],
+          }}
+          kidAct={{
+            poses: [
+              { f: 0, v: "hold" },
+              { f: F.chhotu, v: "wave" },
+            ],
+            exprs: [{ f: 0, v: "worried" }],
+          }}
         />
       )}
       {inRange(frame, F.s3, F.s4) && (
@@ -202,9 +287,34 @@ export const BaadhBaap: React.FC = () => {
           <StormSky />
           <Ground />
           <NeemTree x={540} s={0.55} />
-          <Pados1 x={260} y={1820} scale={0.85} poses={[{ f: 0, v: "idle" }, { f: F.pagal, v: "point" }]} exprs={[{ f: 0, v: "sly" }, { f: F.hanse, v: "grin" }]} hops={[F.hanse]} />
+          <Pados1
+            x={260}
+            y={1820}
+            scale={0.85}
+            poses={[
+              { f: 0, v: "idle" },
+              { f: F.pagal, v: "point" },
+            ]}
+            exprs={[
+              { f: 0, v: "sly" },
+              { f: F.hanse, v: "grin" },
+            ]}
+            hops={[F.hanse]}
+          />
           <Umbrella x={330} y={980} c="#1c7ed6" />
-          <Pados2 x={820} y={1820} scale={0.85} poses={[{ f: 0, v: "idle" }, { f: F.latka, v: "shrug" }]} exprs={[{ f: 0, v: "grin" }, { f: F.latka, v: "sly" }]} />
+          <Pados2
+            x={820}
+            y={1820}
+            scale={0.85}
+            poses={[
+              { f: 0, v: "idle" },
+              { f: F.latka, v: "shrug" },
+            ]}
+            exprs={[
+              { f: 0, v: "grin" },
+              { f: F.latka, v: "sly" },
+            ]}
+          />
           <Umbrella x={740} y={980} c="#e64980" />
         </Camera>
       )}
@@ -213,16 +323,59 @@ export const BaadhBaap: React.FC = () => {
           <StormSky />
           <Ground />
           <NeemTree x={540} s={1.6} />
-          <Chhotu x={600} y={980} scale={0.62} poses={[{ f: 0, v: "hold" }, { f: F.papa, v: "point" }]} exprs={[{ f: 0, v: "cry" }, { f: F.bab2, v: "worried" }]} look={[{ f: 0, v: 0 }]} />
-          <svg style={{ position: "absolute", left: 0, top: 0 }} width={1080} height={1920}>
-            <path d="M300 990 Q620 960 1100 900 L1100 960 Q640 1030 300 1050 Z" fill="#3b2a1e" stroke="#1b1430" strokeWidth={10} />
+          <Chhotu
+            x={600}
+            y={980}
+            scale={0.62}
+            poses={[
+              { f: 0, v: "hold" },
+              { f: F.papa, v: "point" },
+            ]}
+            exprs={[
+              { f: 0, v: "cry" },
+              { f: F.bab2, v: "worried" },
+            ]}
+            look={[{ f: 0, v: 0 }]}
+          />
+          <svg
+            style={{ position: "absolute", left: 0, top: 0 }}
+            width={1080}
+            height={1920}
+          >
+            <path
+              d="M296 986 Q616 956 1096 896 L1096 956 Q636 1026 296 1046 Z"
+              fill="#7a5c45"
+            />
+            <path
+              d="M300 990 Q620 960 1100 900 L1100 960 Q640 1030 300 1050 Z"
+              fill="#4a3423"
+              filter="url(#paperShadow2)"
+            />
           </svg>
           <Gamchha x={600} y={760} s={0.95} />
-          <Babulal x={200} y={1330} scale={0.42} poses={[{ f: 0, v: "idle" }, { f: F.kas, v: "point" }]} exprs={[{ f: 0, v: "sad" }, { f: F.kas, v: "smile" }]} look={[{ f: 0, v: 1 }]} />
+          <Babulal
+            x={200}
+            y={1330}
+            scale={0.42}
+            poses={[
+              { f: 0, v: "idle" },
+              { f: F.kas, v: "point" },
+            ]}
+            exprs={[
+              { f: 0, v: "sad" },
+              { f: F.kas, v: "smile" },
+            ]}
+            look={[{ f: 0, v: 1 }]}
+          />
         </Camera>
       )}
       {inRange(frame, F.s5, F.s6) && (
-        <Camera from={F.s5} to={F.s6} zoom={[1.0, 1.1]} shakeAt={[F.toota, F.paani]}>
+        <Camera
+          from={F.s5}
+          to={F.s6}
+          zoom={[1.0, 1.1]}
+          shakeAt={[F.toota, F.paani]}
+        >
           <StormSky />
           <Ground />
           <NeemTree x={540} s={0.55} />
@@ -236,9 +389,47 @@ export const BaadhBaap: React.FC = () => {
           <FloodWater level={1250} />
           <RoofTop x={150} y={1280} />
           <RoofTop x={960} y={1300} />
-          <Character skin="#C68B59" shirt="#4dabf7" pants="#495057" hair="#2b2118" x={150} y={1170} scale={0.24} poses={[{ f: 0, v: "wave" }]} exprs={[{ f: 0, v: "worried" }]} />
-          <Character skin="#D9A066" shirt="#e64980" pants="#a61e4d" hair="#1d1420" longHair="#1d1420" x={960} y={1190} scale={0.24} poses={[{ f: 0, v: "shrug" }]} exprs={[{ f: 0, v: "shock" }]} />
-          <Chhotu x={BRANCH.x} y={BRANCH.y} scale={0.3} poses={[{ f: 0, v: "hold" }, { f: F.sahi, v: "wave" }]} exprs={[{ f: 0, v: "wow" }, { f: F.sahi, v: "grin" }]} hops={[F.sahi]} />
+          <CutOut>
+            <Character
+              skin="#C68B59"
+              shirt="#4dabf7"
+              pants="#495057"
+              hair="#2b2118"
+              x={150}
+              y={1170}
+              scale={0.24}
+              poses={[{ f: 0, v: "wave" }]}
+              exprs={[{ f: 0, v: "worried" }]}
+            />
+          </CutOut>
+          <CutOut>
+            <Character
+              skin="#D9A066"
+              shirt="#e64980"
+              pants="#a61e4d"
+              hair="#1d1420"
+              longHair="#1d1420"
+              x={960}
+              y={1190}
+              scale={0.24}
+              poses={[{ f: 0, v: "shrug" }]}
+              exprs={[{ f: 0, v: "shock" }]}
+            />
+          </CutOut>
+          <Chhotu
+            x={BRANCH.x}
+            y={BRANCH.y}
+            scale={0.3}
+            poses={[
+              { f: 0, v: "hold" },
+              { f: F.sahi, v: "wave" },
+            ]}
+            exprs={[
+              { f: 0, v: "wow" },
+              { f: F.sahi, v: "grin" },
+            ]}
+            hops={[F.sahi]}
+          />
           <Gamchha x={BRANCH.x} y={BRANCH.y - 130} s={0.45} />
         </Camera>
       )}
@@ -247,40 +438,173 @@ export const BaadhBaap: React.FC = () => {
           <StormSky />
           <Ground />
           <BigRadio x={540} y={760} />
-          <Pados1 x={230} y={1840} scale={0.7} poses={[{ f: 0, v: "shrug" }]} exprs={[{ f: 0, v: "sly" }]} />
-          <Babulal x={790} y={1840} scale={0.75} poses={[{ f: 0, v: "think" }, { f: F.maani, v: "point" }]} exprs={[{ f: 0, v: "think" }, { f: F.maani, v: "worried" }]} look={[{ f: 0, v: -1 }]} />
+          <Pados1
+            x={230}
+            y={1840}
+            scale={0.7}
+            poses={[{ f: 0, v: "shrug" }]}
+            exprs={[{ f: 0, v: "sly" }]}
+          />
+          <Babulal
+            x={790}
+            y={1840}
+            scale={0.75}
+            poses={[
+              { f: 0, v: "think" },
+              { f: F.maani, v: "point" },
+            ]}
+            exprs={[
+              { f: 0, v: "think" },
+              { f: F.maani, v: "worried" },
+            ]}
+            look={[{ f: 0, v: -1 }]}
+          />
         </Camera>
       )}
       {frame >= F.s8 && (
         <Camera from={F.s8} to={END} zoom={[1.0, 1.06]}>
           <StormSky sunrise />
           <NeemTree x={540} s={0.7} night={false} />
-          <Babulal x={380} y={1640} scale={0.75} poses={[{ f: 0, v: "present" }, { f: F.pyaar, v: "cheer" }, { f: F.follow, v: "wave" }]} exprs={[{ f: 0, v: "smile" }, { f: F.pyaar, v: "grin" }]} />
-          <Chhotu x={720} y={1640} scale={0.5} poses={[{ f: 0, v: "cheer" }]} exprs={[{ f: 0, v: "grin" }]} hops={[F.pyaar]} />
+          <Babulal
+            x={380}
+            y={1640}
+            scale={0.75}
+            poses={[
+              { f: 0, v: "present" },
+              { f: F.pyaar, v: "cheer" },
+              { f: F.follow, v: "wave" },
+            ]}
+            exprs={[
+              { f: 0, v: "smile" },
+              { f: F.pyaar, v: "grin" },
+            ]}
+          />
+          <Chhotu
+            x={720}
+            y={1640}
+            scale={0.5}
+            poses={[{ f: 0, v: "cheer" }]}
+            exprs={[{ f: 0, v: "grin" }]}
+            hops={[F.pyaar]}
+          />
         </Camera>
       )}
 
       {night && <Rain amount={frame >= F.s7 ? 0.5 : 1} />}
       {night && <Lightning at={THUNDER} />}
       <Vignette />
+      <PaperFibre />
 
       {/* HOUSE STYLE v2 UI */}
-      <QuestionBanner l1="AADHI RAAT," l2="BETA PED SE BANDHA?" at={0} until={F.s2} y={150} />
+      <QuestionBanner
+        l1="AADHI RAAT,"
+        l2="BETA PED SE BANDHA?"
+        at={0}
+        until={F.s2}
+        y={150}
+      />
       <Pill text="BABULAL" at={F.babulal} until={F.s3} bg="#e8590c" />
       <Pill text="CHHOTU" at={F.chhotu} until={F.s3} y={190} bg="#f59f00" />
-      <Chip text="SABSE OONCHI DAAL" at={F.oonchi} until={F.s3} y={330} size={70} />
+      <Chip
+        text="SABSE OONCHI DAAL"
+        at={F.oonchi}
+        until={F.s3}
+        y={330}
+        size={70}
+      />
       <Pill text="PADOSI" at={F.s3} until={F.s4} bg="#1c7ed6" />
-      <Chip text="PAGAL HO GAYA!" at={F.pagal} until={F.s4} y={330} size={90} color="#ff8787" slam />
-      <Chip text="CHHOTU RO PADA" at={F.roya} until={F.kas} y={260} size={80} color="#fff" />
-      <Chip text="KAS KE PAKDE RAHO" at={F.kas} until={F.s5} y={260} size={74} color="#fff" bg="#e8590c" />
-      <Chip text="RAAT 2 BAJE" at={F.s5} until={F.bandh} y={330} size={96} color="#fff" />
-      <Chip text="BANDH TOOTA!" at={F.bandh} until={F.s6} y={330} size={110} color="#74c0fc" slam />
-      <Chip text="GAON CHHATON PAR" at={F.chhaton} until={F.sahi} y={330} size={80} />
-      <Chip text="CHHOTU SAFE" at={F.sahi} until={F.s7} y={330} size={100} color="#8ce99a" slam />
-      <Chip text="CHETAVANI SAB NE SUNI" at={F.chetavani} until={F.maani} y={330} size={64} color="#fff" />
-      <Chip text="MAANI SIRF EK NE" at={F.maani} until={F.s8} x={540} y={330} size={76} slam />
-      <Chip text="SAKHTI = PYAAR" at={F.kathor} until={F.s9} y={330} size={100} color="#fff" bg="#c92a2a" />
-      <Chip text="JALDI MAT PARKHO" at={F.parkhna} until={F.follow} y={330} size={90} />
+      <Chip
+        text="PAGAL HO GAYA!"
+        at={F.pagal}
+        until={F.s4}
+        y={330}
+        size={90}
+        color="#ff8787"
+        slam
+      />
+      <Chip
+        text="CHHOTU RO PADA"
+        at={F.roya}
+        until={F.kas}
+        y={260}
+        size={80}
+        color="#fff"
+      />
+      <Chip
+        text="KAS KE PAKDE RAHO"
+        at={F.kas}
+        until={F.s5}
+        y={260}
+        size={74}
+        color="#fff"
+        bg="#e8590c"
+      />
+      <Chip
+        text="RAAT 2 BAJE"
+        at={F.s5}
+        until={F.bandh}
+        y={330}
+        size={96}
+        color="#fff"
+      />
+      <Chip
+        text="BANDH TOOTA!"
+        at={F.bandh}
+        until={F.s6}
+        y={330}
+        size={110}
+        color="#74c0fc"
+        slam
+      />
+      <Chip
+        text="GAON CHHATON PAR"
+        at={F.chhaton}
+        until={F.sahi}
+        y={330}
+        size={80}
+      />
+      <Chip
+        text="CHHOTU SAFE"
+        at={F.sahi}
+        until={F.s7}
+        y={330}
+        size={100}
+        color="#8ce99a"
+        slam
+      />
+      <Chip
+        text="CHETAVANI SAB NE SUNI"
+        at={F.chetavani}
+        until={F.maani}
+        y={330}
+        size={64}
+        color="#fff"
+      />
+      <Chip
+        text="MAANI SIRF EK NE"
+        at={F.maani}
+        until={F.s8}
+        x={540}
+        y={330}
+        size={76}
+        slam
+      />
+      <Chip
+        text="SAKHTI = PYAAR"
+        at={F.kathor}
+        until={F.s9}
+        y={330}
+        size={100}
+        color="#fff"
+        bg="#c92a2a"
+      />
+      <Chip
+        text="JALDI MAT PARKHO"
+        at={F.parkhna}
+        until={F.follow}
+        y={330}
+        size={90}
+      />
       <ProfileCard at={F.follow} tapAt={F.handle} y={240} />
       <KaraokeCaptions data={data} />
 

@@ -1,0 +1,266 @@
+// BaadhBaap world in the layered PAPER CUT-OUT style (user picked the PaperTest look). Same component names and props as
+// ./world.tsx so the scenes don't change; every shape is a paper Sheet (thickness sliver + soft shadow).
+import React from "react";
+import { AbsoluteFill, interpolate, random, useCurrentFrame } from "remotion";
+import { circle, cloudPath, hillPath, PaperLayer, rect, Rings, Sheet, starPath } from "../../lib/paper";
+import { H, W } from "../../lib/reel";
+
+/** Sky sheets: night (moon peeking through clouds), grey dawn, or sunrise (concentric sun). */
+export const StormSky: React.FC<{ dawn?: boolean; sunrise?: boolean }> = ({ dawn, sunrise }) => {
+  const frame = useCurrentFrame();
+  const pal = sunrise
+    ? ["#f7b267", "#f9c784", "#fcdca5", "#e8a96a"]
+    : dawn
+      ? ["#7d8cb3", "#97a3c4", "#b3b6cf", "#6f6a85"]
+      : ["#131d45", "#1d2b5c", "#26386f", "#0f1636"];
+  return (
+    <>
+      <AbsoluteFill style={{ background: pal[0] }} />
+      <PaperLayer>
+        <Sheet d={`M0 640 Q540 580 ${W} 660 L${W} ${H} L0 ${H} Z`} fill={pal[1]} depth={2} />
+        <Sheet d={`M0 880 Q540 830 ${W} 900 L${W} ${H} L0 ${H} Z`} fill={pal[2]} depth={2} />
+        {sunrise && <Rings x={760} y={760} rings={[[190, "#fbd38d"], [150, "#fde2a7"], [112, "#fff0c2"], [76, "#fff8dc"]]} />}
+        {!sunrise && !dawn && (
+          <>
+            <Rings x={800} y={330} rings={[[170, "#2a3c78"], [130, "#e9dcb0"], [96, "#f3e8c4"], [64, "#faf3dc"]]} />
+            {Array.from({ length: 14 }).map((_, i) => {
+              const sx = random(`bs${i}`) * W;
+              const sy = 70 + random(`bsy${i}`) * 520;
+              if (Math.hypot(sx - 800, sy - 330) < 200) return null;
+              return (
+                <g key={i} transform={`translate(${sx} ${sy})`} opacity={0.6 + 0.3 * Math.sin(frame / 12 + i)}>
+                  <path d={starPath(9 + (i % 3) * 3)} fill="#0a0f26" transform="translate(2 3)" />
+                  <path d={starPath(9 + (i % 3) * 3)} fill="#f6ecc4" />
+                </g>
+              );
+            })}
+          </>
+        )}
+        {/* storm clouds: heavy paper sheets drifting */}
+        {[
+          [120, 230, 360],
+          [620, 170, 420],
+          [380, 420, 300],
+          [930, 470, 280],
+        ].map(([x, y, w], i) => (
+          <Sheet
+            key={i}
+            d={cloudPath(w)}
+            fill={sunrise ? "#fde7c4" : dawn ? "#a5a9c4" : i % 2 ? "#2b3768" : "#33417a"}
+            depth={2}
+            transform={`translate(${((x + frame * (0.3 + i * 0.08) + 300) % (W + 600)) - 300} ${y})`}
+          />
+        ))}
+        {/* far village huts as small sheets */}
+        {[70, 260, 820, 1000].map((x, i) => (
+          <g key={i} transform={`translate(${x} 1060)`}>
+            <Sheet d={rect(-70, -90, 140, 90)} fill={sunrise ? "#c98a55" : dawn ? "#6e6377" : "#1a2147"} depth={1} />
+            <Sheet d="M-92 -88 L0 -160 L92 -88 Z" fill={sunrise ? "#9b6b36" : dawn ? "#5a5068" : "#141a3a"} depth={1} />
+            {!dawn && !sunrise && <Sheet d={rect(-16, -62, 30, 28)} fill="#f2c46a" depth={1} />}
+          </g>
+        ))}
+      </PaperLayer>
+    </>
+  );
+};
+
+/** Muddy ground: two wavy sheets. */
+export const Ground: React.FC<{ night?: boolean }> = ({ night = true }) => (
+  <PaperLayer>
+    <Sheet d={hillPath(1070, 26, 210, 1)} fill={night ? "#2c3550" : "#7a5c3c"} depth={2} />
+    <Sheet d={hillPath(1330, 30, 180, 3)} fill={night ? "#363f5c" : "#8b6a45"} depth={3} />
+  </PaperLayer>
+);
+
+/** The neem tree: trunk + branch sheets, layered scalloped canopy sheets, a paper radio on a nail. */
+export const NeemTree: React.FC<{ x?: number; s?: number; radioGlow?: boolean; night?: boolean }> = ({ x = 540, s = 1, radioGlow, night = true }) => {
+  const frame = useCurrentFrame();
+  const sway = Math.sin(frame / 9) * (night ? 3 : 1);
+  const leaf = night ? ["#1f4a33", "#28603f", "#327349"] : ["#3f8f4f", "#4ea35c", "#62b56c"];
+  const trunk = night ? "#4a3423" : "#7a5230";
+  return (
+    <PaperLayer>
+      <g transform={`translate(${x} 1720) scale(${s}) translate(${-540} -1720)`}>
+        <Sheet d="M480 1720 Q500 1200 520 700 L580 700 Q600 1200 640 1720 Z" fill={trunk} depth={2} />
+        <g transform={`rotate(${sway} 560 760)`}>
+          <Sheet d="M560 790 Q700 760 880 720 L884 752 Q720 800 570 830 Z" fill={trunk} depth={2} />
+          {[
+            [380, 600, 170, 0],
+            [720, 590, 190, 1],
+            [860, 680, 120, 2],
+            [540, 520, 240, 1],
+            [560, 380, 170, 2],
+          ].map(([cx, cy, r, c], i) => (
+            <Sheet key={i} d={circle(cx, cy, r)} fill={leaf[c]} depth={2} />
+          ))}
+          {/* scalloped leaf edges on the front sheet */}
+          {Array.from({ length: 7 }).map((_, i) => (
+            <Sheet key={`e${i}`} d={circle(420 + i * 60, 700 + (i % 2) * 18, 40)} fill={leaf[2]} depth={1} />
+          ))}
+        </g>
+        {/* radio */}
+        <g transform="translate(470 1040)">
+          <Sheet d={rect(-30, -24, 120, 78)} fill="#9c6b45" depth={1} />
+          <Sheet d={circle(6, 16, 20)} fill="#3a3f4a" depth={1} />
+          <Sheet d={rect(40, 0, 40, 16)} fill={radioGlow ? "#f8d46a" : "#5a606b"} depth={1} />
+          {radioGlow && <circle cx={60} cy={8} r={30} fill="#f8d46a" opacity={0.25 + 0.15 * Math.sin(frame / 3)} />}
+        </g>
+      </g>
+    </PaperLayer>
+  );
+};
+
+export const Ladder: React.FC<{ x: number; top: number; bottom: number }> = ({ x, top, bottom }) => (
+  <PaperLayer>
+    <Sheet d={`M${x - 46} ${bottom} L${x + 14} ${top} L${x + 26} ${top} L${x - 34} ${bottom} Z`} fill="#b06a3b" depth={1} />
+    <Sheet d={`M${x + 34} ${bottom} L${x + 84} ${top} L${x + 96} ${top} L${x + 46} ${bottom} Z`} fill="#b06a3b" depth={1} />
+    {Array.from({ length: 9 }).map((_, i) => {
+      const t = (i + 0.5) / 9;
+      const y = bottom + (top - bottom) * t;
+      return <Sheet key={i} d={rect(x - 40 + 60 * t, y - 5, 80 - 10 * t, 10)} fill="#c27a47" depth={1} />;
+    })}
+  </PaperLayer>
+);
+
+/** Red gamchha tying the boy to the branch: a curved red paper strip with a knot tail. */
+export const Gamchha: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+  <PaperLayer>
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      <Sheet d="M-135 -22 Q0 30 135 -22 L135 4 Q0 56 -135 4 Z" fill="#d9363e" depth={1.5} />
+      <Sheet d="M120 -6 L166 56 L140 64 L108 6 Z" fill="#c22b33" depth={1} />
+      {[-90, -30, 30, 90].map((cx) => (
+        <rect key={cx} x={cx - 3} y={-2 + Math.abs(cx) * 0.08} width={6} height={20} fill="#f7c9cc" opacity={0.8} />
+      ))}
+    </g>
+  </PaperLayer>
+);
+
+/** Rain: thin pale paper strips falling. */
+export const Rain: React.FC<{ amount?: number }> = ({ amount = 1 }) => {
+  const frame = useCurrentFrame();
+  return (
+    <PaperLayer>
+      {Array.from({ length: Math.round(60 * amount) }).map((_, i) => {
+        const x0 = random(`prx${i}`) * (W + 200) - 100;
+        const sp = 34 + random(`prs${i}`) * 24;
+        const y = ((random(`pry${i}`) * H + frame * sp) % (H + 200)) - 100;
+        return (
+          <g key={i} transform={`translate(${x0 - (y / H) * 50} ${y}) rotate(14)`}>
+            <rect x={2} y={4} width={7} height={44} rx={3} fill="#0a0f26" opacity={0.25} />
+            <rect x={0} y={0} width={7} height={44} rx={3} fill="#bcd0f5" opacity={0.85} />
+          </g>
+        );
+      })}
+    </PaperLayer>
+  );
+};
+
+/** Lightning: a yellow paper bolt + a soft flash. */
+export const Lightning: React.FC<{ at: number[] }> = ({ at }) => {
+  const frame = useCurrentFrame();
+  const hit = at.find((f) => frame >= f && frame < f + 8);
+  if (hit === undefined) return null;
+  const t = frame - hit;
+  const k = t < 2 ? 1 : 1 - (t - 2) / 6;
+  const bx = 200 + random(`plb${hit}`) * 680;
+  return (
+    <>
+      <AbsoluteFill style={{ background: "#fff6d6", opacity: 0.4 * k, mixBlendMode: "screen" }} />
+      <PaperLayer>
+        <Sheet d={`M${bx} 0 L${bx + 40} 0 L${bx - 4} 200 L${bx + 50} 200 L${bx - 60} 480 L${bx - 14} 250 L${bx - 60} 250 Z`} fill="#f9d64f" depth={2} opacity={k} />
+      </PaperLayer>
+    </>
+  );
+};
+
+/** Paper umbrella: scalloped canopy sheet + handle strip. */
+export const Umbrella: React.FC<{ x: number; y: number; c: string; s?: number }> = ({ x, y, c, s = 1 }) => {
+  const frame = useCurrentFrame();
+  return (
+    <PaperLayer>
+      <g transform={`translate(${x} ${y}) scale(${s}) rotate(${Math.sin(frame / 8 + x) * 4})`}>
+        <Sheet d={rect(-5, 0, 10, 220)} fill="#5a4636" depth={1} />
+        <Sheet d="M-200 0 Q0 -170 200 0 Q150 -24 100 0 Q50 -24 0 0 Q-50 -24 -100 0 Q-150 -24 -200 0 Z" fill={c} depth={2} />
+      </g>
+    </PaperLayer>
+  );
+};
+
+const wave = (top: number, frame: number, k: number, amp = 18) => {
+  let d = `M-100 ${H + 50} L-100 ${top}`;
+  for (let x = -100; x <= W + 100; x += 40) d += ` Q${x + 20} ${top - amp + Math.sin(frame / 4 + x / 90 + k) * 8} ${x + 40} ${top}`;
+  return `${d} L${W + 100} ${H + 50} Z`;
+};
+
+/** Flood: three scalloped wave sheets rush in from the left, then rise to `level`. */
+export const FloodWave: React.FC<{ at: number; level: number }> = ({ at, level }) => {
+  const frame = useCurrentFrame();
+  const t = frame - at;
+  if (t < 0) return null;
+  const front = interpolate(t, [0, 14], [-300, W + 200], { extrapolateRight: "clamp" });
+  const top = interpolate(t, [0, 40], [1500, level], { extrapolateRight: "clamp" });
+  return (
+    <PaperLayer>
+      <clipPath id="paperFloodClip">
+        <rect x={-100} y={0} width={front + 100} height={H} />
+      </clipPath>
+      <g clipPath="url(#paperFloodClip)">
+        <Sheet d={wave(top, frame, 0)} fill="#33508f" depth={2} />
+        <Sheet d={wave(top + 90, frame, 2)} fill="#4466a8" depth={2} />
+        <Sheet d={wave(top + 200, frame, 4)} fill="#5a7fc0" depth={3} />
+      </g>
+    </PaperLayer>
+  );
+};
+
+/** Still flood water (morning): three calm wave sheets. */
+export const FloodWater: React.FC<{ level: number }> = ({ level }) => {
+  const frame = useCurrentFrame();
+  return (
+    <PaperLayer>
+      <Sheet d={wave(level, frame / 3, 0, 10)} fill="#6680b6" depth={2} />
+      <Sheet d={wave(level + 140, frame / 3, 2, 10)} fill="#7891c4" depth={2} />
+      <Sheet d={wave(level + 320, frame / 3, 4, 10)} fill="#8aa2d0" depth={3} />
+    </PaperLayer>
+  );
+};
+
+/** Hut roof sticking out of the water. */
+export const RoofTop: React.FC<{ x: number; y: number; w?: number }> = ({ x, y, w = 260 }) => (
+  <PaperLayer>
+    <Sheet d={rect(x - w / 2 + 10, y, w - 20, 50)} fill="#b07d4f" depth={1} />
+    <Sheet d={`M${x - w / 2} ${y + 4} L${x} ${y - w * 0.45} L${x + w / 2} ${y + 4} Z`} fill="#8e6a33" depth={2} />
+  </PaperLayer>
+);
+
+/** Big paper radio with concentric arc sheets for the sound. */
+export const BigRadio: React.FC<{ x: number; y: number }> = ({ x, y }) => {
+  const frame = useCurrentFrame();
+  return (
+    <PaperLayer>
+      <g transform={`translate(${x} ${y}) rotate(${Math.sin(frame / 12) * 2})`}>
+        {[0, 1, 2].map((i) => {
+          const r = 200 + i * 50;
+          const on = (Math.floor(frame / 6) + i) % 3 === 0;
+          return (
+            <Sheet
+              key={i}
+              d={`M${r * 0.85} ${-r * 0.5} Q${r * 1.1} 0 ${r * 0.85} ${r * 0.5} L${r * 0.85 - 18} ${r * 0.5 - 4} Q${r * 1.1 - 22} 0 ${r * 0.85 - 18} ${-r * 0.5 + 4} Z`}
+              fill="#f8d46a"
+              depth={1}
+              opacity={on ? 1 : 0.35}
+            />
+          );
+        })}
+        <Sheet d="M-120 -130 L-40 -232 L-30 -224 L-108 -126 Z" fill="#555b66" depth={1} />
+        <Sheet d={rect(-200, -130, 400, 260)} fill="#9c6b45" depth={3} />
+        <Sheet d={circle(-80, 10, 80)} fill="#3a3f4a" depth={2} />
+        <Sheet d={circle(-80, 10, 50)} fill="#4a505c" depth={1} />
+        <Sheet d={rect(40, -60, 130, 50)} fill="#f8d46a" depth={1} />
+        <rect x={60 + (frame % 60)} y={-56} width={4} height={42} fill="#c92a2a" />
+        <Sheet d={circle(80, 60, 24)} fill="#c9ced6" depth={1} />
+        <Sheet d={circle(140, 60, 24)} fill="#c9ced6" depth={1} />
+      </g>
+    </PaperLayer>
+  );
+};
