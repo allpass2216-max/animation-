@@ -141,6 +141,10 @@
   story). Waiting for voice/karzshaadi.mp3. LESSON genre (no puzzle). Verma ji (Kanpur) takes an ₹8 lakh loan for an 800-guest
   wedding; 14% for 5 years = EMI ~₹18,600, ~₹11.2 lakh repaid; no guest pays an EMI. SEEKH: celebrate within your savings,
   never take a loan for show. HOUSE STYLE v2. Handle @rehanfact.
+- `GintiDuniya` (src/videos/GintiDuniya): SCRIPT ONLY (2026-11-28), ref refs/ref17.mp4 ("ginti jisme sansaar samaa jaye").
+  Waiting for voice/gintiduniya.mp3. LESSON genre. Lucknow school quiz, toppers freeze, canteen's Ramu kaka counts 1-10
+  (suraj, paksh, lok, ved, tatva, ritu, sur, pahar, grah, dishayein). SEEKH: respect and learn from life experience, not only
+  degrees. HOUSE STYLE v2. Handle @rehanfact.
 - `OyoSecret` (src/videos/OyoSecret): FINAL DONE (2026-11-17). out/oyosecret_final.mp4: 36.1 s, -14.0 LUFS, TP -2.7 dBTP,
   watermark @rehanfact (public/watermark.png now = @rehanfact). Caption + pinned comment in post.md. Part 2: answer A.
   TOON experiment (round heads, stick limbs; composition `OyoSecretToon`, src/lib/ToonCharacter.tsx, src/lib/atmosphere.tsx,
