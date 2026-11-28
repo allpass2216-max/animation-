@@ -155,7 +155,10 @@
   v2 (user: "mere script mein ye wala banao" = the PaperTest look): world swapped to ./paperWorld.tsx (same components, every
   shape a paper Sheet: thickness sliver + soft shadow; concentric moon/sun, punched stars, cloud sheets, wave sheets, paper rain
   strips, paper bolt). Shared kit src/lib/paper.tsx (PaperDefs once per frame, Sheet, Rings, CutOut, PaperFibre). Characters
-  are the usual rig wrapped in CutOut (lift shadow + light edge); ./world.tsx kept as the flat v2 look. User worried v1 copied refs/ref19.mp4
+  are the usual rig wrapped in CutOut (lift shadow + light edge); ./world.tsx kept as the flat v2 look.
+  v3 (user fix): night (storm) from the start until Chhotu is saved; on "sahi salamat" the grey dawn cross-fades into a bright
+  colourful day (StormSky `day`: blue sky, paper sun, white clouds, paper rainbow, colourful huts) which stays to the end
+  (radio scene and ending too). User worried v1 copied refs/ref19.mp4
   (well + bandits) too closely, so v2 keeps only the general idea and changes the rest: Bihar monsoon, Babulal ties son Chhotu
   to the top of a neem tree, neighbours laugh, the river embankment breaks at 2 AM, Chhotu is safe; only Babulal believed the
   radio warning. NO PUZZLE (emotional story). Meaning: a parent's harsh-looking decision can be the deepest love. HOUSE STYLE v2.

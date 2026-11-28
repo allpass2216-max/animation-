@@ -384,7 +384,17 @@ export const BaadhBaap: React.FC = () => {
       )}
       {inRange(frame, F.s6, F.s7) && (
         <Camera from={F.s6} to={F.s7} zoom={[1.0, 1.06]}>
-          <StormSky dawn />
+          <StormSky day />
+          <AbsoluteFill
+            style={{
+              opacity: interpolate(frame, [F.sahi - 6, F.sahi + 8], [1, 0], {
+                extrapolateLeft: "clamp",
+                extrapolateRight: "clamp",
+              }),
+            }}
+          >
+            <StormSky dawn />
+          </AbsoluteFill>
           <NeemTree x={540} s={1} night={false} />
           <FloodWater level={1250} />
           <RoofTop x={150} y={1280} />
@@ -435,8 +445,8 @@ export const BaadhBaap: React.FC = () => {
       )}
       {inRange(frame, F.s7, F.s8) && (
         <Camera from={F.s7} to={F.s8} zoom={[1.0, 1.06]}>
-          <StormSky />
-          <Ground />
+          <StormSky day />
+          <Ground night={false} />
           <BigRadio x={540} y={760} />
           <Pados1
             x={230}
@@ -463,7 +473,7 @@ export const BaadhBaap: React.FC = () => {
       )}
       {frame >= F.s8 && (
         <Camera from={F.s8} to={END} zoom={[1.0, 1.06]}>
-          <StormSky sunrise />
+          <StormSky day />
           <NeemTree x={540} s={0.7} night={false} />
           <Babulal
             x={380}
