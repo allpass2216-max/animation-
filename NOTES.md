@@ -155,7 +155,7 @@
   (2) angry Papa pushes crying Chhotu out of the paper hut (PaperHut) towards the tree, hand on his shoulder, (3) close-up of
   Papa's paper hands yanking the red gamchha tight on the branch (HandsTie, 3 yanks + shake), (4) wide: Chhotu tied high,
   Papa on the ladder, (5) Papa walks away into the rain, Chhotu hangs alone. Storm ambience: public/sfx/wind.wav + rain.wav
-  (ffmpeg noise), loud on shot 1, under the voice after. Needs a new final render (~12 min).
+  (ffmpeg noise), loud on shot 1, under the voice after. Re-rendered: out/baadhbaap_final.mp4 is v6 (2026-11-28).
   Recording (Jessica voice) matches script v2; voice 46.4 s -> 36.4 s (video ~38.4 s). Storm night scenes (rain, lightning,
   neem tree + ladder + radio, umbrellas, flood wave) -> dawn flood (roofs, Chhotu safe) -> radio -> sunrise hug + profile card.
   v2 (user: "mere script mein ye wala banao" = the PaperTest look): world swapped to ./paperWorld.tsx (same components, every
