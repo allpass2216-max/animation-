@@ -16,10 +16,10 @@ boy saved. Studied from 1 fps frames (no captions; Whisper blocked). Nothing of 
 
 ## Script with parts (for checking)
 **1 HOOK (0-3 s)**
-1. [dramatically] Aadhi raat, toofani baarish mein, ek baap ne apne bete ko ped se baandh diya.
+1. [dramatically] Aadhi raat, toofani baarish, ek baap ne bete ko ped se baandh diya.
 
 **2 BODY**
-2. Bihar ke gaon mein, Babulal ne Chhotu ko neem ki sabse oonchi daal par gamchhe se baandha.
+2. Bihar ke Babulal ne Chhotu ko neem ki sabse oonchi daal par baandha.
 3. Padosi hanse, pagal ho gaya hai, bachche ko baarish mein latka diya!
 4. Chhotu roya, papa neeche kyun nahi? Babulal bas bola, kas ke pakde rehna.
 
@@ -31,19 +31,19 @@ boy saved. Studied from 1 fps frames (no captions; Whisper blocked). Nothing of 
 7. [softly] Radio par chetavani sab ne suni thi, par maani sirf Babulal ne.
 
 **5 CLIFFHANGER (closing line, no puzzle)**
-8. Kabhi kabhi jo faisla sabse kathor lagta hai, wahi sabse bada pyaar hota hai.
+8. Jo faisla sabse kathor lagta hai, kabhi wahi sabse bada pyaar hota hai.
 9. Maa baap ki sakhti ko jaldi mat parkhna, follow karo @rehanfact!
 
 ## Clean text for ElevenLabs
 ```
-[dramatically] Aadhi raat, toofani baarish mein, ek baap ne apne bete ko ped se baandh diya.
-Bihar ke gaon mein, Babulal ne Chhotu ko neem ki sabse oonchi daal par gamchhe se baandha.
+[dramatically] Aadhi raat, toofani baarish, ek baap ne bete ko ped se baandh diya.
+Bihar ke Babulal ne Chhotu ko neem ki sabse oonchi daal par baandha.
 Padosi hanse, pagal ho gaya hai, bachche ko baarish mein latka diya!
 Chhotu roya, papa neeche kyun nahi? Babulal bas bola, kas ke pakde rehna.
 [whispers] Raat do baje, nadi ka bandh toota, aur paani gharon mein ghus gaya.
 Subah poora gaon chhaton par tha, aur Chhotu ped par, sahi salamat.
 [softly] Radio par chetavani sab ne suni thi, par maani sirf Babulal ne.
-Kabhi kabhi jo faisla sabse kathor lagta hai, wahi sabse bada pyaar hota hai.
+Jo faisla sabse kathor lagta hai, kabhi wahi sabse bada pyaar hota hai.
 Maa baap ki sakhti ko jaldi mat parkhna, follow karo @rehanfact!
 ```
 
