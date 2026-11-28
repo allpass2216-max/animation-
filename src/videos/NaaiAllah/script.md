@@ -4,7 +4,7 @@ Status: SCRIPT ONLY (2026-11-28). Waiting for the user's recording voice/naaiall
 Genre: LESSON / SEEKH reel (story + faith/life lesson). NO puzzle-style ending, NO A-D options.
 User instruction: wherever the reference says God / Bhagwan, use **Allah**. Muslim setting, respectful.
 Voice language: Hinglish (Roman script). Handle: **@rehanfact** (not given in the brief; the user's handle).
-Look: HOUSE STYLE v2 (NOTES.md). Target: 9 lines, 119 words, about 32-35 s after clean_voice (+2 s tail).
+Look: HOUSE STYLE v2 (NOTES.md). Target: 9 lines, 112 words, about 32-35 s after clean_voice (+2 s tail).
 **Visual rule (important):** Allah is NEVER drawn or personified (no figure, face, light-being or idol). Faith is shown only
 through a masjid, a prayer mat, raised hands in dua, a tasbeeh, and Arabic calligraphy of "اللّٰه" as decoration (Amiri font,
 already in src/lib/fonts.ts). On-screen chips stay Roman capitals (CLAUDE.md: no Devanagari; the Arabic is artwork, not a chip).
@@ -30,7 +30,7 @@ dua, effort and trust.
 
 ## 3. SCRIPT WITH LABELS
 **HOOK:**
-1. [curious] Ek naai ne kaha, Allah hote hi nahi, aur customer ne aisa jawab diya ki woh chup ho gaya.
+1. [curious] Ek naai ne kaha, Allah hote hi nahi, customer ke jawab ne use chup kara diya.
 
 **BODY:**
 2. Hyderabad mein Salman, Rafiq bhai ki dukaan par baal katwane baitha.
@@ -38,26 +38,26 @@ dua, effort and trust.
 4. Salman chup raha, paise diye, aur bahar nikal gaya.
 
 **RE-HOOK:**
-5. [curious] Bahar ek faqeer baitha tha, lambe ulajhe baal, badi si daadhi.
+5. [curious] Bahar ek faqeer baitha tha, lambe baal, badi daadhi.
 6. Salman laut ke bola, Rafiq bhai, duniya mein naai hote hi nahi!
 7. Rafiq hanse, main toh yahin hoon, woh mere paas aaya hi nahi.
 
 **LESSON:**
-8. [softly] Salman muskuraya, bas yahi baat hai, jo Allah ki taraf qadam hi nahi badhata, wahi poochta hai madad kahan hai.
+8. [softly] Salman muskuraya, yahi baat hai, jo Allah ki taraf badhta hi nahi, wahi poochta hai madad kahan hai.
 
 **ENDING:**
 9. Dua, mehnat aur bharosa, pehla qadam humein hi uthana hai, follow karo @rehanfact!
 
 ## 4. CLEAN VOICEOVER SCRIPT
 ```
-[curious] Ek naai ne kaha, Allah hote hi nahi, aur customer ne aisa jawab diya ki woh chup ho gaya.
+[curious] Ek naai ne kaha, Allah hote hi nahi, customer ke jawab ne use chup kara diya.
 Hyderabad mein Salman, Rafiq bhai ki dukaan par baal katwane baitha.
 Rafiq bole, Allah hote, toh duniya mein itni bhookh, itni bimari kyun?
 Salman chup raha, paise diye, aur bahar nikal gaya.
-[curious] Bahar ek faqeer baitha tha, lambe ulajhe baal, badi si daadhi.
+[curious] Bahar ek faqeer baitha tha, lambe baal, badi daadhi.
 Salman laut ke bola, Rafiq bhai, duniya mein naai hote hi nahi!
 Rafiq hanse, main toh yahin hoon, woh mere paas aaya hi nahi.
-[softly] Salman muskuraya, bas yahi baat hai, jo Allah ki taraf qadam hi nahi badhata, wahi poochta hai madad kahan hai.
+[softly] Salman muskuraya, yahi baat hai, jo Allah ki taraf badhta hi nahi, wahi poochta hai madad kahan hai.
 Dua, mehnat aur bharosa, pehla qadam humein hi uthana hai, follow karo @rehanfact!
 ```
 
