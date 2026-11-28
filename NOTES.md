@@ -162,7 +162,10 @@
   v4 (user fix): the laughing-neighbours scene is now fully PAPER CUT-OUT: PaperVillager (paperWorld.tsx) = person built only
   from paper sheets, no ink outlines (legs/sari, kurta, arms, head, hair/pagdi/beard, laughing face), bounces + shakes when
   laughing, points at the tree on "pagal"/"latka", holds a paper umbrella; 3 villagers (man in blue kurta, elder in pagdi +
-  white beard, woman in a pink sari) + floating paper "HA HA" letters. User worried v1 copied refs/ref19.mp4
+  white beard, woman in a pink sari) + floating paper "HA HA" letters.
+  v5 (user fix): much more storm at the start (rain 2.2x, wind-whipped paper leaves, 13 lightning strikes, tree sways hard);
+  Papa is ANGRY while tying Chhotu (Chhotu shocked, then cries); the villagers now laugh at PAPA (he stands in the middle,
+  angry then sad, they point at him); happy ending: three paper villagers cheer behind Papa + Chhotu, paper confetti falls. User worried v1 copied refs/ref19.mp4
   (well + bandits) too closely, so v2 keeps only the general idea and changes the rest: Bihar monsoon, Babulal ties son Chhotu
   to the top of a neem tree, neighbours laugh, the river embankment breaks at 2 AM, Chhotu is safe; only Babulal believed the
   radio warning. NO PUZZLE (emotional story). Meaning: a parent's harsh-looking decision can be the deepest love. HOUSE STYLE v2.

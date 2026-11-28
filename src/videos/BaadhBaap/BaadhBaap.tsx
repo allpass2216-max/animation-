@@ -37,7 +37,9 @@ import {
   Lightning,
   NeemTree,
   PaperHaHa,
+  PaperPetals,
   PaperVillager,
+  WindLeaves,
   Rain,
   RoofTop,
   StormSky,
@@ -145,7 +147,7 @@ const StormTree: React.FC<{
   <Camera from={from} to={to} zoom={zoom} panY={panY}>
     <StormSky />
     <Ground />
-    <NeemTree radioGlow />
+    <NeemTree radioGlow wind={2} />
     <Ladder x={640} top={780} bottom={1720} />
     <Chhotu
       x={BRANCH.x}
@@ -200,7 +202,21 @@ const SFX: S[] = [
   { f: F.handle, s: "click", v: 0.3 },
   { f: F.handle, s: "sparkle", v: 0.15 },
 ];
-const THUNDER = [6, F.toofani, F.baandh - 4, F.s2 + 40, F.s4 + 20, F.toota];
+const THUNDER = [
+  6,
+  40,
+  F.toofani,
+  70,
+  F.baandh - 4,
+  F.s2 + 10,
+  F.s2 + 40,
+  F.s2 + 80,
+  F.s3 + 20,
+  F.s4 + 20,
+  F.s4 + 70,
+  F.toota,
+  F.toota + 25,
+];
 
 const speaking = new Float32Array(END + 1);
 for (const l of data.lines)
@@ -244,12 +260,15 @@ export const BaadhBaap: React.FC = () => {
               { f: 0, v: "hold" },
               { f: F.baandh, v: "point" },
             ],
+            exprs: [{ f: 0, v: "angry" }],
+          }}
+          kidAct={{
+            poses: [{ f: 0, v: "shrug" }],
             exprs: [
-              { f: 0, v: "worried" },
-              { f: F.baandh, v: "sad" },
+              { f: 0, v: "shock" },
+              { f: F.baandh, v: "cry" },
             ],
           }}
-          kidAct={{ exprs: [{ f: 0, v: "wow" }] }}
         />
       )}
       {inRange(frame, F.s2, F.s3) && (
@@ -263,6 +282,7 @@ export const BaadhBaap: React.FC = () => {
               { f: 0, v: "hold" },
               { f: F.oonchi, v: "point" },
             ],
+            exprs: [{ f: 0, v: "angry" }],
           }}
           kidAct={{
             poses: [
@@ -277,22 +297,25 @@ export const BaadhBaap: React.FC = () => {
         <Camera from={F.s3} to={F.s4} zoom={[1.0, 1.06]}>
           <StormSky />
           <Ground />
-          <NeemTree x={540} s={0.55} />
-          {/* the neighbours, fully paper cut-out, laughing under their umbrellas */}
-          <PaperVillager
+          <NeemTree x={540} s={0.55} wind={2} />
+          {/* Papa in the middle, embarrassed and angry: the village laughs at HIM */}
+          <Babulal
             x={540}
             y={1560}
-            s={0.62}
-            skin="#a8764f"
-            cloth="#f1f3f5"
-            hair="#e9ecef"
-            pagdi="#f08c00"
-            beard
-            mustache
-            umbrella="#2f9e44"
-            laughAt={F.hanse + 6}
-            pointAt={F.latka}
-            phase={11}
+            scale={0.55}
+            poses={[
+              { f: 0, v: "idle" },
+              { f: F.pagal, v: "shrug" },
+            ]}
+            exprs={[
+              { f: 0, v: "angry" },
+              { f: F.latka, v: "sad" },
+            ]}
+            sweat={[{ f: F.hanse, v: true }]}
+            look={[
+              { f: 0, v: -1 },
+              { f: F.latka, v: 1 },
+            ]}
           />
           <PaperVillager
             x={250}
@@ -305,6 +328,7 @@ export const BaadhBaap: React.FC = () => {
             umbrella="#1c7ed6"
             laughAt={F.hanse}
             pointAt={F.pagal}
+            pointAngle={-100}
           />
           <PaperVillager
             x={830}
@@ -317,7 +341,8 @@ export const BaadhBaap: React.FC = () => {
             bindi
             umbrella="#f783ac"
             laughAt={F.hanse + 3}
-            pointAt={F.latka + 4}
+            pointAt={F.pagal + 6}
+            pointAngle={-100}
             phase={5}
             flip
           />
@@ -482,6 +507,49 @@ export const BaadhBaap: React.FC = () => {
         <Camera from={F.s8} to={END} zoom={[1.0, 1.06]}>
           <StormSky day />
           <NeemTree x={540} s={0.7} night={false} />
+          <PaperVillager
+            x={130}
+            y={1420}
+            s={0.5}
+            skin="#c68b59"
+            cloth="#4dabf7"
+            hair="#2b2118"
+            mustache
+            cheer
+            laughAt={F.s8}
+            pointAt={1e9}
+          />
+          <PaperVillager
+            x={950}
+            y={1420}
+            s={0.5}
+            skin="#d9a066"
+            cloth="#e64980"
+            hair="#1d1420"
+            sari="#c2255c"
+            bindi
+            cheer
+            laughAt={F.s8 + 3}
+            pointAt={1e9}
+            phase={5}
+            flip
+          />
+          <PaperVillager
+            x={560}
+            y={1330}
+            s={0.42}
+            skin="#a8764f"
+            cloth="#f1f3f5"
+            hair="#e9ecef"
+            pagdi="#f08c00"
+            beard
+            mustache
+            cheer
+            laughAt={F.s8 + 6}
+            pointAt={1e9}
+            phase={11}
+          />
+          <PaperPetals from={F.s8} />
           <Babulal
             x={380}
             y={1640}
@@ -507,7 +575,8 @@ export const BaadhBaap: React.FC = () => {
         </Camera>
       )}
 
-      {night && <Rain amount={frame >= F.s7 ? 0.5 : 1} />}
+      {night && <Rain amount={frame < F.s3 ? 2.2 : 1.3} />}
+      {night && <WindLeaves amount={frame < F.s3 ? 1.4 : 0.6} />}
       {night && <Lightning at={THUNDER} />}
       <Vignette />
       <PaperFibre />

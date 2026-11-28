@@ -187,9 +187,12 @@ export const NeemTree: React.FC<{
   s?: number;
   radioGlow?: boolean;
   night?: boolean;
-}> = ({ x = 540, s = 1, radioGlow, night = true }) => {
+  wind?: number;
+}> = ({ x = 540, s = 1, radioGlow, night = true, wind = 1 }) => {
   const frame = useCurrentFrame();
-  const sway = Math.sin(frame / 9) * (night ? 3 : 1);
+  const sway = night
+    ? (Math.sin(frame / 9) * 3 + Math.sin(frame / 3.3) * 2 * (wind - 1)) * wind
+    : Math.sin(frame / 9);
   const leaf = night
     ? ["#1f4a33", "#28603f", "#327349"]
     : ["#3f8f4f", "#4ea35c", "#62b56c"];
@@ -552,7 +555,9 @@ export const PaperVillager: React.FC<{
   beard?: boolean;
   mustache?: boolean;
   bindi?: boolean;
-  umbrella: string;
+  umbrella?: string;
+  pointAngle?: number;
+  cheer?: boolean;
   laughAt: number;
   pointAt: number;
   phase?: number;
@@ -574,6 +579,8 @@ export const PaperVillager: React.FC<{
   pointAt,
   phase = 0,
   flip,
+  pointAngle = -130,
+  cheer,
 }) => {
   const frame = useCurrentFrame();
   const laughing = frame >= laughAt;
@@ -588,11 +595,13 @@ export const PaperVillager: React.FC<{
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
-  const armR = pointing
-    ? -70 - 60 * pt
-    : laughing
-      ? -20 + Math.sin(frame / 2) * 10
-      : 10; // right arm angle (deg)
+  const armR = cheer
+    ? 160 + Math.sin((frame + phase) / 4) * 14
+    : pointing
+      ? pointAngle * pt
+      : laughing
+        ? -20 + Math.sin(frame / 2) * 10
+        : 10; // right arm angle (deg)
   const blink = !laughing && (frame + phase) % 90 < 4;
   const dark = "#3a2a22";
   const arm = (ang: number, len: number) =>
@@ -627,7 +636,9 @@ export const PaperVillager: React.FC<{
           <Sheet d={rect(-80, -14, 70, 22)} fill="#5a3b28" depth={1} />
           <Sheet d={rect(10, -14, 70, 22)} fill="#5a3b28" depth={1} />
           {/* left arm (holds the umbrella, up) */}
-          <g transform="translate(-95 -470) rotate(150)">
+          <g
+            transform={`translate(-95 -470) rotate(${umbrella ? 150 : cheer ? -160 - Math.sin((frame + phase) / 4) * 14 : 20})`}
+          >
             <Sheet d={arm(0, 170)} fill={cloth} depth={1} />
             <Sheet d={circle(0, 180, 26)} fill={skin} depth={1} />
           </g>
@@ -764,20 +775,22 @@ export const PaperVillager: React.FC<{
         </g>
       </g>
       {/* umbrella in the left hand, bouncing with the body */}
-      <g
-        transform={`translate(${x + (flip ? 1 : -1) * 150 * s} ${y - 900 * s - bounce * s})`}
-      >
+      {umbrella && (
         <g
-          transform={`scale(${s}) rotate(${(flip ? 1 : -1) * 8 + Math.sin(frame / 8 + phase) * 4})`}
+          transform={`translate(${x + (flip ? 1 : -1) * 150 * s} ${y - 900 * s - bounce * s})`}
         >
-          <Sheet d={rect(-5, 0, 10, 260)} fill="#5a4636" depth={1} />
-          <Sheet
-            d="M-210 0 Q0 -180 210 0 Q158 -24 105 0 Q52 -24 0 0 Q-52 -24 -105 0 Q-158 -24 -210 0 Z"
-            fill={umbrella}
-            depth={2}
-          />
+          <g
+            transform={`scale(${s}) rotate(${(flip ? 1 : -1) * 8 + Math.sin(frame / 8 + phase) * 4})`}
+          >
+            <Sheet d={rect(-5, 0, 10, 260)} fill="#5a4636" depth={1} />
+            <Sheet
+              d="M-210 0 Q0 -180 210 0 Q158 -24 105 0 Q52 -24 0 0 Q-52 -24 -105 0 Q-158 -24 -210 0 Z"
+              fill={umbrella}
+              depth={2}
+            />
+          </g>
         </g>
-      </g>
+      )}
     </PaperLayer>
   );
 };
@@ -825,6 +838,65 @@ export const PaperHaHa: React.FC<{
               HA
             </text>
           </g>
+        );
+      })}
+    </PaperLayer>
+  );
+};
+
+/** Storm wind: paper leaves whipping across the frame. */
+export const WindLeaves: React.FC<{ amount?: number }> = ({ amount = 1 }) => {
+  const frame = useCurrentFrame();
+  return (
+    <PaperLayer>
+      {Array.from({ length: Math.round(18 * amount) }).map((_, i) => {
+        const sp = 18 + random(`wl${i}`) * 16;
+        const x =
+          ((random(`wx${i}`) * (W + 400) + frame * sp) % (W + 400)) - 200;
+        const y = 200 + random(`wy${i}`) * 1400 + Math.sin(frame / 5 + i) * 60;
+        const c = ["#2f7a43", "#3c9a54", "#6b8f3a", "#a07b3a"][i % 4];
+        return (
+          <Sheet
+            key={i}
+            d="M-22 0 Q0 -14 22 0 Q0 14 -22 0 Z"
+            fill={c}
+            depth={1}
+            transform={`translate(${x} ${y}) rotate(${frame * (8 + i) + i * 40})`}
+          />
+        );
+      })}
+    </PaperLayer>
+  );
+};
+
+/** Paper petals / confetti fluttering down (happy ending). */
+export const PaperPetals: React.FC<{ from: number }> = ({ from }) => {
+  const frame = useCurrentFrame();
+  const t = (frame - from) / 30;
+  if (t < 0) return null;
+  return (
+    <PaperLayer>
+      {Array.from({ length: 34 }).map((_, i) => {
+        const d = random(`pp${i}`) * 1.5;
+        const tt = Math.max(0, t - d);
+        const x = random(`ppx${i}`) * W + Math.sin(tt * 3 + i) * 50;
+        const y = -60 + ((tt * 260) % (H + 100));
+        const c = [
+          "#ff6b6b",
+          "#ffd43b",
+          "#69db7c",
+          "#4dabf7",
+          "#f783ac",
+          "#ffa94d",
+        ][i % 6];
+        return (
+          <Sheet
+            key={i}
+            d="M-14 -9 L14 -9 L14 9 L-14 9 Z"
+            fill={c}
+            depth={1}
+            transform={`translate(${x} ${y}) rotate(${tt * 260 + i * 30})`}
+          />
         );
       })}
     </PaperLayer>
