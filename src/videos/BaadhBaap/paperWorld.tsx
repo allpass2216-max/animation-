@@ -902,3 +902,157 @@ export const PaperPetals: React.FC<{ from: number }> = ({ from }) => {
     </PaperLayer>
   );
 };
+
+/** Babulal's hut (paper): mud wall, thatch, a lit doorway whose door swings open from `openAt`. */
+export const PaperHut: React.FC<{ x: number; y: number; openAt: number }> = ({
+  x,
+  y,
+  openAt,
+}) => {
+  const frame = useCurrentFrame();
+  const open = interpolate(frame, [openAt, openAt + 8], [1, 0.15], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  return (
+    <PaperLayer>
+      <g transform={`translate(${x} ${y})`}>
+        <Sheet d={rect(-260, -420, 520, 420)} fill="#7a5a44" depth={2} />
+        <Sheet d="M-320 -400 L0 -640 L320 -400 Z" fill="#5c4628" depth={2} />
+        {[-1, 1].map((sd) => (
+          <Sheet
+            key={sd}
+            d={rect(sd * 150 - 50, -330, 100, 90)}
+            fill="#f2c46a"
+            depth={1}
+          />
+        ))}
+        {/* doorway glow + door */}
+        <Sheet d={rect(-70, -260, 140, 260)} fill="#ffcf7a" depth={1} />
+        <g transform={`translate(-70 0) scale(${open} 1)`}>
+          <Sheet d={rect(0, -260, 140, 260)} fill="#4e3423" depth={1.5} />
+        </g>
+        {/* light spilling out on the ground */}
+        {frame >= openAt && (
+          <path
+            d="M-70 0 L70 0 L180 120 L-180 120 Z"
+            fill="#ffcf7a"
+            opacity={0.25}
+          />
+        )}
+      </g>
+    </PaperLayer>
+  );
+};
+
+/** Close-up: Papa's big paper hands pull the red gamchha tight around the branch (yanks on `yanks` frames). */
+export const HandsTie: React.FC<{ from: number; yanks: number[] }> = ({
+  from,
+  yanks,
+}) => {
+  const frame = useCurrentFrame();
+  const t = frame - from;
+  const pull = yanks.reduce((m, f) => {
+    const d = frame - f;
+    return d >= 0 && d < 10 ? Math.max(m, Math.sin((d / 10) * Math.PI)) : m;
+  }, 0);
+  const tight = Math.min(1, t / 30);
+  const hand = (sd: number) => {
+    const hx = 540 + sd * (150 + pull * 90);
+    const hy = 980 - pull * 40;
+    return (
+      <g
+        transform={`translate(${hx} ${hy}) rotate(${sd * (20 + pull * 15)}) scale(${sd} 1)`}
+      >
+        {/* sleeve + palm + fingers wrapped around the cloth */}
+        <Sheet d={rect(60, -70, 260, 140)} fill="#e9e3d5" depth={2} />
+        <Sheet
+          d="M-80 -70 Q-110 0 -80 70 L70 70 L70 -70 Z"
+          fill="#8d5a3b"
+          depth={2}
+        />
+        {[-48, -16, 16, 48].map((fy) => (
+          <Sheet
+            key={fy}
+            d={`M-80 ${fy - 14} Q-130 ${fy} -80 ${fy + 14} Z`}
+            fill="#7a4c31"
+            depth={1}
+          />
+        ))}
+        <Sheet
+          d="M20 -70 Q-10 -110 -50 -90 L-30 -60 Z"
+          fill="#7a4c31"
+          depth={1}
+        />
+      </g>
+    );
+  };
+  return (
+    <>
+      <AbsoluteFill style={{ background: "#141c40" }} />
+      <PaperLayer>
+        {/* the thick branch across the frame */}
+        <Sheet
+          d="M-100 1080 Q540 1020 1180 1060 L1180 1220 Q540 1180 -100 1240 Z"
+          fill="#4a3423"
+          depth={3}
+        />
+        {[200, 420, 700, 900].map((bx) => (
+          <path
+            key={bx}
+            d={`M${bx} 1110 q30 20 60 6`}
+            stroke="#3a281b"
+            strokeWidth={8}
+            fill="none"
+          />
+        ))}
+        {/* Chhotu's yellow raincoat behind the knot */}
+        <Sheet
+          d="M300 600 Q540 540 780 600 L820 1100 L260 1100 Z"
+          fill="#f59f00"
+          depth={2}
+        />
+        <Sheet
+          d="M480 600 L600 600 L580 1100 L500 1100 Z"
+          fill="#fcc419"
+          depth={1}
+        />
+        {/* the gamchha wraps: two loops getting tighter, then the knot */}
+        <Sheet
+          d={`M200 ${900 + 30 * (1 - tight)} Q540 ${980 - 40 * tight} 880 ${900 + 30 * (1 - tight)} L880 ${960 + 30 * (1 - tight)} Q540 ${1050 - 40 * tight} 200 ${960 + 30 * (1 - tight)} Z`}
+          fill="#d9363e"
+          depth={2}
+        />
+        <Sheet
+          d={`M220 1090 Q540 ${1140 - 30 * tight} 860 1090 L860 1150 Q540 ${1200 - 30 * tight} 220 1150 Z`}
+          fill="#c22b33"
+          depth={2}
+        />
+        <Sheet
+          d={circle(540, 990 - 30 * tight, 70 - 10 * tight)}
+          fill="#b52630"
+          depth={2}
+        />
+        {hand(-1)}
+        {hand(1)}
+        {/* strain lines on each yank */}
+        {pull > 0.3 &&
+          [-1, 1].map((sd) => (
+            <g key={sd} opacity={pull}>
+              {[0, 1, 2].map((k) => (
+                <rect
+                  key={k}
+                  x={540 + sd * (430 + k * 40) - 20}
+                  y={880 + k * 50}
+                  width={40}
+                  height={10}
+                  rx={5}
+                  fill="#fff"
+                />
+              ))}
+            </g>
+          ))}
+      </PaperLayer>
+    </>
+  );
+};

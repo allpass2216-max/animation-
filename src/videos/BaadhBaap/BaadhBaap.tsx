@@ -37,6 +37,8 @@ import {
   Lightning,
   NeemTree,
   PaperHaHa,
+  HandsTie,
+  PaperHut,
   PaperPetals,
   PaperVillager,
   WindLeaves,
@@ -52,6 +54,7 @@ export const BAADHBAAP_DURATION =
 
 const F = {
   toofani: cue(2, "toofani"),
+  baap: cue(5, "baap"),
   baandh: cue(11, "baandh"),
   s2: cue(13, "Bihar"),
   babulal: cue(15, "Babulal"),
@@ -99,6 +102,7 @@ type Act = {
   hops?: number[];
   sweat?: Cue<boolean>[];
   look?: Cue<number>[];
+  flip?: boolean;
 };
 const mk = (base: object) => (p: Act) => (
   <CutOut>
@@ -204,9 +208,10 @@ const SFX: S[] = [
 ];
 const THUNDER = [
   6,
+  22,
   40,
   F.toofani,
-  70,
+  58,
   F.baandh - 4,
   F.s2 + 10,
   F.s2 + 40,
@@ -250,48 +255,109 @@ export const BaadhBaap: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <PaperDefs />
-      {inRange(frame, 0, F.s2) && (
-        <StormTree
-          from={0}
-          to={F.s2}
+      {/* 1. only the tree in a raging storm */}
+      {inRange(frame, 0, F.baap) && (
+        <Camera from={0} to={F.baap} zoom={[1.0, 1.12]} panY={[0, -30]}>
+          <StormSky />
+          <Ground />
+          <NeemTree wind={3} />
+        </Camera>
+      )}
+      {/* 2. Papa, angry, drags Chhotu out of the hut towards the tree */}
+      {inRange(frame, F.baap, F.baandh) && (
+        <Camera from={F.baap} to={F.baandh} zoom={[1.0, 1.05]}>
+          <StormSky />
+          <Ground />
+          <NeemTree x={980} s={0.75} wind={3} />
+          <PaperHut x={250} y={1560} openAt={F.baap} />
+          <Babulal
+            x={interpolate(frame, [F.baap, F.baandh], [300, 560], {
+              extrapolateLeft: "clamp",
+              extrapolateRight: "clamp",
+            })}
+            y={1780}
+            scale={0.7}
+            poses={[{ f: 0, v: "point" }]}
+            exprs={[{ f: 0, v: "angry" }]}
+            hops={[F.baap + 6, F.baap + 14, F.baap + 22, F.baap + 30]}
+            look={[{ f: 0, v: 1 }]}
+          />
+          {/* Chhotu pushed along in front, his shoulder in Papa's grip, looking back crying */}
+          <Chhotu
+            x={interpolate(frame, [F.baap, F.baandh], [490, 750], {
+              extrapolateLeft: "clamp",
+              extrapolateRight: "clamp",
+            })}
+            y={1790}
+            scale={0.55}
+            poses={[{ f: 0, v: "shrug" }]}
+            exprs={[{ f: 0, v: "cry" }]}
+            look={[{ f: 0, v: -1 }]}
+            hops={[F.baap + 10, F.baap + 18, F.baap + 26, F.baap + 34]}
+          />
+        </Camera>
+      )}
+      {/* 3. close-up: his hands yank the red gamchha tight */}
+      {inRange(frame, F.baandh, F.babulal + 6) && (
+        <Camera
+          from={F.baandh}
+          to={F.babulal + 6}
           zoom={[1.0, 1.08]}
+          shakeAt={[F.baandh + 2, F.baandh + 14, F.baandh + 26]}
+        >
+          <HandsTie
+            from={F.baandh}
+            yanks={[F.baandh + 2, F.baandh + 14, F.baandh + 26]}
+          />
+        </Camera>
+      )}
+      {/* 4. wide: Chhotu tied high on the branch, Papa on the ladder */}
+      {inRange(frame, F.babulal + 6, F.oonchi) && (
+        <StormTree
+          from={F.babulal + 6}
+          to={F.oonchi}
+          zoom={[1.3, 1.45]}
+          panY={[260, 300]}
           dadAct={{
             poses: [
               { f: 0, v: "hold" },
-              { f: F.baandh, v: "point" },
+              { f: F.chhotu, v: "point" },
             ],
             exprs: [{ f: 0, v: "angry" }],
           }}
           kidAct={{
-            poses: [{ f: 0, v: "shrug" }],
-            exprs: [
-              { f: 0, v: "shock" },
-              { f: F.baandh, v: "cry" },
-            ],
+            poses: [{ f: 0, v: "hold" }],
+            exprs: [{ f: 0, v: "cry" }],
           }}
         />
       )}
-      {inRange(frame, F.s2, F.s3) && (
-        <StormTree
-          from={F.s2}
-          to={F.s3}
-          zoom={[1.4, 1.55]}
-          panY={[300, 330]}
-          dadAct={{
-            poses: [
-              { f: 0, v: "hold" },
-              { f: F.oonchi, v: "point" },
-            ],
-            exprs: [{ f: 0, v: "angry" }],
-          }}
-          kidAct={{
-            poses: [
-              { f: 0, v: "hold" },
-              { f: F.chhotu, v: "wave" },
-            ],
-            exprs: [{ f: 0, v: "worried" }],
-          }}
-        />
+      {/* 5. Papa walks away into the rain; Chhotu hangs there alone */}
+      {inRange(frame, F.oonchi, F.s3) && (
+        <Camera from={F.oonchi} to={F.s3} zoom={[1.0, 1.04]}>
+          <StormSky />
+          <Ground />
+          <NeemTree radioGlow wind={2.5} />
+          <Chhotu
+            x={BRANCH.x}
+            y={BRANCH.y}
+            scale={0.3}
+            poses={[{ f: 0, v: "hold" }]}
+            exprs={[{ f: 0, v: "cry" }]}
+            look={[{ f: 0, v: -1 }]}
+          />
+          <Gamchha x={BRANCH.x} y={BRANCH.y - 130} s={0.45} />
+          <Babulal
+            x={interpolate(frame, [F.oonchi, F.s3], [560, 60], {
+              extrapolateRight: "clamp",
+            })}
+            y={1800}
+            scale={0.6}
+            flip
+            poses={[{ f: 0, v: "idle" }]}
+            exprs={[{ f: 0, v: "sad" }]}
+            hops={[F.oonchi + 4, F.oonchi + 12, F.oonchi + 20, F.oonchi + 28]}
+          />
+        </Camera>
       )}
       {inRange(frame, F.s3, F.s4) && (
         <Camera from={F.s3} to={F.s4} zoom={[1.0, 1.06]}>
@@ -697,6 +763,19 @@ export const BaadhBaap: React.FC = () => {
       <Grain />
 
       <Audio src={staticFile("voice/baadhbaap.wav")} volume={1} />
+      {/* storm ambience: wind + rain, loud on the tree-only opening, under the voice after */}
+      <Sequence durationInFrames={F.s6}>
+        <Audio
+          src={staticFile("sfx/wind.wav")}
+          loop
+          volume={(f) => (f < F.baap ? 0.32 : 0.14)}
+        />
+        <Audio
+          src={staticFile("sfx/rain.wav")}
+          loop
+          volume={(f) => (f < F.baap ? 0.26 : 0.12)}
+        />
+      </Sequence>
       <Audio src={staticFile("music/loop.wav")} loop volume={musicVol} />
       {SFX.map((s, i) => (
         <Sequence key={i} from={s.f} durationInFrames={60}>
