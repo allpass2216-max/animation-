@@ -149,7 +149,8 @@
   voice/naaiallah.mp3. User: say ALLAH wherever the ref says God. Hyderabad, Rafiq bhai (naai) + Salman; the long-haired
   faqeer outside. SEEKH: help reaches the one who walks towards it; take the first step (dua, mehnat, bharosa).
   VISUAL RULE: never draw or personify Allah; only masjid, prayer mat, dua hands, tasbeeh, Arabic calligraphy. HOUSE STYLE v2.
-- `BaadhBaap` (src/videos/BaadhBaap, was KuanBaap): STAGE 1 BUILT (2026-11-28), waiting for fixes or "go to final".
+- `BaadhBaap` (src/videos/BaadhBaap, was KuanBaap): FINAL (2026-11-28) out/baadhbaap_final.mp4, 38.0 s, -14 LUFS,
+  watermark --pos 48:H-320, post.md. Paper-style render is slow (~12 min): run it in the background.
   Recording (Jessica voice) matches script v2; voice 46.4 s -> 36.4 s (video ~38.4 s). Storm night scenes (rain, lightning,
   neem tree + ladder + radio, umbrellas, flood wave) -> dawn flood (roofs, Chhotu safe) -> radio -> sunrise hug + profile card.
   v2 (user: "mere script mein ye wala banao" = the PaperTest look): world swapped to ./paperWorld.tsx (same components, every
