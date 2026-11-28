@@ -145,6 +145,10 @@
   Waiting for voice/gintiduniya.mp3. LESSON genre. Lucknow school quiz, toppers freeze, canteen's Ramu kaka counts 1-10
   (suraj, paksh, lok, ved, tatva, ritu, sur, pahar, grah, dishayein). SEEKH: respect and learn from life experience, not only
   degrees. HOUSE STYLE v2. Handle @rehanfact.
+- `NaaiAllah` (src/videos/NaaiAllah): SCRIPT ONLY (2026-11-28), ref refs/ref18.mp4 (barber parable). Waiting for
+  voice/naaiallah.mp3. User: say ALLAH wherever the ref says God. Hyderabad, Rafiq bhai (naai) + Salman; the long-haired
+  faqeer outside. SEEKH: help reaches the one who walks towards it; take the first step (dua, mehnat, bharosa).
+  VISUAL RULE: never draw or personify Allah; only masjid, prayer mat, dua hands, tasbeeh, Arabic calligraphy. HOUSE STYLE v2.
 - `OyoSecret` (src/videos/OyoSecret): FINAL DONE (2026-11-17). out/oyosecret_final.mp4: 36.1 s, -14.0 LUFS, TP -2.7 dBTP,
   watermark @rehanfact (public/watermark.png now = @rehanfact). Caption + pinned comment in post.md. Part 2: answer A.
   TOON experiment (round heads, stick limbs; composition `OyoSecretToon`, src/lib/ToonCharacter.tsx, src/lib/atmosphere.tsx,
