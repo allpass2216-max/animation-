@@ -5,7 +5,7 @@ Genre: EMOTIONAL STORY / reality check. **No puzzle, no A-D, no "answer in the n
 rahega, ye ek story hogi jo reality check aur emotion dikhayegi"). The 5 parts are kept; FINAL BODY = the reveal,
 CLIFFHANGER = the closing emotional line + follow.
 Voice language: Hinglish (Roman script). Handle: **@rehanfact**. Look: HOUSE STYLE v2 (NOTES.md), warm dusk/night palette.
-Target: 9 lines, 116 words, about 32-35 s after clean_voice (+2 s tail).
+Target: 9 lines, 112 words, about 32-35 s after clean_voice (+2 s tail).
 
 ## Reference study: refs/ref19.mp4 (56 s, 720x1280, "He threw his son into a well")
 Whisper is still blocked and the reel has no captions, so it was studied from the 1 fps frames only.
@@ -28,9 +28,9 @@ characters and look (house style v2, not the reference's art).
 1. [dramatically] Aadhi raat ko, ek baap ne apne bete ko sookhe kuein mein utaar diya.
 
 **2 BODY**
-2. Chambal ke gaon mein, Ramesh ne kuein ka muh lakdi se dhak diya.
+2. Chambal ke Ramesh ne kuein ka muh lakdi se dhak diya.
 3. Subah poora gaon bola, kaisa baap hai, apne hi khoon ko kuein mein!
-4. Maa roti rahi, Ramesh chup raha, bas raat ko rassi se roti neeche bhejta.
+4. Maa roti rahi, Ramesh chup, bas raat ko rassi se roti bhejta.
 
 **3 RE-HOOK**
 5. [whispers] Teesri raat, ghodon ki aawaz aayi, daaku gaon mein ghus aaye.
@@ -46,9 +46,9 @@ characters and look (house style v2, not the reference's art).
 ## Clean text for ElevenLabs
 ```
 [dramatically] Aadhi raat ko, ek baap ne apne bete ko sookhe kuein mein utaar diya.
-Chambal ke gaon mein, Ramesh ne kuein ka muh lakdi se dhak diya.
+Chambal ke Ramesh ne kuein ka muh lakdi se dhak diya.
 Subah poora gaon bola, kaisa baap hai, apne hi khoon ko kuein mein!
-Maa roti rahi, Ramesh chup raha, bas raat ko rassi se roti neeche bhejta.
+Maa roti rahi, Ramesh chup, bas raat ko rassi se roti bhejta.
 [whispers] Teesri raat, ghodon ki aawaz aayi, daaku gaon mein ghus aaye.
 Gaon ke saare ladke utha le gaye, sirf ek bacha, Golu.
 [softly] Ramesh ko pehle hi khabar mil gayi thi, woh kuaan saza nahi, Golu ki dhaal tha.
