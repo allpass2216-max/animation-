@@ -158,7 +158,11 @@
   are the usual rig wrapped in CutOut (lift shadow + light edge); ./world.tsx kept as the flat v2 look.
   v3 (user fix): night (storm) from the start until Chhotu is saved; on "sahi salamat" the grey dawn cross-fades into a bright
   colourful day (StormSky `day`: blue sky, paper sun, white clouds, paper rainbow, colourful huts) which stays to the end
-  (radio scene and ending too). User worried v1 copied refs/ref19.mp4
+  (radio scene and ending too).
+  v4 (user fix): the laughing-neighbours scene is now fully PAPER CUT-OUT: PaperVillager (paperWorld.tsx) = person built only
+  from paper sheets, no ink outlines (legs/sari, kurta, arms, head, hair/pagdi/beard, laughing face), bounces + shakes when
+  laughing, points at the tree on "pagal"/"latka", holds a paper umbrella; 3 villagers (man in blue kurta, elder in pagdi +
+  white beard, woman in a pink sari) + floating paper "HA HA" letters. User worried v1 copied refs/ref19.mp4
   (well + bandits) too closely, so v2 keeps only the general idea and changes the rest: Bihar monsoon, Babulal ties son Chhotu
   to the top of a neem tree, neighbours laugh, the river embankment breaks at 2 AM, Chhotu is safe; only Babulal believed the
   radio warning. NO PUZZLE (emotional story). Meaning: a parent's harsh-looking decision can be the deepest love. HOUSE STYLE v2.

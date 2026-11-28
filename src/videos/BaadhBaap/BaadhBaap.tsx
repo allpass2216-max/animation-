@@ -36,10 +36,11 @@ import {
   Ladder,
   Lightning,
   NeemTree,
+  PaperHaHa,
+  PaperVillager,
   Rain,
   RoofTop,
   StormSky,
-  Umbrella,
 } from "./paperWorld"; // layered PAPER CUT-OUT look (user picked the PaperTest style); ./world.tsx = the flat v2 look
 
 const data = wordsData as unknown as WordsFile;
@@ -126,16 +127,6 @@ const Pados1 = mk({
   hair: "#2b2118",
   mustache: true,
   seed: 9,
-});
-const Pados2 = mk({
-  skin: "#D9A066",
-  shirt: "#e64980",
-  pants: "#a61e4d",
-  hair: "#1d1420",
-  longHair: "#1d1420",
-  earrings: true,
-  bindi: true,
-  seed: 4,
 });
 
 // Chhotu tied on the branch (screen coords inside the tree scene)
@@ -287,35 +278,51 @@ export const BaadhBaap: React.FC = () => {
           <StormSky />
           <Ground />
           <NeemTree x={540} s={0.55} />
-          <Pados1
-            x={260}
-            y={1820}
-            scale={0.85}
-            poses={[
-              { f: 0, v: "idle" },
-              { f: F.pagal, v: "point" },
-            ]}
-            exprs={[
-              { f: 0, v: "sly" },
-              { f: F.hanse, v: "grin" },
-            ]}
-            hops={[F.hanse]}
+          {/* the neighbours, fully paper cut-out, laughing under their umbrellas */}
+          <PaperVillager
+            x={540}
+            y={1560}
+            s={0.62}
+            skin="#a8764f"
+            cloth="#f1f3f5"
+            hair="#e9ecef"
+            pagdi="#f08c00"
+            beard
+            mustache
+            umbrella="#2f9e44"
+            laughAt={F.hanse + 6}
+            pointAt={F.latka}
+            phase={11}
           />
-          <Umbrella x={330} y={980} c="#1c7ed6" />
-          <Pados2
-            x={820}
-            y={1820}
-            scale={0.85}
-            poses={[
-              { f: 0, v: "idle" },
-              { f: F.latka, v: "shrug" },
-            ]}
-            exprs={[
-              { f: 0, v: "grin" },
-              { f: F.latka, v: "sly" },
-            ]}
+          <PaperVillager
+            x={250}
+            y={1830}
+            s={0.85}
+            skin="#c68b59"
+            cloth="#4dabf7"
+            hair="#2b2118"
+            mustache
+            umbrella="#1c7ed6"
+            laughAt={F.hanse}
+            pointAt={F.pagal}
           />
-          <Umbrella x={740} y={980} c="#e64980" />
+          <PaperVillager
+            x={830}
+            y={1830}
+            s={0.85}
+            skin="#d9a066"
+            cloth="#e64980"
+            hair="#1d1420"
+            sari="#c2255c"
+            bindi
+            umbrella="#f783ac"
+            laughAt={F.hanse + 3}
+            pointAt={F.latka + 4}
+            phase={5}
+            flip
+          />
+          <PaperHaHa x={120} y={900} at={F.hanse} />
+          <PaperHaHa x={760} y={860} at={F.hanse + 8} c="#ff8787" />
         </Camera>
       )}
       {inRange(frame, F.s4, F.s5) && (

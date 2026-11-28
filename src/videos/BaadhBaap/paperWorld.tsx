@@ -6,6 +6,7 @@ import {
   circle,
   cloudPath,
   hillPath,
+  lighten,
   PaperLayer,
   rect,
   Rings,
@@ -533,5 +534,299 @@ export const Rainbow: React.FC = () => {
         );
       })}
     </g>
+  );
+};
+
+/** A villager made ONLY of paper sheets (no ink outlines): legs/sari, kurta, arms, head, hair/pagdi, laughing face.
+ *  Laughs from `laughAt` (body bounces, shoulders shake, eyes squeeze, mouth opens); points at the tree from `pointAt`.
+ *  The umbrella is held in the left hand. Feet at (x, y). */
+export const PaperVillager: React.FC<{
+  x: number;
+  y: number;
+  s?: number;
+  skin: string;
+  cloth: string;
+  hair: string;
+  sari?: string;
+  pagdi?: string;
+  beard?: boolean;
+  mustache?: boolean;
+  bindi?: boolean;
+  umbrella: string;
+  laughAt: number;
+  pointAt: number;
+  phase?: number;
+  flip?: boolean;
+}> = ({
+  x,
+  y,
+  s = 1,
+  skin,
+  cloth,
+  hair,
+  sari,
+  pagdi,
+  beard,
+  mustache,
+  bindi,
+  umbrella,
+  laughAt,
+  pointAt,
+  phase = 0,
+  flip,
+}) => {
+  const frame = useCurrentFrame();
+  const laughing = frame >= laughAt;
+  const lt = frame - laughAt;
+  const bounce = laughing
+    ? Math.abs(Math.sin((frame + phase) / 3)) * 18
+    : Math.sin((frame + phase) / 14) * 3;
+  const shake = laughing ? Math.sin((frame + phase) * 1.3) * 3 : 0;
+  const lean = laughing ? -6 + Math.sin((frame + phase) / 6) * 3 : 0;
+  const pointing = frame >= pointAt;
+  const pt = interpolate(frame, [pointAt, pointAt + 6], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  const armR = pointing
+    ? -70 - 60 * pt
+    : laughing
+      ? -20 + Math.sin(frame / 2) * 10
+      : 10; // right arm angle (deg)
+  const blink = !laughing && (frame + phase) % 90 < 4;
+  const dark = "#3a2a22";
+  const arm = (ang: number, len: number) =>
+    `M-18 0 L18 0 L16 ${len} Q0 ${len + 18} -16 ${len} Z`;
+  return (
+    <PaperLayer>
+      <g transform={`translate(${x} ${y}) scale(${(flip ? -1 : 1) * s} ${s})`}>
+        {/* contact shadow */}
+        <ellipse cx={0} cy={4} rx={130} ry={18} fill="#0a0f26" opacity={0.35} />
+        <g transform={`translate(${shake} ${-bounce}) rotate(${lean})`}>
+          {/* legs / sari */}
+          {sari ? (
+            <Sheet
+              d="M-110 -330 L110 -330 L135 0 L-135 0 Z"
+              fill={sari}
+              depth={2}
+            />
+          ) : (
+            <>
+              <Sheet
+                d={rect(-70, -260, 55, 260)}
+                fill={cloth === "#f1f3f5" ? "#c5a572" : "#e9e3d5"}
+                depth={1}
+              />
+              <Sheet
+                d={rect(15, -260, 55, 260)}
+                fill={cloth === "#f1f3f5" ? "#c5a572" : "#e9e3d5"}
+                depth={1}
+              />
+            </>
+          )}
+          <Sheet d={rect(-80, -14, 70, 22)} fill="#5a3b28" depth={1} />
+          <Sheet d={rect(10, -14, 70, 22)} fill="#5a3b28" depth={1} />
+          {/* left arm (holds the umbrella, up) */}
+          <g transform="translate(-95 -470) rotate(150)">
+            <Sheet d={arm(0, 170)} fill={cloth} depth={1} />
+            <Sheet d={circle(0, 180, 26)} fill={skin} depth={1} />
+          </g>
+          {/* body (kurta / blouse + pallu) */}
+          <Sheet
+            d="M-120 -500 Q-130 -540 -70 -548 L70 -548 Q130 -540 120 -500 L110 -230 L-110 -230 Z"
+            fill={cloth}
+            depth={2}
+          />
+          {sari && (
+            <Sheet
+              d="M-120 -520 L40 -548 L110 -260 L60 -240 Z"
+              fill={lighten(sari, 0.15)}
+              depth={1}
+            />
+          )}
+          {/* right arm (laughs, then points at the tree) */}
+          <g transform={`translate(95 -470) rotate(${armR})`}>
+            <Sheet d={arm(0, 170)} fill={cloth} depth={1.5} />
+            <Sheet d={circle(0, 180, 26)} fill={skin} depth={1} />
+            {pointing && (
+              <Sheet d={rect(-8, 190, 16, 46)} fill={skin} depth={1} />
+            )}
+          </g>
+          {/* head */}
+          <g
+            transform={`translate(0 -660) rotate(${laughing ? -8 + Math.sin((frame + phase) / 3) * 4 : 0})`}
+          >
+            <Sheet d={circle(-112, 10, 24)} fill={skin} depth={1} />
+            <Sheet d={circle(112, 10, 24)} fill={skin} depth={1} />
+            <Sheet d={circle(0, 0, 118)} fill={skin} depth={2} />
+            {pagdi ? (
+              <Sheet
+                d="M-130 -30 Q-140 -170 0 -178 Q140 -170 130 -30 Q0 -70 -130 -30 Z"
+                fill={pagdi}
+                depth={1.5}
+              />
+            ) : (
+              <Sheet
+                d={
+                  sari
+                    ? "M-122 30 Q-140 -150 0 -150 Q140 -150 122 30 Q110 -60 0 -80 Q-110 -60 -122 30 Z"
+                    : "M-118 -10 Q-120 -130 0 -132 Q120 -130 118 -10 Q60 -70 -118 -10 Z"
+                }
+                fill={hair}
+                depth={1.5}
+              />
+            )}
+            {sari && (
+              <Sheet
+                d="M-140 60 Q-160 -170 0 -176 Q160 -170 140 60 L118 40 Q130 -140 0 -150 Q-130 -140 -118 40 Z"
+                fill={sari}
+                depth={1}
+              />
+            )}
+            {/* eyes: squeezed arcs while laughing */}
+            {laughing || blink ? (
+              <>
+                <path
+                  d="M-62 -6 Q-42 -26 -22 -6"
+                  stroke={dark}
+                  strokeWidth={9}
+                  fill="none"
+                  strokeLinecap="round"
+                />
+                <path
+                  d="M22 -6 Q42 -26 62 -6"
+                  stroke={dark}
+                  strokeWidth={9}
+                  fill="none"
+                  strokeLinecap="round"
+                />
+              </>
+            ) : (
+              <>
+                <Sheet d={circle(-42, -6, 16)} fill={dark} depth={0.5} />
+                <Sheet d={circle(42, -6, 16)} fill={dark} depth={0.5} />
+              </>
+            )}
+            {bindi && (
+              <Sheet d={circle(0, -52, 9)} fill="#e03131" depth={0.5} />
+            )}
+            <Sheet
+              d={circle(-72, 30, 18)}
+              fill="#f4a3a8"
+              depth={0.4}
+              opacity={0.8}
+            />
+            <Sheet
+              d={circle(72, 30, 18)}
+              fill="#f4a3a8"
+              depth={0.4}
+              opacity={0.8}
+            />
+            {beard && (
+              <Sheet
+                d="M-100 30 Q-90 130 0 140 Q90 130 100 30 Q60 70 0 64 Q-60 70 -100 30 Z"
+                fill="#f1f3f5"
+                depth={1}
+              />
+            )}
+            {/* mouth: wide open laugh with tongue, or a smirk */}
+            {laughing ? (
+              <>
+                <Sheet
+                  d={`M-46 40 Q0 ${108 + Math.sin(lt / 2) * 10} 46 40 Z`}
+                  fill="#8a2633"
+                  depth={0.8}
+                />
+                <path d="M-30 44 L30 44" stroke="#fff" strokeWidth={8} />
+                <Sheet
+                  d={circle(0, 76 + Math.sin(lt / 2) * 5, 14)}
+                  fill="#f08c9c"
+                  depth={0.3}
+                />
+              </>
+            ) : (
+              <path
+                d="M-28 50 Q6 66 34 44"
+                stroke={dark}
+                strokeWidth={8}
+                fill="none"
+                strokeLinecap="round"
+              />
+            )}
+            {mustache && (
+              <Sheet
+                d="M-52 30 Q-26 14 0 26 Q26 14 52 30 Q26 40 0 34 Q-26 40 -52 30 Z"
+                fill={beard ? "#f1f3f5" : "#2b2118"}
+                depth={0.6}
+              />
+            )}
+          </g>
+        </g>
+      </g>
+      {/* umbrella in the left hand, bouncing with the body */}
+      <g
+        transform={`translate(${x + (flip ? 1 : -1) * 150 * s} ${y - 900 * s - bounce * s})`}
+      >
+        <g
+          transform={`scale(${s}) rotate(${(flip ? 1 : -1) * 8 + Math.sin(frame / 8 + phase) * 4})`}
+        >
+          <Sheet d={rect(-5, 0, 10, 260)} fill="#5a4636" depth={1} />
+          <Sheet
+            d="M-210 0 Q0 -180 210 0 Q158 -24 105 0 Q52 -24 0 0 Q-52 -24 -105 0 Q-158 -24 -210 0 Z"
+            fill={umbrella}
+            depth={2}
+          />
+        </g>
+      </g>
+    </PaperLayer>
+  );
+};
+
+/** "HA HA" cut-paper letters popping and floating up. */
+export const PaperHaHa: React.FC<{
+  x: number;
+  y: number;
+  at: number;
+  c?: string;
+}> = ({ x, y, at, c = "#ffd43b" }) => {
+  const frame = useCurrentFrame();
+  const t = frame - at;
+  if (t < 0) return null;
+  return (
+    <PaperLayer>
+      {[0, 1].map((i) => {
+        const tt = (t + i * 9) % 36;
+        const p = Math.min(1, tt / 6);
+        return (
+          <g
+            key={i}
+            transform={`translate(${x + i * 70} ${y - tt * 4 - i * 40}) rotate(${-10 + i * 16}) scale(${p})`}
+            opacity={1 - tt / 40}
+          >
+            <text
+              x={-3}
+              y={-4}
+              fontSize={78}
+              fontWeight={800}
+              fontFamily="Poppins"
+              fill={lighten(c, 0.5)}
+            >
+              HA
+            </text>
+            <text
+              x={0}
+              y={0}
+              fontSize={78}
+              fontWeight={800}
+              fontFamily="Poppins"
+              fill={c}
+              filter="url(#paperShadow1)"
+            >
+              HA
+            </text>
+          </g>
+        );
+      })}
+    </PaperLayer>
   );
 };
