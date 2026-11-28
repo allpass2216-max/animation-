@@ -155,6 +155,10 @@
   (well + bandits) too closely, so v2 keeps only the general idea and changes the rest: Bihar monsoon, Babulal ties son Chhotu
   to the top of a neem tree, neighbours laugh, the river embankment breaks at 2 AM, Chhotu is safe; only Babulal believed the
   radio warning. NO PUZZLE (emotional story). Meaning: a parent's harsh-looking decision can be the deepest love. HOUSE STYLE v2.
+- `PaperTest` (src/videos/PaperTest): STYLE TEST (2026-11-28), user prompt "layered paper cut-out": white rabbit hops over
+  cut-paper hills under a paper moon. `Sheet` = lighter sliver offset up-left (paper thickness) + the sheet with a soft
+  feDropShadow on the sheet behind; concentric moon sheets, punched-out stars, scalloped pines, paper clouds, contact shadow
+  on each landing, fibre texture (feTurbulence). 8 s, no voice. Not a reel yet; reusable if the user picks this style.
 - `OyoSecret` (src/videos/OyoSecret): FINAL DONE (2026-11-17). out/oyosecret_final.mp4: 36.1 s, -14.0 LUFS, TP -2.7 dBTP,
   watermark @rehanfact (public/watermark.png now = @rehanfact). Caption + pinned comment in post.md. Part 2: answer A.
   TOON experiment (round heads, stick limbs; composition `OyoSecretToon`, src/lib/ToonCharacter.tsx, src/lib/atmosphere.tsx,
