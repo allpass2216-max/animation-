@@ -149,7 +149,9 @@
   voice/naaiallah.mp3. User: say ALLAH wherever the ref says God. Hyderabad, Rafiq bhai (naai) + Salman; the long-haired
   faqeer outside. SEEKH: help reaches the one who walks towards it; take the first step (dua, mehnat, bharosa).
   VISUAL RULE: never draw or personify Allah; only masjid, prayer mat, dua hands, tasbeeh, Arabic calligraphy. HOUSE STYLE v2.
-- `BaadhBaap` (src/videos/BaadhBaap, was KuanBaap): SCRIPT v2 ONLY (2026-11-28). User worried v1 copied refs/ref19.mp4
+- `BaadhBaap` (src/videos/BaadhBaap, was KuanBaap): STAGE 1 BUILT (2026-11-28), waiting for fixes or "go to final".
+  Recording (Jessica voice) matches script v2; voice 46.4 s -> 36.4 s (video ~38.4 s). Storm night scenes (rain, lightning,
+  neem tree + ladder + radio, umbrellas, flood wave) -> dawn flood (roofs, Chhotu safe) -> radio -> sunrise hug + profile card. User worried v1 copied refs/ref19.mp4
   (well + bandits) too closely, so v2 keeps only the general idea and changes the rest: Bihar monsoon, Babulal ties son Chhotu
   to the top of a neem tree, neighbours laugh, the river embankment breaks at 2 AM, Chhotu is safe; only Babulal believed the
   radio warning. NO PUZZLE (emotional story). Meaning: a parent's harsh-looking decision can be the deepest love. HOUSE STYLE v2.

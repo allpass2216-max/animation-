@@ -1,0 +1,973 @@
+{
+  "audio": "voice/baadhbaap_clean.wav",
+  "fps": 30,
+  "duration": 36.365,
+  "source": "allosaurus-align",
+  "approxWords": false,
+  "note": "whisper failed: URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "lines": [
+    {
+      "text": "Aadhi raat, toofani baarish, ek baap ne bete ko ped se baandh diya.",
+      "start": 0.06,
+      "end": 4.095,
+      "startFrame": 2,
+      "endFrame": 123
+    },
+    {
+      "text": "Bihar ke Babulal ne Chhotu ko neem ki sabse oonchi daal par baandha.",
+      "start": 4.32,
+      "end": 8.415,
+      "startFrame": 130,
+      "endFrame": 252
+    },
+    {
+      "text": "Padosi hanse, pagal ho gaya hai, bachche ko baarish mein latka diya!",
+      "start": 8.61,
+      "end": 12.015,
+      "startFrame": 258,
+      "endFrame": 360
+    },
+    {
+      "text": "Chhotu roya, papa neeche kyun nahi? Babulal bas bola, kas ke pakde rehna.",
+      "start": 12.27,
+      "end": 16.425,
+      "startFrame": 368,
+      "endFrame": 493
+    },
+    {
+      "text": "Raat do baje, nadi ka bandh toota, aur paani gharon mein ghus gaya.",
+      "start": 16.59,
+      "end": 20.205,
+      "startFrame": 498,
+      "endFrame": 606
+    },
+    {
+      "text": "Subah poora gaon chhaton par tha, aur Chhotu ped par, sahi salamat.",
+      "start": 20.4,
+      "end": 24.285,
+      "startFrame": 612,
+      "endFrame": 729
+    },
+    {
+      "text": "Radio par chetavani sab ne suni thi, par maani sirf Babulal ne.",
+      "start": 24.63,
+      "end": 27.975,
+      "startFrame": 739,
+      "endFrame": 839
+    },
+    {
+      "text": "Jo faisla sabse kathor lagta hai, kabhi wahi sabse bada pyaar hota hai.",
+      "start": 28.17,
+      "end": 32.145,
+      "startFrame": 845,
+      "endFrame": 964
+    },
+    {
+      "text": "Maa baap ki sakhti ko jaldi mat parkhna, follow karo @rehanfact!",
+      "start": 32.4,
+      "end": 36.045,
+      "startFrame": 972,
+      "endFrame": 1081
+    }
+  ],
+  "words": [
+    {
+      "word": "Aadhi",
+      "start": 0.06,
+      "end": 0.375,
+      "line": 0,
+      "startFrame": 2,
+      "endFrame": 11
+    },
+    {
+      "word": "raat",
+      "start": 0.42,
+      "end": 0.525,
+      "line": 0,
+      "startFrame": 13,
+      "endFrame": 16
+    },
+    {
+      "word": "toofani",
+      "start": 0.93,
+      "end": 1.455,
+      "line": 0,
+      "startFrame": 28,
+      "endFrame": 44
+    },
+    {
+      "word": "baarish",
+      "start": 1.5,
+      "end": 1.755,
+      "line": 0,
+      "startFrame": 45,
+      "endFrame": 53
+    },
+    {
+      "word": "ek",
+      "start": 2.08,
+      "end": 2.25,
+      "line": 0,
+      "interpolated": true,
+      "startFrame": 62,
+      "endFrame": 68
+    },
+    {
+      "word": "baap",
+      "start": 2.25,
+      "end": 2.355,
+      "line": 0,
+      "startFrame": 68,
+      "endFrame": 71
+    },
+    {
+      "word": "ne",
+      "start": 2.55,
+      "end": 2.63,
+      "line": 0,
+      "startFrame": 76,
+      "endFrame": 79
+    },
+    {
+      "word": "bete",
+      "start": 2.7,
+      "end": 2.955,
+      "line": 0,
+      "startFrame": 81,
+      "endFrame": 89
+    },
+    {
+      "word": "ko",
+      "start": 3.0,
+      "end": 3.08,
+      "line": 0,
+      "startFrame": 90,
+      "endFrame": 92
+    },
+    {
+      "word": "ped",
+      "start": 3.24,
+      "end": 3.495,
+      "line": 0,
+      "startFrame": 97,
+      "endFrame": 105
+    },
+    {
+      "word": "se",
+      "start": 3.54,
+      "end": 3.645,
+      "line": 0,
+      "startFrame": 106,
+      "endFrame": 109
+    },
+    {
+      "word": "baandh",
+      "start": 3.66,
+      "end": 3.855,
+      "line": 0,
+      "startFrame": 110,
+      "endFrame": 116
+    },
+    {
+      "word": "diya",
+      "start": 3.9,
+      "end": 4.095,
+      "line": 0,
+      "startFrame": 117,
+      "endFrame": 123
+    },
+    {
+      "word": "Bihar",
+      "start": 4.32,
+      "end": 4.545,
+      "line": 1,
+      "startFrame": 130,
+      "endFrame": 136
+    },
+    {
+      "word": "ke",
+      "start": 4.65,
+      "end": 4.755,
+      "line": 1,
+      "startFrame": 140,
+      "endFrame": 143
+    },
+    {
+      "word": "Babulal",
+      "start": 4.8,
+      "end": 5.235,
+      "line": 1,
+      "startFrame": 144,
+      "endFrame": 157
+    },
+    {
+      "word": "ne",
+      "start": 5.28,
+      "end": 5.36,
+      "line": 1,
+      "startFrame": 158,
+      "endFrame": 161
+    },
+    {
+      "word": "Chhotu",
+      "start": 5.58,
+      "end": 5.775,
+      "line": 1,
+      "startFrame": 167,
+      "endFrame": 173
+    },
+    {
+      "word": "ko",
+      "start": 5.85,
+      "end": 5.955,
+      "line": 1,
+      "startFrame": 176,
+      "endFrame": 179
+    },
+    {
+      "word": "neem",
+      "start": 6.36,
+      "end": 6.465,
+      "line": 1,
+      "startFrame": 191,
+      "endFrame": 194
+    },
+    {
+      "word": "ki",
+      "start": 6.63,
+      "end": 6.735,
+      "line": 1,
+      "startFrame": 199,
+      "endFrame": 202
+    },
+    {
+      "word": "sabse",
+      "start": 6.9,
+      "end": 7.245,
+      "line": 1,
+      "startFrame": 207,
+      "endFrame": 217
+    },
+    {
+      "word": "oonchi",
+      "start": 7.47,
+      "end": 7.725,
+      "line": 1,
+      "startFrame": 224,
+      "endFrame": 232
+    },
+    {
+      "word": "daal",
+      "start": 7.8,
+      "end": 7.965,
+      "line": 1,
+      "startFrame": 234,
+      "endFrame": 239
+    },
+    {
+      "word": "par",
+      "start": 7.98,
+      "end": 8.115,
+      "line": 1,
+      "startFrame": 239,
+      "endFrame": 243
+    },
+    {
+      "word": "baandha",
+      "start": 8.16,
+      "end": 8.415,
+      "line": 1,
+      "startFrame": 245,
+      "endFrame": 252
+    },
+    {
+      "word": "Padosi",
+      "start": 8.61,
+      "end": 9.015,
+      "line": 2,
+      "startFrame": 258,
+      "endFrame": 270
+    },
+    {
+      "word": "hanse",
+      "start": 9.06,
+      "end": 9.315,
+      "line": 2,
+      "startFrame": 272,
+      "endFrame": 279
+    },
+    {
+      "word": "pagal",
+      "start": 9.45,
+      "end": 9.855,
+      "line": 2,
+      "startFrame": 284,
+      "endFrame": 296
+    },
+    {
+      "word": "ho",
+      "start": 9.855,
+      "end": 9.875,
+      "line": 2,
+      "interpolated": true,
+      "startFrame": 296,
+      "endFrame": 296
+    },
+    {
+      "word": "gaya",
+      "start": 9.875,
+      "end": 9.955,
+      "line": 2,
+      "startFrame": 296,
+      "endFrame": 299
+    },
+    {
+      "word": "hai",
+      "start": 10.05,
+      "end": 10.56,
+      "line": 2,
+      "startFrame": 302,
+      "endFrame": 317
+    },
+    {
+      "word": "bachche",
+      "start": 10.56,
+      "end": 10.845,
+      "line": 2,
+      "startFrame": 317,
+      "endFrame": 325
+    },
+    {
+      "word": "ko",
+      "start": 10.89,
+      "end": 10.995,
+      "line": 2,
+      "startFrame": 327,
+      "endFrame": 330
+    },
+    {
+      "word": "baarish",
+      "start": 11.07,
+      "end": 11.43,
+      "line": 2,
+      "startFrame": 332,
+      "endFrame": 343
+    },
+    {
+      "word": "mein",
+      "start": 11.43,
+      "end": 11.55,
+      "line": 2,
+      "startFrame": 343,
+      "endFrame": 346
+    },
+    {
+      "word": "latka",
+      "start": 11.55,
+      "end": 11.805,
+      "line": 2,
+      "startFrame": 346,
+      "endFrame": 354
+    },
+    {
+      "word": "diya",
+      "start": 11.85,
+      "end": 12.015,
+      "line": 2,
+      "startFrame": 356,
+      "endFrame": 360
+    },
+    {
+      "word": "Chhotu",
+      "start": 12.27,
+      "end": 12.465,
+      "line": 3,
+      "startFrame": 368,
+      "endFrame": 374
+    },
+    {
+      "word": "roya",
+      "start": 12.54,
+      "end": 12.795,
+      "line": 3,
+      "startFrame": 376,
+      "endFrame": 384
+    },
+    {
+      "word": "papa",
+      "start": 13.02,
+      "end": 13.275,
+      "line": 3,
+      "startFrame": 391,
+      "endFrame": 398
+    },
+    {
+      "word": "neeche",
+      "start": 13.38,
+      "end": 13.695,
+      "line": 3,
+      "startFrame": 401,
+      "endFrame": 411
+    },
+    {
+      "word": "kyun",
+      "start": 13.77,
+      "end": 13.85,
+      "line": 3,
+      "startFrame": 413,
+      "endFrame": 416
+    },
+    {
+      "word": "nahi",
+      "start": 13.95,
+      "end": 14.03,
+      "line": 3,
+      "startFrame": 418,
+      "endFrame": 421
+    },
+    {
+      "word": "Babulal",
+      "start": 14.46,
+      "end": 14.895,
+      "line": 3,
+      "startFrame": 434,
+      "endFrame": 447
+    },
+    {
+      "word": "bas",
+      "start": 14.94,
+      "end": 15.135,
+      "line": 3,
+      "startFrame": 448,
+      "endFrame": 454
+    },
+    {
+      "word": "bola",
+      "start": 15.15,
+      "end": 15.405,
+      "line": 3,
+      "startFrame": 454,
+      "endFrame": 462
+    },
+    {
+      "word": "kas",
+      "start": 15.54,
+      "end": 15.735,
+      "line": 3,
+      "startFrame": 466,
+      "endFrame": 472
+    },
+    {
+      "word": "ke",
+      "start": 15.78,
+      "end": 15.885,
+      "line": 3,
+      "startFrame": 473,
+      "endFrame": 477
+    },
+    {
+      "word": "pakde",
+      "start": 15.9,
+      "end": 16.125,
+      "line": 3,
+      "startFrame": 477,
+      "endFrame": 484
+    },
+    {
+      "word": "rehna",
+      "start": 16.17,
+      "end": 16.425,
+      "line": 3,
+      "startFrame": 485,
+      "endFrame": 493
+    },
+    {
+      "word": "Raat",
+      "start": 16.59,
+      "end": 16.905,
+      "line": 4,
+      "startFrame": 498,
+      "endFrame": 507
+    },
+    {
+      "word": "do",
+      "start": 16.92,
+      "end": 17.0,
+      "line": 4,
+      "startFrame": 508,
+      "endFrame": 510
+    },
+    {
+      "word": "baje",
+      "start": 17.07,
+      "end": 17.325,
+      "line": 4,
+      "startFrame": 512,
+      "endFrame": 520
+    },
+    {
+      "word": "nadi",
+      "start": 17.58,
+      "end": 17.775,
+      "line": 4,
+      "startFrame": 527,
+      "endFrame": 533
+    },
+    {
+      "word": "ka",
+      "start": 17.82,
+      "end": 17.925,
+      "line": 4,
+      "startFrame": 535,
+      "endFrame": 538
+    },
+    {
+      "word": "bandh",
+      "start": 18.0,
+      "end": 18.105,
+      "line": 4,
+      "startFrame": 540,
+      "endFrame": 543
+    },
+    {
+      "word": "toota",
+      "start": 18.33,
+      "end": 18.555,
+      "line": 4,
+      "startFrame": 550,
+      "endFrame": 557
+    },
+    {
+      "word": "aur",
+      "start": 18.57,
+      "end": 18.975,
+      "line": 4,
+      "startFrame": 557,
+      "endFrame": 569
+    },
+    {
+      "word": "paani",
+      "start": 18.99,
+      "end": 19.305,
+      "line": 4,
+      "startFrame": 570,
+      "endFrame": 579
+    },
+    {
+      "word": "gharon",
+      "start": 19.38,
+      "end": 19.725,
+      "line": 4,
+      "startFrame": 581,
+      "endFrame": 592
+    },
+    {
+      "word": "mein",
+      "start": 19.74,
+      "end": 19.82,
+      "line": 4,
+      "startFrame": 592,
+      "endFrame": 595
+    },
+    {
+      "word": "ghus",
+      "start": 19.83,
+      "end": 19.995,
+      "line": 4,
+      "startFrame": 595,
+      "endFrame": 600
+    },
+    {
+      "word": "gaya",
+      "start": 20.01,
+      "end": 20.205,
+      "line": 4,
+      "startFrame": 600,
+      "endFrame": 606
+    },
+    {
+      "word": "Subah",
+      "start": 20.4,
+      "end": 20.655,
+      "line": 5,
+      "startFrame": 612,
+      "endFrame": 620
+    },
+    {
+      "word": "poora",
+      "start": 20.82,
+      "end": 21.135,
+      "line": 5,
+      "startFrame": 625,
+      "endFrame": 634
+    },
+    {
+      "word": "gaon",
+      "start": 21.24,
+      "end": 21.39,
+      "line": 5,
+      "startFrame": 637,
+      "endFrame": 642
+    },
+    {
+      "word": "chhaton",
+      "start": 21.39,
+      "end": 21.735,
+      "line": 5,
+      "startFrame": 642,
+      "endFrame": 652
+    },
+    {
+      "word": "par",
+      "start": 21.78,
+      "end": 21.885,
+      "line": 5,
+      "startFrame": 653,
+      "endFrame": 657
+    },
+    {
+      "word": "tha",
+      "start": 21.96,
+      "end": 22.04,
+      "line": 5,
+      "startFrame": 659,
+      "endFrame": 661
+    },
+    {
+      "word": "aur",
+      "start": 22.05,
+      "end": 22.335,
+      "line": 5,
+      "startFrame": 662,
+      "endFrame": 670
+    },
+    {
+      "word": "Chhotu",
+      "start": 22.44,
+      "end": 22.755,
+      "line": 5,
+      "startFrame": 673,
+      "endFrame": 683
+    },
+    {
+      "word": "ped",
+      "start": 23.04,
+      "end": 23.145,
+      "line": 5,
+      "startFrame": 691,
+      "endFrame": 694
+    },
+    {
+      "word": "par",
+      "start": 23.16,
+      "end": 23.355,
+      "line": 5,
+      "startFrame": 695,
+      "endFrame": 701
+    },
+    {
+      "word": "sahi",
+      "start": 23.58,
+      "end": 23.775,
+      "line": 5,
+      "startFrame": 707,
+      "endFrame": 713
+    },
+    {
+      "word": "salamat",
+      "start": 23.82,
+      "end": 24.285,
+      "line": 5,
+      "startFrame": 715,
+      "endFrame": 729
+    },
+    {
+      "word": "Radio",
+      "start": 24.63,
+      "end": 24.735,
+      "line": 6,
+      "startFrame": 739,
+      "endFrame": 742
+    },
+    {
+      "word": "par",
+      "start": 24.81,
+      "end": 24.945,
+      "line": 6,
+      "startFrame": 744,
+      "endFrame": 748
+    },
+    {
+      "word": "chetavani",
+      "start": 25.08,
+      "end": 25.485,
+      "line": 6,
+      "startFrame": 752,
+      "endFrame": 765
+    },
+    {
+      "word": "sab",
+      "start": 25.59,
+      "end": 25.725,
+      "line": 6,
+      "startFrame": 768,
+      "endFrame": 772
+    },
+    {
+      "word": "ne",
+      "start": 25.8,
+      "end": 25.935,
+      "line": 6,
+      "startFrame": 774,
+      "endFrame": 778
+    },
+    {
+      "word": "suni",
+      "start": 25.95,
+      "end": 26.175,
+      "line": 6,
+      "startFrame": 778,
+      "endFrame": 785
+    },
+    {
+      "word": "thi",
+      "start": 26.22,
+      "end": 26.355,
+      "line": 6,
+      "startFrame": 787,
+      "endFrame": 791
+    },
+    {
+      "word": "par",
+      "start": 26.49,
+      "end": 26.655,
+      "line": 6,
+      "startFrame": 795,
+      "endFrame": 800
+    },
+    {
+      "word": "maani",
+      "start": 26.67,
+      "end": 26.955,
+      "line": 6,
+      "startFrame": 800,
+      "endFrame": 809
+    },
+    {
+      "word": "sirf",
+      "start": 27.15,
+      "end": 27.39,
+      "line": 6,
+      "startFrame": 814,
+      "endFrame": 822
+    },
+    {
+      "word": "Babulal",
+      "start": 27.39,
+      "end": 27.765,
+      "line": 6,
+      "startFrame": 822,
+      "endFrame": 833
+    },
+    {
+      "word": "ne",
+      "start": 27.84,
+      "end": 27.975,
+      "line": 6,
+      "startFrame": 835,
+      "endFrame": 839
+    },
+    {
+      "word": "Jo",
+      "start": 28.17,
+      "end": 28.275,
+      "line": 7,
+      "startFrame": 845,
+      "endFrame": 848
+    },
+    {
+      "word": "faisla",
+      "start": 28.32,
+      "end": 28.62,
+      "line": 7,
+      "startFrame": 850,
+      "endFrame": 859
+    },
+    {
+      "word": "sabse",
+      "start": 28.62,
+      "end": 29.085,
+      "line": 7,
+      "startFrame": 859,
+      "endFrame": 873
+    },
+    {
+      "word": "kathor",
+      "start": 29.13,
+      "end": 29.325,
+      "line": 7,
+      "startFrame": 874,
+      "endFrame": 880
+    },
+    {
+      "word": "lagta",
+      "start": 29.49,
+      "end": 29.595,
+      "line": 7,
+      "startFrame": 885,
+      "endFrame": 888
+    },
+    {
+      "word": "hai",
+      "start": 29.67,
+      "end": 29.775,
+      "line": 7,
+      "startFrame": 890,
+      "endFrame": 893
+    },
+    {
+      "word": "kabhi",
+      "start": 30.09,
+      "end": 30.195,
+      "line": 7,
+      "startFrame": 903,
+      "endFrame": 906
+    },
+    {
+      "word": "wahi",
+      "start": 30.21,
+      "end": 30.3,
+      "line": 7,
+      "startFrame": 906,
+      "endFrame": 909
+    },
+    {
+      "word": "sabse",
+      "start": 30.3,
+      "end": 31.185,
+      "line": 7,
+      "startFrame": 909,
+      "endFrame": 936
+    },
+    {
+      "word": "bada",
+      "start": 31.29,
+      "end": 31.515,
+      "line": 7,
+      "startFrame": 939,
+      "endFrame": 945
+    },
+    {
+      "word": "pyaar",
+      "start": 31.59,
+      "end": 31.845,
+      "line": 7,
+      "startFrame": 948,
+      "endFrame": 955
+    },
+    {
+      "word": "hota",
+      "start": 31.86,
+      "end": 31.995,
+      "line": 7,
+      "startFrame": 956,
+      "endFrame": 960
+    },
+    {
+      "word": "hai",
+      "start": 32.04,
+      "end": 32.145,
+      "line": 7,
+      "startFrame": 961,
+      "endFrame": 964
+    },
+    {
+      "word": "Maa",
+      "start": 32.4,
+      "end": 32.48,
+      "line": 8,
+      "startFrame": 972,
+      "endFrame": 974
+    },
+    {
+      "word": "baap",
+      "start": 32.55,
+      "end": 32.79,
+      "line": 8,
+      "startFrame": 976,
+      "endFrame": 984
+    },
+    {
+      "word": "ki",
+      "start": 32.79,
+      "end": 32.87,
+      "line": 8,
+      "startFrame": 984,
+      "endFrame": 986
+    },
+    {
+      "word": "sakhti",
+      "start": 32.91,
+      "end": 33.255,
+      "line": 8,
+      "startFrame": 987,
+      "endFrame": 998
+    },
+    {
+      "word": "ko",
+      "start": 33.27,
+      "end": 33.375,
+      "line": 8,
+      "startFrame": 998,
+      "endFrame": 1001
+    },
+    {
+      "word": "jaldi",
+      "start": 33.51,
+      "end": 33.735,
+      "line": 8,
+      "startFrame": 1005,
+      "endFrame": 1012
+    },
+    {
+      "word": "mat",
+      "start": 33.78,
+      "end": 33.86,
+      "line": 8,
+      "startFrame": 1013,
+      "endFrame": 1016
+    },
+    {
+      "word": "parkhna",
+      "start": 33.93,
+      "end": 34.245,
+      "line": 8,
+      "startFrame": 1018,
+      "endFrame": 1027
+    },
+    {
+      "word": "follow",
+      "start": 34.47,
+      "end": 34.725,
+      "line": 8,
+      "startFrame": 1034,
+      "endFrame": 1042
+    },
+    {
+      "word": "karo",
+      "start": 34.77,
+      "end": 34.995,
+      "line": 8,
+      "startFrame": 1043,
+      "endFrame": 1050
+    },
+    {
+      "word": "@rehanfact",
+      "start": 35.64,
+      "end": 36.045,
+      "line": 8,
+      "startFrame": 1069,
+      "endFrame": 1081
+    }
+  ]
+}
