@@ -143,7 +143,8 @@
   never take a loan for show. HOUSE STYLE v2. Handle @rehanfact.
 - `GintiDuniya` (src/videos/GintiDuniya): SCRIPT ONLY (2026-11-28), ref refs/ref17.mp4 ("ginti jisme sansaar samaa jaye").
   Waiting for voice/gintiduniya.mp3. LESSON genre. Lucknow school quiz, toppers freeze, canteen's Ramu kaka counts 1-10
-  (suraj, paksh, lok, ved, tatva, ritu, sur, pahar, grah, dishayein). SEEKH: respect and learn from life experience, not only
+  (v2, user removed religious items: suraj, dhruv, mausam, dishayein, mahasagar, swaad, mahadweep, grah, 9 mahine maa
+  ki kokh, ungliyan). SEEKH: respect and learn from life experience, not only
   degrees. HOUSE STYLE v2. Handle @rehanfact.
 - `NaaiAllah` (src/videos/NaaiAllah): SCRIPT ONLY (2026-11-28), ref refs/ref18.mp4 (barber parable). Waiting for
   voice/naaiallah.mp3. User: say ALLAH wherever the ref says God. Hyderabad, Rafiq bhai (naai) + Salman; the long-haired

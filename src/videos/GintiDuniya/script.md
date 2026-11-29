@@ -3,7 +3,7 @@
 Status: SCRIPT ONLY (2026-11-28). Waiting for the user's recording voice/gintiduniya.mp3.
 Genre: LESSON / SEEKH reel (story + life lesson). NO puzzle-style ending, NO A-D options.
 Voice language: Hinglish (Roman script). Handle: **@rehanfact** (not given in the brief; the user's handle).
-Look: HOUSE STYLE v2 (NOTES.md). Target: 9 lines, 104 words, about 32-35 s after clean_voice (+2 s tail).
+Look: HOUSE STYLE v2 (NOTES.md). Target: 9 lines, 107 words, about 32-35 s after clean_voice (+2 s tail).
 
 ## Reference study: refs/ref17.mp4 (101 s, 720x1280, "Ginti aisi jisme sansaar samajaye", @sochozaratv)
 Whisper is still blocked; the reel has word-by-word captions, read from 1 fps frames.
@@ -16,10 +16,11 @@ Whisper is still blocked; the reel has word-by-word captions, read from 1 fps fr
 5. **Ending:** the halwai marries the princess; then a ~15 s ad for their course. Ours: modern everyday setting, only 1-10
    (a clean, checkable list), no punishment, no ad.
 
-## Fact check (each item is a standard, widely taught Indian set)
-1 suraj · 2 paksh (shukla, krishna) · 3 lok (swarg, prithvi, patal) · 4 ved · 5 tatva (prithvi, jal, agni, vayu, akash) ·
-6 ritu · 7 sur (sa re ga ma pa dha ni) · 8 pahar (a day and night) · 9 grah (the traditional navgrah of jyotish, not the
-astronomy planets) · 10 dishayein.
+## Fact check (v2: user asked to remove the religious items, e.g. the Vedas; every item is now neutral and checkable)
+1 suraj (our one sun) · 2 dhruv (North and South Pole) · 3 mausam (India's three main seasons: garmi, sardi, barsaat) ·
+4 dishayein (N, S, E, W) · 5 mahasagar (Pacific, Atlantic, Indian, Southern, Arctic) · 6 swaad (meetha, khatta, namkeen,
+kadwa, teekha, kasaila) · 7 mahadweep (continents) · 8 grah (planets of the solar system) · 9 mahine maa ki kokh (about nine
+months of pregnancy) · 10 ungliyan.
 
 ## 1. VIDEO IDEA
 A Lucknow school asks for "1 se 10 tak aisi ginti jisme poori duniya aa jaye"; the toppers freeze after "ek, do, teen", and the
@@ -39,11 +40,11 @@ real life.
 4. Tabhi canteen wale Ramu kaka muskuraaye, aur shuru ho gaye.
 
 **RE-HOOK:**
-5. [excited] Ek suraj, do paksh, teen lok, chaar ved, paanch tatva.
-6. Chhe ritu, saat sur, aath pahar, nau grah, aur das dishayein!
+5. [excited] Ek suraj, do dhruv, teen mausam, chaar dishayein, paanch mahasagar.
+6. Chhe swaad, saat mahadweep, aath grah, nau mahine maa ki kokh, aur das ungliyan!
 
 **LESSON:**
-7. [softly] Poora hall chup, jo kitaab mein nahi tha, woh zindagi ne sikhaya tha.
+7. [softly] Poora hall chup, kitaab sabne padhi thi, par jodna zindagi ne sikhaya tha.
 8. Degree zaroori hai, par tajurbe wale ko kabhi chhota mat samjho, unse seekho.
 
 **ENDING:**
@@ -55,9 +56,9 @@ real life.
 Lucknow ke school mein principal ne yahi poocha, inaam paanch hazaar.
 Toppers aaye, ek, do, teen bole, aur atak gaye.
 Tabhi canteen wale Ramu kaka muskuraaye, aur shuru ho gaye.
-[excited] Ek suraj, do paksh, teen lok, chaar ved, paanch tatva.
-Chhe ritu, saat sur, aath pahar, nau grah, aur das dishayein!
-[softly] Poora hall chup, jo kitaab mein nahi tha, woh zindagi ne sikhaya tha.
+[excited] Ek suraj, do dhruv, teen mausam, chaar dishayein, paanch mahasagar.
+Chhe swaad, saat mahadweep, aath grah, nau mahine maa ki kokh, aur das ungliyan!
+[softly] Poora hall chup, kitaab sabne padhi thi, par jodna zindagi ne sikhaya tha.
 Degree zaroori hai, par tajurbe wale ko kabhi chhota mat samjho, unse seekho.
 Ginti sabko aati hai, samajh tajurbe se aati hai, follow karo @rehanfact!
 ```
@@ -69,8 +70,8 @@ Ginti sabko aati hai, samajh tajurbe se aati hai, follow karo @rehanfact!
 | 2 | name pill `PRINCIPAL` · `INAAM ₹5000` |
 | 3 | name pill `TOPPERS` · `1, 2, 3... ATAK GAYE` |
 | 4 | name pill `RAMU KAKA` · `CANTEEN WALE` |
-| 5-6 | a big number card per word (left), the item drawn beside it: `1 SURAJ` · `2 PAKSH` · `3 LOK` · `4 VED` · `5 TATVA` · `6 RITU` · `7 SUR` · `8 PAHAR` · `9 GRAH` · `10 DISHAYEIN` (one card per word, ~1 s each) |
-| 7 | `KITAAB MEIN NAHI THA` · `ZINDAGI NE SIKHAYA` |
+| 5-6 | a big number card per word (left), the item drawn beside it: `1 SURAJ` · `2 DHRUV` · `3 MAUSAM` · `4 DISHAYEIN` · `5 MAHASAGAR` · `6 SWAAD` · `7 MAHADWEEP` · `8 GRAH` · `9 MAHINE, MAA` · `10 UNGLIYAN` (one card per word, ~1 s each) |
+| 7 | `KITAAB SABNE PADHI` · `JODNA ZINDAGI NE SIKHAYA` |
 | 8 | `DEGREE + TAJURBA` · `UNSE SEEKHO` |
 | 9 | `GINTI SABKO, SAMAJH TAJURBE SE` (2 lines) · @rehanfact profile card, Follow tapped |
 
