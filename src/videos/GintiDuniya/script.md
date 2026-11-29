@@ -16,10 +16,10 @@ Whisper is still blocked; the reel has word-by-word captions, read from 1 fps fr
 5. **Ending:** the halwai marries the princess; then a ~15 s ad for their course. Ours: modern everyday setting, only 1-10
    (a clean, checkable list), no punishment, no ad.
 
-## Fact check (v2: user asked to remove the religious items, e.g. the Vedas; every item is now neutral and checkable)
-1 suraj (our one sun) · 2 dhruv (North and South Pole) · 3 mausam (India's three main seasons: garmi, sardi, barsaat) ·
-4 dishayein (N, S, E, W) · 5 mahasagar (Pacific, Atlantic, Indian, Southern, Arctic) · 6 swaad (meetha, khatta, namkeen,
-kadwa, teekha, kasaila) · 7 mahadweep (continents) · 8 grah (planets of the solar system) · 9 mahine maa ki kokh (about nine
+## Fact check (v3: user asked to remove every religious-sounding item, incl. Sanskrit words like mahadweep/dhruv; plain everyday words only)
+1 suraj (our one sun) · 2 aankhein (two eyes) · 3 mausam (India's three main seasons: garmi, sardi, barsaat) ·
+4 dishayein (N, S, E, W) · 5 samundar (the five oceans: Pacific, Atlantic, Indian, Southern, Arctic) · 6 swaad (meetha, khatta, namkeen,
+kadwa, teekha, kasaila) · 7 rang (the rainbow's seven colours) · 8 planet (of the solar system) · 9 mahine maa ki kokh (about nine
 months of pregnancy) · 10 ungliyan.
 
 ## 1. VIDEO IDEA
@@ -40,8 +40,8 @@ real life.
 4. Tabhi canteen wale Ramu kaka muskuraaye, aur shuru ho gaye.
 
 **RE-HOOK:**
-5. [excited] Ek suraj, do dhruv, teen mausam, chaar dishayein, paanch mahasagar.
-6. Chhe swaad, saat mahadweep, aath grah, nau mahine maa ki kokh, aur das ungliyan!
+5. [excited] Ek suraj, do aankhein, teen mausam, chaar dishayein, paanch samundar.
+6. Chhe swaad, saat rang, aath planet, nau mahine maa ki kokh, aur das ungliyan!
 
 **LESSON:**
 7. [softly] Poora hall chup, kitaab sabne padhi thi, par jodna zindagi ne sikhaya tha.
@@ -56,8 +56,8 @@ real life.
 Lucknow ke school mein principal ne yahi poocha, inaam paanch hazaar.
 Toppers aaye, ek, do, teen bole, aur atak gaye.
 Tabhi canteen wale Ramu kaka muskuraaye, aur shuru ho gaye.
-[excited] Ek suraj, do dhruv, teen mausam, chaar dishayein, paanch mahasagar.
-Chhe swaad, saat mahadweep, aath grah, nau mahine maa ki kokh, aur das ungliyan!
+[excited] Ek suraj, do aankhein, teen mausam, chaar dishayein, paanch samundar.
+Chhe swaad, saat rang, aath planet, nau mahine maa ki kokh, aur das ungliyan!
 [softly] Poora hall chup, kitaab sabne padhi thi, par jodna zindagi ne sikhaya tha.
 Degree zaroori hai, par tajurbe wale ko kabhi chhota mat samjho, unse seekho.
 Ginti sabko aati hai, samajh tajurbe se aati hai, follow karo @rehanfact!
@@ -70,7 +70,7 @@ Ginti sabko aati hai, samajh tajurbe se aati hai, follow karo @rehanfact!
 | 2 | name pill `PRINCIPAL` · `INAAM ₹5000` |
 | 3 | name pill `TOPPERS` · `1, 2, 3... ATAK GAYE` |
 | 4 | name pill `RAMU KAKA` · `CANTEEN WALE` |
-| 5-6 | a big number card per word (left), the item drawn beside it: `1 SURAJ` · `2 DHRUV` · `3 MAUSAM` · `4 DISHAYEIN` · `5 MAHASAGAR` · `6 SWAAD` · `7 MAHADWEEP` · `8 GRAH` · `9 MAHINE, MAA` · `10 UNGLIYAN` (one card per word, ~1 s each) |
+| 5-6 | a big number card per word (left), the item drawn beside it: `1 SURAJ` · `2 AANKHEIN` · `3 MAUSAM` · `4 DISHAYEIN` · `5 SAMUNDAR` · `6 SWAAD` · `7 RANG` · `8 PLANET` · `9 MAHINE, MAA` · `10 UNGLIYAN` (one card per word, ~1 s each) |
 | 7 | `KITAAB SABNE PADHI` · `JODNA ZINDAGI NE SIKHAYA` |
 | 8 | `DEGREE + TAJURBA` · `UNSE SEEKHO` |
 | 9 | `GINTI SABKO, SAMAJH TAJURBE SE` (2 lines) · @rehanfact profile card, Follow tapped |
