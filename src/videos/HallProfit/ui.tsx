@@ -28,6 +28,11 @@ const textStroke = (px: number): React.CSSProperties => ({
   textShadow: `0 ${px * 0.8}px 0 ${OUTLINE}, 0 ${px * 1.6}px ${px * 2}px rgba(0,0,0,0.35)`,
 });
 
+/** 16:9 layout coords -> 9:16 frame: centre column, top band starts below the platform UI, bottom band ends above 1620 px */
+export const mapX = (x: number) => (x === 960 ? 540 : (x / 1920) * 1080);
+export const mapY = (y: number) => (y < 540 ? y + 200 : y + 480);
+const fit = (text: string, size: number, max = 960) => Math.min(size, max / Math.max(1, text.length * 0.66));
+
 /** big chunky chip that pops in on frame `at` (local) */
 export const Chip: React.FC<{
   at: number;
@@ -40,8 +45,12 @@ export const Chip: React.FC<{
   bg?: string;
   rot?: number;
   anchor?: "center" | "left";
-}> = ({ at, out, text, x, y, size = 70, color = "#ffffff", bg, rot = 0, anchor = "center" }) => {
+  raw?: boolean;
+}> = ({ at, out, text, x: x0, y: y0, size: s0 = 70, color = "#ffffff", bg, rot = 0, anchor = "center", raw = false }) => {
   const f = useCurrentFrame();
+  const x = raw ? x0 : mapX(x0);
+  const y = raw ? y0 : mapY(y0);
+  const size = fit(text, s0 * 1.12, bg ? 860 : 960);
   if (f < at - 1) return null;
   if (out !== undefined && f > out + 8) return null;
   const s = back(clamp((f - at) / 12));
@@ -86,12 +95,15 @@ export const Pill: React.FC<{ at: number; out?: number; text: string; x: number;
   if (out !== undefined && f > out + 8) return null;
   const s = back(clamp((f - at) / 10));
   const o = out !== undefined ? 1 - clamp((f - out) / 8) : 1;
+  const half = (text.length * size * 0.62 + size * 1.8) / 2;
+  const cx = Math.min(1080 - 70 - half, Math.max(50 + half, x));
+  const cy = Math.min(1600, Math.max(200 + size * 1.5, y));
   return (
     <div
       style={{
         position: "absolute",
-        left: x,
-        top: y,
+        left: cx,
+        top: cy,
         transform: `translate(-50%, -100%) scale(${s})`,
         transformOrigin: "50% 100%",
         opacity: o,
@@ -132,10 +144,10 @@ export const RunChip: React.FC<{ at: number; out?: number; label: string; value:
     <div
       style={{
         position: "absolute",
-        right: 120,
-        top: 70,
+        left: 60,
+        top: 520,
         transform: `scale(${s})`,
-        transformOrigin: "100% 0%",
+        transformOrigin: "0% 0%",
         background: "#ffffff",
         border: `5px solid ${OUTLINE}`,
         borderRadius: 26,
@@ -144,7 +156,7 @@ export const RunChip: React.FC<{ at: number; out?: number; label: string; value:
         fontFamily: FONT_FAMILY,
         fontWeight: 800,
         color: OUTLINE,
-        textAlign: "right",
+        textAlign: "left",
       }}
     >
       <div style={{ fontSize: 24, letterSpacing: 3, opacity: 0.7 }}>{label}</div>
@@ -161,12 +173,12 @@ export const Finish: React.FC<{ wash?: string; washO?: number }> = ({ wash, wash
     <AbsoluteFill style={{ pointerEvents: "none" }}>
       {wash && washO > 0 ? <AbsoluteFill style={{ background: wash, opacity: washO, mixBlendMode: "multiply" }} /> : null}
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(20,8,30,0.42) 100%)" }} />
-      <svg width="1920" height="1080" style={{ position: "absolute", inset: 0, opacity: 0.07, mixBlendMode: "overlay" }}>
+      <svg width="1080" height="1920" style={{ position: "absolute", inset: 0, opacity: 0.07, mixBlendMode: "overlay" }}>
         <filter id={`gr${seed}`}>
           <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={seed} />
           <feColorMatrix type="saturate" values="0" />
         </filter>
-        <rect width="1920" height="1080" filter={`url(#gr${seed})`} />
+        <rect width="1080" height="1920" filter={`url(#gr${seed})`} />
       </svg>
     </AbsoluteFill>
   );

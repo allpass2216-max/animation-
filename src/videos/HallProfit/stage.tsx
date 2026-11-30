@@ -36,8 +36,8 @@ export const Stage: React.FC<{
 }> = ({ c, sky, fog, light, keyDir, span, center, overlay, wash, washO, flash = 1, fill = 0.9, children }) => (
   <AbsoluteFill style={{ background: sky[1] }}>
     <ThreeCanvas
-      width={1920}
-      height={1080}
+      width={1080}
+      height={1920}
       shadows={{ type: THREE.PCFSoftShadowMap }}
       gl={{ antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.15, preserveDrawingBuffer: true }}
       dpr={1}

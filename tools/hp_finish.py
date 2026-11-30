@@ -108,8 +108,8 @@ for line, w, what in CHECKS:
     x = wf(line, w)
     fr = x["startFrame"]
     pb, pa = os.path.join(SCR, f"b{fr}.png"), os.path.join(SCR, f"a{fr}.png")
-    grab(fr - 3, pb, 320)
-    grab(fr + 2, pa, 320)
+    grab(fr - 3, pb, 200)
+    grab(fr + 2, pa, 200)
     # measure: biggest picture change in the window [fr-6, fr+6] must sit within +-2 frames of the word
     diffs = []
     prev = None
@@ -126,25 +126,25 @@ for line, w, what in CHECKS:
 
 # sync-evidence sheet (before / after each word)
 cols = 4
-sheet = Image.new("RGB", (cols * 660, ((len(pairs) + cols - 1) // cols) * 210), "#111")
+sheet = Image.new("RGB", (cols * 420, ((len(pairs) + cols - 1) // cols) * 390), "#111")
 d = ImageDraw.Draw(sheet)
 for i, (pb, pa, lab) in enumerate(pairs):
-    x0, y0 = (i % cols) * 660, (i // cols) * 210
+    x0, y0 = (i % cols) * 420, (i // cols) * 390
     sheet.paste(Image.open(pb), (x0 + 5, y0 + 25))
-    sheet.paste(Image.open(pa), (x0 + 330, y0 + 25))
+    sheet.paste(Image.open(pa), (x0 + 212, y0 + 25))
     d.text((x0 + 8, y0 + 5), f"{lab}: 3 f before | 2 f after", fill="yellow")
 sheet.save(os.path.join(DL, "sync_evidence.png"))
 
 # contact sheet of 12 key words (full-ish size)
 KEY = [(0, "papa"), (0, "athasi"), (1, "kitne"), (3, "kul"), (4, "safai"), (6, "paanch"), (8, "ruko"), (9, "marketing"), (11, "do"), (14, "operating"), (17, "nahi"), (18, "prope")]
-cs = Image.new("RGB", (4 * 640, 3 * 380), "#111")
+cs = Image.new("RGB", (6 * 360, 2 * 665), "#111")
 d = ImageDraw.Draw(cs)
 for i, (l, w) in enumerate(KEY):
     x = wf(l, w)
     p = os.path.join(SCR, f"k{i}.png")
-    grab(x["startFrame"] + 6, p, 640)
-    cs.paste(Image.open(p), ((i % 4) * 640, (i // 4) * 380 + 20))
-    d.text(((i % 4) * 640 + 8, (i // 4) * 380 + 3), f'"{w}"  {x["start"]:.2f}s  f{x["startFrame"]}', fill="yellow")
+    grab(x["startFrame"] + 6, p, 360)
+    cs.paste(Image.open(p), ((i % 6) * 360, (i // 6) * 665 + 22))
+    d.text(((i % 6) * 360 + 8, (i // 6) * 665 + 4), f'"{w}"  {x["start"]:.2f}s  f{x["startFrame"]}', fill="yellow")
 cs.save(os.path.join(DL, "contact_sheet.png"))
 
 # report

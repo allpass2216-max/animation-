@@ -164,7 +164,7 @@ export const S12: React.FC<SceneProps> = ({ from }) => {
       ].map((p, i) => (
         <Tree key={i} p={p as V3} f={f} s={0.9} />
       ))}
-      <Char look={LOOKS.uncle} f={f} p={[4.6, 0, 1.6]} ry={-0.8} e={f > tAth ? "happy" : "think"} pose={{ armR: f > tEk ? [1.5, -0.4] : [2.1, -0.3] }} eyeLook={[-0.6, -0.3]} seed={5} />
+      <Char look={LOOKS.uncle} f={f} p={[1.9, 0, 3.0]} ry={-0.6} e={f > tAth ? "happy" : "think"} pose={{ armR: f > tEk ? [1.5, -0.4] : [2.1, -0.3] }} eyeLook={[-0.6, -0.3]} seed={5} />
     </Stage>
   );
 };
@@ -390,7 +390,7 @@ export const S15: React.FC<SceneProps> = ({ from }) => {
         <>
           {/* RGB-split bars + "PROPE—" cut-off */}
           {Array.from({ length: 7 }).map((_, i) => {
-            const y = (i * 151 + Math.floor(live / 3) * 97) % 1080;
+            const y = (i * 271 + Math.floor(live / 3) * 97) % 1920;
             return (
               <div
                 key={i}
@@ -398,7 +398,7 @@ export const S15: React.FC<SceneProps> = ({ from }) => {
                   position: "absolute",
                   left: 0,
                   top: y,
-                  width: 1920,
+                  width: 1080,
                   height: 10 + ((i * 13) % 30),
                   background: i % 2 ? "rgba(255,0,80,0.35)" : "rgba(0,220,255,0.35)",
                   transform: `translateX(${Math.sin(live * 3 + i) * 60}px)`,
@@ -408,11 +408,11 @@ export const S15: React.FC<SceneProps> = ({ from }) => {
             );
           })}
           <AbsoluteFill style={{ background: "#0d0f2a", opacity: clamp((g - 20) / 40) * 0.55 }} />
-          <div style={{ position: "absolute", left: 960 + Math.sin(live * 5) * 6, top: 560, transform: "translate(-50%,-50%)" }}>
-            <Chip at={tProp} text="PROPE—" x={0} y={0} size={150} color="#ffffff" />
+          <div style={{ position: "absolute", left: 540 + Math.sin(live * 5) * 6, top: 960, transform: "translate(-50%,-50%)" }}>
+            <Chip at={tProp} text="PROPE—" x={0} y={0} size={150} color="#ffffff" raw />
           </div>
-          <div style={{ position: "absolute", left: 960 - 8 + Math.sin(live * 5) * 6, top: 560, transform: "translate(-50%,-50%)", opacity: 0.5, mixBlendMode: "screen" }}>
-            <Chip at={tProp} text="PROPE—" x={0} y={0} size={150} color="#ff2d55" />
+          <div style={{ position: "absolute", left: 540 - 8 + Math.sin(live * 5) * 6, top: 960, transform: "translate(-50%,-50%)", opacity: 0.5, mixBlendMode: "screen" }}>
+            <Chip at={tProp} text="PROPE—" x={0} y={0} size={150} color="#ff2d55" raw />
           </div>
         </>
       ) : null}

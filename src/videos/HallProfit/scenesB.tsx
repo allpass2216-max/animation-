@@ -293,7 +293,7 @@ export const S08b: React.FC<SceneProps> = ({ from }) => {
       <Char
         look={LOOKS.uncle}
         f={f}
-        p={[1.6, 0, 3.7]}
+        p={[0.3, 0, 4.2]}
         ry={-0.6}
         e={f > tKharch ? "worry" : "neutral"}
         eyeLook={f > tFixed ? [-0.6, -0.4] : [0, 0]}
@@ -358,7 +358,7 @@ export const S09: React.FC<SceneProps> = ({ from }) => {
       <Char
         look={LOOKS.uncle}
         f={f}
-        p={[2.5, 0, 1.9]}
+        p={[1.4, 0, 2.6]}
         ry={-0.7}
         e={f > tShaadi ? "happy" : "neutral"}
         pose={{ armR: f > tTeen ? [1.6, -0.5] : undefined }}
@@ -454,9 +454,9 @@ export const S10b: React.FC<SceneProps> = ({ from }) => {
       overlay={
         <>
           <Chip at={0} text="EVENT KA KHARCH" x={960} y={110} size={76} />
-          <Pill at={tSaath} out={tFixed - 2} text="₹60,000" x={rp.x + 260} y={rp.y + 120} dot="#c81e3a" size={50} />
+          <Pill at={tSaath} out={tFixed - 2} text="₹60,000" x={rp.x - 150} y={rp.y + 330} dot="#c81e3a" size={50} />
           <Chip at={tFixed} text="FIXED KHARCH" x={960} y={200} size={76} color="#ffd24a" />
-          <Pill at={tEk} text="₹1,20,000" x={rp.x + 280} y={rp.y + 220} dot="#c81e3a" size={54} />
+          <Pill at={tEk} text="₹1,20,000" x={rp.x - 130} y={rp.y + 430} dot="#c81e3a" size={54} />
         </>
       }
     >
@@ -487,7 +487,7 @@ export const S10b: React.FC<SceneProps> = ({ from }) => {
       <Char
         look={LOOKS.uncle}
         f={f}
-        p={[1.6, 0, -0.9]}
+        p={[0.9, 0, -0.8]}
         ry={-0.5}
         e={f > tEk ? "shock" : f > tSaath ? "worry" : "neutral"}
         eyeLook={[-0.8, -0.3]}

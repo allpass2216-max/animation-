@@ -52,12 +52,20 @@ export const sn = (t: number, seed = 0) =>
 // ---------- camera ----------
 export type CamKey = { f: number; p: V3; t: V3; fov?: number };
 export type CamState = { p: V3; t: V3; fov: number };
+export const VW = 1080, VH = 1920;
+/** 9:16 conversion of a camera designed for 16:9: wider vertical FOV + dolly back along the view line
+    so the subjects keep most of their horizontal room. k = dolly-back factor, lift = target raise (world units). */
+export const vert = (c: CamState, k = 1.35, lift = 0): CamState => {
+  const d = [0, 1, 2].map((i) => c.p[i] - c.t[i]);
+  const t: V3 = [c.t[0], c.t[1] + lift, c.t[2]];
+  return { p: [t[0] + d[0] * k, t[1] + d[1] * k, t[2] + d[2] * k], t, fov: Math.min(80, c.fov * 1.55) };
+};
 const cr = (p0: number, p1: number, p2: number, p3: number, t: number) => {
   const t2 = t * t, t3 = t2 * t;
   return 0.5 * (2 * p1 + (-p0 + p2) * t + (2 * p0 - 5 * p1 + 4 * p2 - p3) * t2 + (-p0 + 3 * p1 - 3 * p2 + p3) * t3);
 };
 /** Catmull-Rom through keys with eased time per segment + smooth noise drift + optional shake */
-export const camAt = (f: number, keys: CamKey[], drift = 0.05, shake?: { at: number; amp: number }[]): CamState => {
+export const camAt = (f: number, keys: CamKey[], drift = 0.05, shake?: { at: number; amp: number }[], vk: { k?: number; lift?: number } = {}): CamState => {
   let i = 0;
   while (i < keys.length - 2 && f > keys[i + 1].f) i++;
   const k1 = keys[i], k2 = keys[Math.min(i + 1, keys.length - 1)];
@@ -66,6 +74,7 @@ export const camAt = (f: number, keys: CamKey[], drift = 0.05, shake?: { at: num
   const P = [0, 1, 2].map((j) => cr(k0.p[j], k1.p[j], k2.p[j], k3.p[j], t)) as V3;
   const T = [0, 1, 2].map((j) => cr(k0.t[j], k1.t[j], k2.t[j], k3.t[j], t)) as V3;
   const fov = lerp(k1.fov ?? 40, k2.fov ?? k1.fov ?? 40, t);
+  const out = (p: V3, tt: V3): CamState => vert({ p, t: tt, fov }, vk.k ?? 1.15, vk.lift ?? 0.35);
   const s = f / 60;
   let sx = sn(s * 0.6, 1) * drift, sy = sn(s * 0.5, 2) * drift * 0.7;
   if (shake) {
@@ -78,8 +87,9 @@ export const camAt = (f: number, keys: CamKey[], drift = 0.05, shake?: { at: num
       }
     }
   }
-  return { p: [P[0] + sx, P[1] + sy, P[2]], t: [T[0] + sx * 0.5, T[1] + sy * 0.5, T[2]], fov };
+  return out([P[0] + sx, P[1] + sy, P[2]], [T[0] + sx * 0.5, T[1] + sy * 0.5, T[2]]);
 };
+
 export const Cam: React.FC<{ c: CamState }> = ({ c }) => {
   const camera = useThree((s) => s.camera) as THREE.PerspectiveCamera;
   const size = useThree((s) => s.size);
@@ -94,9 +104,9 @@ export const Cam: React.FC<{ c: CamState }> = ({ c }) => {
   });
   return null;
 };
-const projCam = new THREE.PerspectiveCamera(40, 16 / 9, 0.1, 400);
+const projCam = new THREE.PerspectiveCamera(40, 9 / 16, 0.1, 400);
 /** world point -> screen px (1920x1080) for overlays */
-export const project = (c: CamState, p: V3, W = 1920, H = 1080) => {
+export const project = (c: CamState, p: V3, W = VW, H = VH) => {
   projCam.position.set(...c.p);
   projCam.fov = c.fov;
   projCam.aspect = W / H;

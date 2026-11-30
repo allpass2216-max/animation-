@@ -136,7 +136,7 @@ export const S01b: React.FC<SceneProps> = ({ from }) => {
       <Char
         look={LOOKS.papa}
         f={f}
-        p={[-1.9, 0, 0.95]}
+        p={[-1.45, 0, 1.1]}
         ry={2.0}
         e={f > tDiye ? "happy" : "neutral"}
         talk={f > 10 && f < tMoney}
@@ -438,7 +438,7 @@ export const S05a: React.FC<SceneProps> = ({ from }) => {
       <Char
         look={LOOKS.sweeper}
         f={f}
-        p={[0.3 + sweep * 0.08, 0, 0.6]}
+        p={[-0.2 + sweep * 0.08, 0, 0.6]}
         ry={0.3}
         e={f > tAath + 30 ? "happy" : "neutral"}
         pose={{ armR: [0.9 + sweep * 0.35, -0.1], armL: [0.9 + sweep * 0.35, 0.2], lean: 0.15, jump: drop(f, tStaff, 16, 1.2) }}
@@ -452,7 +452,7 @@ export const S05a: React.FC<SceneProps> = ({ from }) => {
       <Char
         look={LOOKS.waiter}
         f={f}
-        p={[2.1, 0, 0.3]}
+        p={[1.4, 0, 0.4]}
         ry={-0.4}
         e={f > tAath + 30 ? "happy" : "neutral"}
         pose={{ armR: [1.5, 0.1], armL: [1.5, -0.1], jump: drop(f, tStaff + 6, 16, 1.2) }}
@@ -550,7 +550,7 @@ export const S05b: React.FC<SceneProps> = ({ from }) => {
       {Array.from({ length: 7 }).map((_, i) => (
         <FlyNote key={i} f={f} s={tSaat + i * 4} d={24} a={[2.5, 0.6, 2.5]} b={[-0.8, 2.8, -0.78]} arc={1.2} i={i} />
       ))}
-      <Char look={LOOKS.uncle} f={f} p={[-1.9, 0, 1.1]} ry={0.7} e={f > tSaat ? "worry" : "neutral"} eyeLook={[0.7, 0.3]} pose={{ armR: f > tSaat ? [2.3, -0.4] : undefined }} seed={5} />
+      <Char look={LOOKS.uncle} f={f} p={[-0.8, 0, 1.7]} ry={0.6} e={f > tSaat ? "worry" : "neutral"} eyeLook={[0.7, 0.3]} pose={{ armR: f > tSaat ? [2.3, -0.4] : undefined }} seed={5} />
     </Stage>
   );
 };
@@ -692,8 +692,8 @@ export const S06: React.FC<SceneProps> = ({ from }) => {
       <Char
         look={LOOKS.uncle}
         f={f}
-        p={[-3.9, 0, -1.4]}
-        ry={0.7}
+        p={[-2.4, 0, -2.0]}
+        ry={0.5}
         e={f > tBache ? "happy" : "neutral"}
         pose={{ armR: f > tBache ? [1.3, 0.5] : undefined }}
         seed={5}

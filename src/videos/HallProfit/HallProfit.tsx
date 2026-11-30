@@ -45,9 +45,10 @@ const Hook: React.FC = () => {
   const bump = landed ? 1 + 0.12 * Math.max(0, 1 - (f - land) / 10) : 1;
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
-      <Chip at={0} text="MARRIAGE HALL BOOKING" x={960} y={110} size={64} />
-      <div style={{ position: "absolute", left: 960, top: 225, transform: `translate(-50%,-50%) scale(${bump})` }}>
-        <Chip at={0} text={inr(v)} x={0} y={0} size={128} color={landed ? "#7CFF9B" : "#ffd24a"} />
+      <Chip at={0} text="MARRIAGE HALL" x={540} y={300} size={86} raw />
+      <Chip at={0} text="BOOKING" x={540} y={400} size={70} color="#ffd24a" raw />
+      <div style={{ position: "absolute", left: 540, top: 540, transform: `translate(-50%,-50%) scale(${bump})` }}>
+        <Chip at={0} text={inr(v)} x={0} y={0} size={150} color={landed ? "#7CFF9B" : "#ffd24a"} raw />
       </div>
     </AbsoluteFill>
   );
