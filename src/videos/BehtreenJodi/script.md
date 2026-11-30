@@ -3,7 +3,7 @@
 Status: SCRIPT ONLY (2026-11-30). Waiting for the user's recording voice/behtreenjodi.mp3.
 Genre: EMOTIONAL STORY / reality check. **No puzzle, no A-D, no "answer in the next reel"** (user instruction). The 5 parts
 are kept; FINAL BODY = the payoff, CLIFFHANGER = the closing line + comment ask + follow.
-Voice language: Hinglish (Roman script), 122 words. Handle: **@rehanfact**. Look: HOUSE STYLE v2 (NOTES.md), warm home-verandah evening light.
+Voice language: Hinglish (Roman script), 112 words. Handle: **@rehanfact**. Look: HOUSE STYLE v2 (NOTES.md), warm home-verandah evening light.
 
 ## Reference study: refs/ref20.mp4 (27 s, 720x1280, live action, "Aaj ki sabse behtreen jodi ... #lovebirds")
 Whisper is still blocked and the reel has no captions, so what is SAID could not be understood; studied from 1 fps frames.
@@ -25,35 +25,35 @@ One narrator voice tells the dialogue. (v1 wedding story and v2 two-friends stor
 
 ## Script with parts (for checking)
 **1 HOOK (0-3 s)**
-1. [curious] Beti ne papa se ek sawaal poocha, aur jawab sunkar uski aankhein bhar aayi.
+1. [curious] Beti ne papa se ek sawaal poocha, jawab sunkar aankhein bhar aayi.
 
 **2 BODY**
 2. Pihu boli, papa, mummy itna daantti hain, aap chup kyun rehte ho?
-3. [playful] Papa hanse, pachchees saal se daant hi toh kha raha hoon, ab aadat ho gayi hai.
+3. [playful] Papa hanse, pachchees saal se daant kha raha hoon, ab aadat hai.
 4. Pihu ne phir poocha, sach batao, mummy mein aisa kya dekha?
 
 **3 RE-HOOK**
 5. [softly] Papa chup ho gaye, jab meri naukri gayi thi, sabne saath chhoda, usne nahi.
 
 **4 FINAL BODY (the payoff)**
-6. Apne kangan bech kar ghar chalaya, aur mujhe kabhi chhota mehsoos nahi hone diya.
+6. Kangan bech kar ghar chalaya, aur mujhe kabhi chhota nahi hone diya.
 7. Tabse samjha, uski daant mein bhi, meri fikar hoti hai.
 
 **5 CLIFFHANGER (closing line, improved; no puzzle)**
 8. Behtreen jodi woh nahi jo kabhi na lade, woh hai jo bure waqt mein haath aur kas ke pakad le.
-9. Ye reel apne mummy papa ko bhejo, aur follow karo @rehanfact!
+9. Mummy papa ko ye reel bhejo, follow karo @rehanfact!
 
 ## Clean text for ElevenLabs
 ```
-[curious] Beti ne papa se ek sawaal poocha, aur jawab sunkar uski aankhein bhar aayi.
+[curious] Beti ne papa se ek sawaal poocha, jawab sunkar aankhein bhar aayi.
 Pihu boli, papa, mummy itna daantti hain, aap chup kyun rehte ho?
-[playful] Papa hanse, pachchees saal se daant hi toh kha raha hoon, ab aadat ho gayi hai.
+[playful] Papa hanse, pachchees saal se daant kha raha hoon, ab aadat hai.
 Pihu ne phir poocha, sach batao, mummy mein aisa kya dekha?
 [softly] Papa chup ho gaye, jab meri naukri gayi thi, sabne saath chhoda, usne nahi.
-Apne kangan bech kar ghar chalaya, aur mujhe kabhi chhota mehsoos nahi hone diya.
+Kangan bech kar ghar chalaya, aur mujhe kabhi chhota nahi hone diya.
 Tabse samjha, uski daant mein bhi, meri fikar hoti hai.
 Behtreen jodi woh nahi jo kabhi na lade, woh hai jo bure waqt mein haath aur kas ke pakad le.
-Ye reel apne mummy papa ko bhejo, aur follow karo @rehanfact!
+Mummy papa ko ye reel bhejo, follow karo @rehanfact!
 ```
 
 ## On-screen chips (Roman capitals, 2-4 words) + house-style v2 UI
