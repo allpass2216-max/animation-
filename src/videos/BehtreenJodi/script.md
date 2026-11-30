@@ -3,7 +3,7 @@
 Status: SCRIPT ONLY (2026-11-30). Waiting for the user's recording voice/behtreenjodi.mp3.
 Genre: EMOTIONAL STORY / reality check. **No puzzle, no A-D, no "answer in the next reel"** (user instruction). The 5 parts
 are kept; FINAL BODY = the payoff, CLIFFHANGER = the closing line + comment ask + follow.
-Voice language: Hinglish (Roman script), 111 words. Handle: **@rehanfact**. Look: HOUSE STYLE v2 (NOTES.md), warm hill-village afternoon light.
+Voice language: Hinglish (Roman script), 122 words. Handle: **@rehanfact**. Look: HOUSE STYLE v2 (NOTES.md), warm home-verandah evening light.
 
 ## Reference study: refs/ref20.mp4 (27 s, 720x1280, live action, "Aaj ki sabse behtreen jodi ... #lovebirds")
 Whisper is still blocked and the reel has no captions, so what is SAID could not be understood; studied from 1 fps frames.
@@ -18,67 +18,64 @@ Because it shows real people, nothing of them is used (no look, no names, no lin
 "the best pair sees beyond appearance and limits", with our own cartoon characters, and treats disability with respect:
 the person who can't see is capable and successful, never the joke.
 
-## Our version (v2, user: "us video ke saamne wala script do", i.e. match its FORMAT: two friends sitting face to face,
-a question and an answer, and make it better)
-Same format as the reference (two friends talking on a porch, close-ups, Q and A), our own characters and words: **Kabir**
-asks his school friend **Sunny** (albinism, low vision, quick wit) two blunt questions. Humour comes from Sunny owning it,
-never from mocking him; the emotion comes from the friendship. (v1, the Meera/Arjun wedding story, is replaced.)
-One narrator voice tells the dialogue ("Kabir ne poocha", "Sunny hansa"), so it works with a single ElevenLabs voice.
+## Our version (v3, user: "beti ne papa se poocha", improve the last line)
+Same face-to-face Q and A format as the reference, but the pair is now a **daughter (Pihu) and her Papa**, and the "behtreen
+jodi" she asks about is **Papa and Mummy**. Humour first (Papa's joke), then the emotional reveal, then a stronger last line.
+One narrator voice tells the dialogue. (v1 wedding story and v2 two-friends story are replaced.)
 
 ## Script with parts (for checking)
 **1 HOOK (0-3 s)**
-1. [curious] Do dost, ek seedhi baat, aur jawab ne sabko chup kara diya.
+1. [curious] Beti ne papa se ek sawaal poocha, aur jawab sunkar uski aankhein bhar aayi.
 
 **2 BODY**
-2. Kabir ne Sunny se poocha, log tujhe itna ghoorte hain, bura nahi lagta?
-3. [playful] Sunny hansa, mujhe toh waise bhi kam dikhta hai, ghoorna unki problem hai!
-4. Kabir hans pada, phir poocha, aur jab raasta nahi dikhta, tab?
+2. Pihu boli, papa, mummy itna daantti hain, aap chup kyun rehte ho?
+3. [playful] Papa hanse, pachchees saal se daant hi toh kha raha hoon, ab aadat ho gayi hai.
+4. Pihu ne phir poocha, sach batao, mummy mein aisa kya dekha?
 
 **3 RE-HOOK**
-5. [softly] Sunny ne uske kandhe pe haath rakha, tab tu hota hai na.
+5. [softly] Papa chup ho gaye, jab meri naukri gayi thi, sabne saath chhoda, usne nahi.
 
 **4 FINAL BODY (the payoff)**
-6. School se aaj tak, sadak paar karni ho ya form bharna, Kabir saath raha.
-7. Aur Kabir ke bure din mein, sabse pehle phone Sunny ka aata hai.
+6. Apne kangan bech kar ghar chalaya, aur mujhe kabhi chhota mehsoos nahi hone diya.
+7. Tabse samjha, uski daant mein bhi, meri fikar hoti hai.
 
-**5 CLIFFHANGER (closing line, no puzzle)**
-8. Asli jodi wahi, jo ek doosre ki kami ko, apni zimmedari bana le.
-9. Apne aise dost ko tag karo, aur follow karo @rehanfact!
+**5 CLIFFHANGER (closing line, improved; no puzzle)**
+8. Behtreen jodi woh nahi jo kabhi na lade, woh hai jo bure waqt mein haath aur kas ke pakad le.
+9. Ye reel apne mummy papa ko bhejo, aur follow karo @rehanfact!
 
 ## Clean text for ElevenLabs
 ```
-[curious] Do dost, ek seedhi baat, aur jawab ne sabko chup kara diya.
-Kabir ne Sunny se poocha, log tujhe itna ghoorte hain, bura nahi lagta?
-[playful] Sunny hansa, mujhe toh waise bhi kam dikhta hai, ghoorna unki problem hai!
-Kabir hans pada, phir poocha, aur jab raasta nahi dikhta, tab?
-[softly] Sunny ne uske kandhe pe haath rakha, tab tu hota hai na.
-School se aaj tak, sadak paar karni ho ya form bharna, Kabir saath raha.
-Aur Kabir ke bure din mein, sabse pehle phone Sunny ka aata hai.
-Asli jodi wahi, jo ek doosre ki kami ko, apni zimmedari bana le.
-Apne aise dost ko tag karo, aur follow karo @rehanfact!
+[curious] Beti ne papa se ek sawaal poocha, aur jawab sunkar uski aankhein bhar aayi.
+Pihu boli, papa, mummy itna daantti hain, aap chup kyun rehte ho?
+[playful] Papa hanse, pachchees saal se daant hi toh kha raha hoon, ab aadat ho gayi hai.
+Pihu ne phir poocha, sach batao, mummy mein aisa kya dekha?
+[softly] Papa chup ho gaye, jab meri naukri gayi thi, sabne saath chhoda, usne nahi.
+Apne kangan bech kar ghar chalaya, aur mujhe kabhi chhota mehsoos nahi hone diya.
+Tabse samjha, uski daant mein bhi, meri fikar hoti hai.
+Behtreen jodi woh nahi jo kabhi na lade, woh hai jo bure waqt mein haath aur kas ke pakad le.
+Ye reel apne mummy papa ko bhejo, aur follow karo @rehanfact!
 ```
 
 ## On-screen chips (Roman capitals, 2-4 words) + house-style v2 UI
 | Line | Chips |
 |---|---|
-| 1 | top banner `DO DOST, EK SAWAAL,` / `JAWAB NE CHUP KARAYA` from frame 0 |
-| 2 | name pills `KABIR` · `SUNNY` · `BURA NAHI LAGTA?` |
-| 3 | `GHOORNA UNKI PROBLEM!` (Sunny grins, Kabir laughs) |
-| 4 | `RAASTA NAHI DIKHTA, TAB?` |
-| 5 | `TAB TU HOTA HAI NA` (hand on the shoulder, slow push-in) |
-| 6 | quick flash-cuts with year tags: `SCHOOL` · `SADAK PAAR` · `FORM BHARNA` |
-| 7 | `BURE DIN, PEHLA CALL` (phone screen: SUNNY CALLING) |
-| 8 | `KAMI = ZIMMEDARI` |
-| 9 | `DOST KO TAG KARO` · @rehanfact profile card, Follow tapped |
-Karaoke captions on every word, above the bottom 300 px. Sunny: chunky, very fair skin, white-blond hair and brows, eyes
-half-closed against the light, sunglasses pushed up on his head, sharp smile; Kabir: dark hair, leather jacket over a hoodie.
+| 1 | top banner `BETI KA EK SAWAAL,` / `PAPA KA JAWAB` from frame 0 |
+| 2 | name pills `PIHU` · `PAPA` · `CHUP KYUN RAHTE HO?` |
+| 3 | `25 SAAL KI AADAT!` (Papa laughs; Mummy in the kitchen door rolls her eyes, smiling) |
+| 4 | `MUMMY MEIN KYA DEKHA?` |
+| 5 | `NAUKRI GAYI THI` · flashback tint (warm sepia sheet) |
+| 6 | `KANGAN BECH DIYE` (Mummy hands her gold bangles over a counter) |
+| 7 | `DAANT = FIKAR` |
+| 8 | `LADNA NAHI,` / `HAATH PAKADNA` (Papa's and Mummy's hands clasp, close-up) |
+| 9 | `MUMMY PAPA KO BHEJO` · @rehanfact profile card, Follow tapped |
+Karaoke captions on every word, above the bottom 300 px.
 
 ## Frame 0
-A hill-village porch in late-afternoon sun: wooden pillars painted teal and maroon, a carved railing, mountains behind.
-Kabir (leather jacket, hoodie) shoves Sunny (white shirt, blond hair, sunglasses on his head) playfully and drops down next to
-him on the step; both already laughing. Camera low, side-on to both faces, slow push-in. Banner `DO DOST, EK SAWAAL, /
-JAWAB NE CHUP KARAYA` on screen; a light thump + birdsong + soft guitar at 0 s.
+Evening on a home verandah: Papa (chunky, big head, grey temples, half-sleeve shirt, reading glasses on his head) on a plastic
+chair with tea; Pihu (17, ponytail, college bag) drops onto the step in front of him mid-question, phone in hand; through the
+door Mummy is visible in the kitchen with a ladle. Camera low and side-on to both faces, slow push-in. Banner `BETI KA EK
+SAWAAL, / PAPA KA JAWAB` on screen; a soft thump + kettle whistle + gentle guitar at 0 s.
 
 ## Meaning (no puzzle, so no secret answer)
-A real pair isn't two perfect people: it's two people who turn each other's weak spot into their own job. Sunny laughs off the
-stares; what he can't do alone, Kabir has always done with him, and on Kabir's bad days Sunny is the first call.
+The best couple is not the one that never fights; it's the one that holds on tighter when times are bad. Mummy's scolding is
+her worry for Papa; Papa's silence is his respect for what she did when nobody else stayed.
