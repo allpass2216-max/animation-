@@ -265,7 +265,10 @@
   around the Kdenlive icon, feature cards slide in with 3 stacked colour cards behind, badges blur in.
   Final fix: WINDOWS/MAC/LINUX badges no longer overlap (size 40, LINUX on a second row).
 
-- `HallProfit` (src/videos/HallProfit): 3D FINANCE EXPLAINER (2026-11-30), user's MASTER PROMPT V2 (16:9 1920x1080, 60 fps,
+- `HallProfit` (src/videos/HallProfit): FINAL (2026-11-30) out/HallProfit_vertical.mp4, 72.36 s, -14.0 LUFS, TP -2.5, 4341 f.
+  User then asked for VERTICAL 9:16 ("vartical farme main banao 9.16"): 1080x1920 via kit.vert() (camera fov x1.55 + dolly-back
+  1.15, target lift 0.35) and ui mapX/mapY. Deliverables in deliver/hallprofit (ledger, sync report, contact sheet; mix WAV not committed).
+  3D FINANCE EXPLAINER, user's MASTER PROMPT V2 (originally 16:9 1920x1080, 60 fps,
   NO music, NO watermark/handle/branding, voice never edited). This prompt overrides the reel rules for this video only
   (vertical / 30 fps / music / clean_voice speed-up / watermark do NOT apply). Voice voice/hallprofit.mp3 (ElevenLabs Jessica,
   70.84 s, used unedited) + voice/hallprofit.txt (Roman transliteration of the Hindi script, one sentence per line). The

@@ -24,7 +24,7 @@ def run(cmd):
 
 
 def dur(p, sel="format=duration"):
-    return float(run(["ffprobe", "-v", "error", "-show_entries", sel, "-of", "csv=p=0", p]).stdout.strip().split("\n")[0])
+    return float(run(["ffprobe", "-v", "error", "-show_entries", sel, "-of", "csv=p=0", p]).stdout.strip().split("\n")[0].strip(","))
 
 
 # 1+2 loudness
@@ -37,9 +37,9 @@ stats = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", OUT, "-af", 
 summ = stats[stats.rfind("Summary:"):]
 I = [l for l in summ.split("\n") if l.strip().startswith("I:")][0].split()[1]
 TP = [l for l in summ.split("\n") if l.strip().startswith("Peak:")][0].split()[1]
-nfr = int(run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v:0", "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", OUT]).stdout.strip())
+nfr = int(run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v:0", "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", OUT]).stdout.strip().strip(","))
 vd = dur(OUT, "stream=duration")
-ad = float(run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "stream=duration", "-of", "csv=p=0", OUT]).stdout.strip())
+ad = float(run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "stream=duration", "-of", "csv=p=0", OUT]).stdout.strip().strip(","))
 vfmt = run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=codec_name,profile,pix_fmt,width,height,r_frame_rate", "-of", "json", OUT]).stdout
 
 
