@@ -180,6 +180,10 @@
   cut-paper hills under a paper moon. `Sheet` = lighter sliver offset up-left (paper thickness) + the sheet with a soft
   feDropShadow on the sheet behind; concentric moon sheets, punched-out stars, scalloped pines, paper clouds, contact shadow
   on each landing, fibre texture (feTurbulence). 8 s, no voice. Not a reel yet; reusable if the user picks this style.
+- `BehtreenJodi` (src/videos/BehtreenJodi): SCRIPT ONLY (2026-11-30), ref refs/ref20.mp4 (live-action talk, real people;
+  audio not understood, nothing of them used). Waiting for voice/behtreenjodi.mp3. NO PUZZLE (emotional story). Jaipur: Meera
+  marries Arjun, who can't see; relatives laugh; 5 years later his voice is Jaipur's top radio show and they queue outside.
+  Meaning: real love sees strength and togetherness, not looks or limits. Disability shown with respect. HOUSE STYLE v2.
 - `OyoSecret` (src/videos/OyoSecret): FINAL DONE (2026-11-17). out/oyosecret_final.mp4: 36.1 s, -14.0 LUFS, TP -2.7 dBTP,
   watermark @rehanfact (public/watermark.png now = @rehanfact). Caption + pinned comment in post.md. Part 2: answer A.
   TOON experiment (round heads, stick limbs; composition `OyoSecretToon`, src/lib/ToonCharacter.tsx, src/lib/atmosphere.tsx,
