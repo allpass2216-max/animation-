@@ -3,7 +3,7 @@
 Status: SCRIPT ONLY (2026-11-30). Waiting for the user's recording voice/behtreenjodi.mp3.
 Genre: EMOTIONAL STORY / reality check. **No puzzle, no A-D, no "answer in the next reel"** (user instruction). The 5 parts
 are kept; FINAL BODY = the payoff, CLIFFHANGER = the closing line + comment ask + follow.
-Voice language: Hinglish (Roman script), 117 words. Handle: **@rehanfact**. Look: HOUSE STYLE v2 (NOTES.md), warm hill-village afternoon light.
+Voice language: Hinglish (Roman script), 111 words. Handle: **@rehanfact**. Look: HOUSE STYLE v2 (NOTES.md), warm hill-village afternoon light.
 
 ## Reference study: refs/ref20.mp4 (27 s, 720x1280, live action, "Aaj ki sabse behtreen jodi ... #lovebirds")
 Whisper is still blocked and the reel has no captions, so what is SAID could not be understood; studied from 1 fps frames.
@@ -31,14 +31,14 @@ One narrator voice tells the dialogue ("Kabir ne poocha", "Sunny hansa"), so it 
 
 **2 BODY**
 2. Kabir ne Sunny se poocha, log tujhe itna ghoorte hain, bura nahi lagta?
-3. [playful] Sunny hansa, bhai mujhe toh waise bhi kam dikhta hai, ghoorne ki problem unki hai!
-4. Kabir bhi hans pada, phir poocha, aur jab raasta nahi dikhta, tab?
+3. [playful] Sunny hansa, mujhe toh waise bhi kam dikhta hai, ghoorna unki problem hai!
+4. Kabir hans pada, phir poocha, aur jab raasta nahi dikhta, tab?
 
 **3 RE-HOOK**
 5. [softly] Sunny ne uske kandhe pe haath rakha, tab tu hota hai na.
 
 **4 FINAL BODY (the payoff)**
-6. School se aaj tak, sadak paar karni ho, ya form bharna ho, Kabir kabhi peeche nahi hata.
+6. School se aaj tak, sadak paar karni ho ya form bharna, Kabir saath raha.
 7. Aur Kabir ke bure din mein, sabse pehle phone Sunny ka aata hai.
 
 **5 CLIFFHANGER (closing line, no puzzle)**
@@ -49,10 +49,10 @@ One narrator voice tells the dialogue ("Kabir ne poocha", "Sunny hansa"), so it 
 ```
 [curious] Do dost, ek seedhi baat, aur jawab ne sabko chup kara diya.
 Kabir ne Sunny se poocha, log tujhe itna ghoorte hain, bura nahi lagta?
-[playful] Sunny hansa, bhai mujhe toh waise bhi kam dikhta hai, ghoorne ki problem unki hai!
-Kabir bhi hans pada, phir poocha, aur jab raasta nahi dikhta, tab?
+[playful] Sunny hansa, mujhe toh waise bhi kam dikhta hai, ghoorna unki problem hai!
+Kabir hans pada, phir poocha, aur jab raasta nahi dikhta, tab?
 [softly] Sunny ne uske kandhe pe haath rakha, tab tu hota hai na.
-School se aaj tak, sadak paar karni ho, ya form bharna ho, Kabir kabhi peeche nahi hata.
+School se aaj tak, sadak paar karni ho ya form bharna, Kabir saath raha.
 Aur Kabir ke bure din mein, sabse pehle phone Sunny ka aata hai.
 Asli jodi wahi, jo ek doosre ki kami ko, apni zimmedari bana le.
 Apne aise dost ko tag karo, aur follow karo @rehanfact!
