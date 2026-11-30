@@ -19,12 +19,14 @@ import { JaaduRubber, JAADURUBBER_DURATION } from "./videos/JaaduRubber/JaaduRub
 import { TankiRassi, TankiRassiGolden, TANKIRASSI_DURATION } from "./videos/TankiRassi/TankiRassi";
 import { SavannaTest, SAVANNA_DURATION } from "./videos/SavannaTest/SavannaTest";
 import { SajdaRaat, SAJDARAAT_DURATION } from "./videos/SajdaRaat/SajdaRaat";
+import { HallProfit, HALLPROFIT_DURATION } from "./videos/HallProfit/HallProfit";
 import { FreeEditor, FREEEDITOR_DURATION } from "./videos/FreeEditor/FreeEditor";
 
 // Register every video here. One folder per video in src/videos/<name>/.
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition id="HallProfit" component={HallProfit} durationInFrames={HALLPROFIT_DURATION} fps={60} width={1920} height={1080} />
       <Composition
         id="Test"
         component={Test}

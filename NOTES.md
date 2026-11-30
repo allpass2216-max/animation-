@@ -265,6 +265,21 @@
   around the Kdenlive icon, feature cards slide in with 3 stacked colour cards behind, badges blur in.
   Final fix: WINDOWS/MAC/LINUX badges no longer overlap (size 40, LINUX on a second row).
 
+- `HallProfit` (src/videos/HallProfit): 3D FINANCE EXPLAINER (2026-11-30), user's MASTER PROMPT V2 (16:9 1920x1080, 60 fps,
+  NO music, NO watermark/handle/branding, voice never edited). This prompt overrides the reel rules for this video only
+  (vertical / 30 fps / music / clean_voice speed-up / watermark do NOT apply). Voice voice/hallprofit.mp3 (ElevenLabs Jessica,
+  70.84 s, used unedited) + voice/hallprofit.txt (Roman transliteration of the Hindi script, one sentence per line). The
+  recording deliberately stops mid-word on "Prope..." (cliffhanger), built as recorded.
+  Timing: whisper/vosk model hosts blocked -> allosaurus-align (161 words) + energy-VAD snap of 6 sentence starts ->
+  src/videos/HallProfit/timeline.json (word start/end, line, frames @60). Scenes/cues read it via W(line, word).
+  Renderer: real 3D = @remotion/three + three 0.171 + @react-three/fiber 9 (render with --gl=angle). Kit: kit.tsx (geometry cache,
+  inverted-hull ink outlines, Catmull-Rom eased camera + smooth-noise drift + shake, chibi Char rig with expressions/blinks/
+  walk/breathing, money kit: Note/Bundle/Stack/Coin/CoinTower/Bin, props, HallBuilding), stage.tsx (canvas, sky dome, fog,
+  key/hemi/rim + camera fill light), ui.tsx (sharp overlay chips/pills/running chip, vignette + grain), sfx.tsx (cues on word
+  frames), SFX from tools/make_sfx_hp.py (public/sfx/hp_*.wav, procedural, non-musical). 20 scenes / 19 sets:
+  deliver/hallprofit/scene_ledger.md. Not done: true DOF and motion blur (fog haze + cut streaks instead).
+  Allosaurus install on py3.13: unicodecsv wheel fails -> copy the unicodecsv module from its sdist into site-packages, then pip install allosaurus.
+
 ## HOUSE STYLE v2 (user request 2026-11-27, from refs/ref15.mp4 "120 ki speed, kisko maaroge?")
 Use this FORMAT and production quality for every new video. Copyright (CLAUDE.md): take only the format and quality, never
 that channel's characters, their designs, its name/mascot/branding or its scenes. Our own characters, our own handle.

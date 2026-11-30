@@ -1,0 +1,1424 @@
+{
+ "audio": "voice/hallprofit.mp3",
+ "duration": 70.844082,
+ "fps": 60,
+ "source": "allosaurus-align + energy VAD snap",
+ "words": [
+  {
+   "word": "shaadi",
+   "line": 0,
+   "start": 0.09,
+   "end": 0.405,
+   "startFrame": 5,
+   "endFrame": 24
+  },
+  {
+   "word": "mein",
+   "line": 0,
+   "start": 0.45,
+   "end": 0.57,
+   "startFrame": 27,
+   "endFrame": 34
+  },
+  {
+   "word": "tumhare",
+   "line": 0,
+   "start": 0.57,
+   "end": 0.975,
+   "startFrame": 34,
+   "endFrame": 58
+  },
+  {
+   "word": "papa",
+   "line": 0,
+   "start": 1.02,
+   "end": 1.335,
+   "startFrame": 61,
+   "endFrame": 80
+  },
+  {
+   "word": "ne",
+   "line": 0,
+   "start": 1.41,
+   "end": 1.515,
+   "startFrame": 85,
+   "endFrame": 91
+  },
+  {
+   "word": "marriage",
+   "line": 0,
+   "start": 1.86,
+   "end": 2.145,
+   "startFrame": 112,
+   "endFrame": 129
+  },
+  {
+   "word": "hall",
+   "line": 0,
+   "start": 2.19,
+   "end": 2.355,
+   "startFrame": 131,
+   "endFrame": 141
+  },
+  {
+   "word": "ki",
+   "line": 0,
+   "start": 2.46,
+   "end": 2.565,
+   "startFrame": 148,
+   "endFrame": 154
+  },
+  {
+   "word": "booking",
+   "line": 0,
+   "start": 2.64,
+   "end": 2.925,
+   "startFrame": 158,
+   "endFrame": 176
+  },
+  {
+   "word": "ke",
+   "line": 0,
+   "start": 2.97,
+   "end": 3.03,
+   "startFrame": 178,
+   "endFrame": 182
+  },
+  {
+   "word": "athasi",
+   "line": 0,
+   "start": 3.03,
+   "end": 3.855,
+   "startFrame": 182,
+   "endFrame": 231
+  },
+  {
+   "word": "hazaar",
+   "line": 0,
+   "start": 3.93,
+   "end": 4.155,
+   "startFrame": 236,
+   "endFrame": 249
+  },
+  {
+   "word": "rupaye",
+   "line": 0,
+   "start": 4.2,
+   "end": 4.485,
+   "startFrame": 252,
+   "endFrame": 269
+  },
+  {
+   "word": "diye",
+   "line": 0,
+   "start": 4.53,
+   "end": 4.635,
+   "startFrame": 272,
+   "endFrame": 278
+  },
+  {
+   "word": "ab",
+   "line": 1,
+   "start": 5.33,
+   "end": 5.45,
+   "startFrame": 320,
+   "endFrame": 327
+  },
+  {
+   "word": "socho",
+   "line": 1,
+   "start": 5.49,
+   "end": 5.775,
+   "startFrame": 329,
+   "endFrame": 346
+  },
+  {
+   "word": "hall",
+   "line": 1,
+   "start": 6.3,
+   "end": 6.525,
+   "startFrame": 378,
+   "endFrame": 392
+  },
+  {
+   "word": "wale",
+   "line": 1,
+   "start": 6.54,
+   "end": 6.75,
+   "startFrame": 392,
+   "endFrame": 405
+  },
+  {
+   "word": "uncle",
+   "line": 1,
+   "start": 6.75,
+   "end": 6.83,
+   "startFrame": 405,
+   "endFrame": 410
+  },
+  {
+   "word": "ne",
+   "line": 1,
+   "start": 6.87,
+   "end": 7.095,
+   "startFrame": 412,
+   "endFrame": 426
+  },
+  {
+   "word": "ek",
+   "line": 1,
+   "start": 7.23,
+   "end": 7.31,
+   "startFrame": 434,
+   "endFrame": 439
+  },
+  {
+   "word": "shaadi",
+   "line": 1,
+   "start": 7.77,
+   "end": 8.055,
+   "startFrame": 466,
+   "endFrame": 483
+  },
+  {
+   "word": "se",
+   "line": 1,
+   "start": 8.13,
+   "end": 8.235,
+   "startFrame": 488,
+   "endFrame": 494
+  },
+  {
+   "word": "kitne",
+   "line": 1,
+   "start": 8.34,
+   "end": 8.655,
+   "startFrame": 500,
+   "endFrame": 519
+  },
+  {
+   "word": "paise",
+   "line": 1,
+   "start": 8.67,
+   "end": 8.955,
+   "startFrame": 520,
+   "endFrame": 537
+  },
+  {
+   "word": "kamaaye",
+   "line": 1,
+   "start": 8.97,
+   "end": 9.255,
+   "startFrame": 538,
+   "endFrame": 555
+  },
+  {
+   "word": "maan",
+   "line": 2,
+   "start": 9.99,
+   "end": 10.185,
+   "startFrame": 599,
+   "endFrame": 611
+  },
+  {
+   "word": "lo",
+   "line": 2,
+   "start": 10.23,
+   "end": 10.335,
+   "startFrame": 614,
+   "endFrame": 620
+  },
+  {
+   "word": "hall",
+   "line": 2,
+   "start": 10.77,
+   "end": 10.995,
+   "startFrame": 646,
+   "endFrame": 660
+  },
+  {
+   "word": "sirf",
+   "line": 2,
+   "start": 11.13,
+   "end": 11.34,
+   "startFrame": 668,
+   "endFrame": 680
+  },
+  {
+   "word": "jagah",
+   "line": 2,
+   "start": 11.34,
+   "end": 11.715,
+   "startFrame": 680,
+   "endFrame": 703
+  },
+  {
+   "word": "kiraye",
+   "line": 2,
+   "start": 11.79,
+   "end": 12.045,
+   "startFrame": 707,
+   "endFrame": 723
+  },
+  {
+   "word": "par",
+   "line": 2,
+   "start": 12.12,
+   "end": 12.285,
+   "startFrame": 727,
+   "endFrame": 737
+  },
+  {
+   "word": "deta",
+   "line": 2,
+   "start": 12.3,
+   "end": 12.555,
+   "startFrame": 738,
+   "endFrame": 753
+  },
+  {
+   "word": "hai",
+   "line": 2,
+   "start": 12.63,
+   "end": 12.735,
+   "startFrame": 758,
+   "endFrame": 764
+  },
+  {
+   "word": "athasi",
+   "line": 3,
+   "start": 13.29,
+   "end": 13.785,
+   "startFrame": 797,
+   "endFrame": 827
+  },
+  {
+   "word": "hazaar",
+   "line": 3,
+   "start": 13.83,
+   "end": 14.055,
+   "startFrame": 830,
+   "endFrame": 843
+  },
+  {
+   "word": "rupaye",
+   "line": 3,
+   "start": 14.1,
+   "end": 14.715,
+   "startFrame": 846,
+   "endFrame": 883
+  },
+  {
+   "word": "uski",
+   "line": 3,
+   "start": 14.73,
+   "end": 14.835,
+   "startFrame": 884,
+   "endFrame": 890
+  },
+  {
+   "word": "kul",
+   "line": 3,
+   "start": 14.97,
+   "end": 15.135,
+   "startFrame": 898,
+   "endFrame": 908
+  },
+  {
+   "word": "kamaai",
+   "line": 3,
+   "start": 15.21,
+   "end": 15.42,
+   "startFrame": 913,
+   "endFrame": 925
+  },
+  {
+   "word": "hui",
+   "line": 3,
+   "start": 15.42,
+   "end": 15.705,
+   "startFrame": 925,
+   "endFrame": 942
+  },
+  {
+   "word": "ab",
+   "line": 4,
+   "start": 16.29,
+   "end": 16.44,
+   "startFrame": 977,
+   "endFrame": 986
+  },
+  {
+   "word": "isme",
+   "line": 4,
+   "start": 16.44,
+   "end": 16.695,
+   "startFrame": 986,
+   "endFrame": 1002
+  },
+  {
+   "word": "se",
+   "line": 4,
+   "start": 16.74,
+   "end": 16.875,
+   "startFrame": 1004,
+   "endFrame": 1012
+  },
+  {
+   "word": "staff",
+   "line": 4,
+   "start": 17.19,
+   "end": 17.655,
+   "startFrame": 1031,
+   "endFrame": 1059
+  },
+  {
+   "word": "aur",
+   "line": 4,
+   "start": 17.76,
+   "end": 17.865,
+   "startFrame": 1066,
+   "endFrame": 1072
+  },
+  {
+   "word": "safai",
+   "line": 4,
+   "start": 17.94,
+   "end": 18.195,
+   "startFrame": 1076,
+   "endFrame": 1092
+  },
+  {
+   "word": "ke",
+   "line": 4,
+   "start": 18.21,
+   "end": 18.495,
+   "startFrame": 1093,
+   "endFrame": 1110
+  },
+  {
+   "word": "aath",
+   "line": 4,
+   "start": 18.69,
+   "end": 18.915,
+   "startFrame": 1121,
+   "endFrame": 1135
+  },
+  {
+   "word": "hazaar",
+   "line": 4,
+   "start": 18.93,
+   "end": 19.125,
+   "startFrame": 1136,
+   "endFrame": 1148
+  },
+  {
+   "word": "rupaye",
+   "line": 4,
+   "start": 19.17,
+   "end": 19.455,
+   "startFrame": 1150,
+   "endFrame": 1167
+  },
+  {
+   "word": "bijli",
+   "line": 5,
+   "start": 20.07,
+   "end": 20.415,
+   "startFrame": 1204,
+   "endFrame": 1225
+  },
+  {
+   "word": "aur",
+   "line": 5,
+   "start": 20.58,
+   "end": 20.685,
+   "startFrame": 1235,
+   "endFrame": 1241
+  },
+  {
+   "word": "AC",
+   "line": 5,
+   "start": 20.79,
+   "end": 21.075,
+   "startFrame": 1247,
+   "endFrame": 1264
+  },
+  {
+   "word": "ke",
+   "line": 5,
+   "start": 21.15,
+   "end": 21.255,
+   "startFrame": 1269,
+   "endFrame": 1275
+  },
+  {
+   "word": "saat",
+   "line": 5,
+   "start": 21.42,
+   "end": 21.66,
+   "startFrame": 1285,
+   "endFrame": 1300
+  },
+  {
+   "word": "hazaar",
+   "line": 5,
+   "start": 21.66,
+   "end": 21.945,
+   "startFrame": 1300,
+   "endFrame": 1317
+  },
+  {
+   "word": "rupaye",
+   "line": 5,
+   "start": 21.96,
+   "end": 22.215,
+   "startFrame": 1318,
+   "endFrame": 1333
+  },
+  {
+   "word": "maintenance",
+   "line": 6,
+   "start": 22.8,
+   "end": 23.295,
+   "startFrame": 1368,
+   "endFrame": 1398
+  },
+  {
+   "word": "aur",
+   "line": 6,
+   "start": 23.34,
+   "end": 23.565,
+   "startFrame": 1400,
+   "endFrame": 1414
+  },
+  {
+   "word": "dusre",
+   "line": 6,
+   "start": 23.64,
+   "end": 23.955,
+   "startFrame": 1418,
+   "endFrame": 1437
+  },
+  {
+   "word": "kharch",
+   "line": 6,
+   "start": 24.03,
+   "end": 24.375,
+   "startFrame": 1442,
+   "endFrame": 1462
+  },
+  {
+   "word": "paanch",
+   "line": 6,
+   "start": 24.54,
+   "end": 24.795,
+   "startFrame": 1472,
+   "endFrame": 1488
+  },
+  {
+   "word": "hazaar",
+   "line": 6,
+   "start": 24.81,
+   "end": 25.005,
+   "startFrame": 1489,
+   "endFrame": 1500
+  },
+  {
+   "word": "rupaye",
+   "line": 6,
+   "start": 25.05,
+   "end": 25.305,
+   "startFrame": 1503,
+   "endFrame": 1518
+  },
+  {
+   "word": "yaani",
+   "line": 7,
+   "start": 25.86,
+   "end": 26.39,
+   "startFrame": 1552,
+   "endFrame": 1583
+  },
+  {
+   "word": "ek",
+   "line": 7,
+   "start": 26.55,
+   "end": 26.78,
+   "startFrame": 1593,
+   "endFrame": 1607
+  },
+  {
+   "word": "shaadi",
+   "line": 7,
+   "start": 26.82,
+   "end": 27.135,
+   "startFrame": 1609,
+   "endFrame": 1628
+  },
+  {
+   "word": "ke",
+   "line": 7,
+   "start": 27.18,
+   "end": 27.285,
+   "startFrame": 1631,
+   "endFrame": 1637
+  },
+  {
+   "word": "baad",
+   "line": 7,
+   "start": 27.33,
+   "end": 27.585,
+   "startFrame": 1640,
+   "endFrame": 1655
+  },
+  {
+   "word": "bache",
+   "line": 7,
+   "start": 27.63,
+   "end": 28.215,
+   "startFrame": 1658,
+   "endFrame": 1693
+  },
+  {
+   "word": "adsath",
+   "line": 7,
+   "start": 28.29,
+   "end": 28.455,
+   "startFrame": 1697,
+   "endFrame": 1707
+  },
+  {
+   "word": "hazaar",
+   "line": 7,
+   "start": 28.5,
+   "end": 28.755,
+   "startFrame": 1710,
+   "endFrame": 1725
+  },
+  {
+   "word": "rupaye",
+   "line": 7,
+   "start": 28.8,
+   "end": 29.085,
+   "startFrame": 1728,
+   "endFrame": 1745
+  },
+  {
+   "word": "lekin",
+   "line": 8,
+   "start": 29.7,
+   "end": 29.925,
+   "startFrame": 1782,
+   "endFrame": 1796
+  },
+  {
+   "word": "ruko",
+   "line": 8,
+   "start": 29.94,
+   "end": 30.165,
+   "startFrame": 1796,
+   "endFrame": 1810
+  },
+  {
+   "word": "ye",
+   "line": 8,
+   "start": 30.69,
+   "end": 30.825,
+   "startFrame": 1841,
+   "endFrame": 1850
+  },
+  {
+   "word": "abhi",
+   "line": 8,
+   "start": 30.93,
+   "end": 31.065,
+   "startFrame": 1856,
+   "endFrame": 1864
+  },
+  {
+   "word": "pura",
+   "line": 8,
+   "start": 31.2,
+   "end": 31.455,
+   "startFrame": 1872,
+   "endFrame": 1887
+  },
+  {
+   "word": "profit",
+   "line": 8,
+   "start": 31.5,
+   "end": 31.875,
+   "startFrame": 1890,
+   "endFrame": 1912
+  },
+  {
+   "word": "nahi",
+   "line": 8,
+   "start": 31.89,
+   "end": 31.995,
+   "startFrame": 1913,
+   "endFrame": 1920
+  },
+  {
+   "word": "hai",
+   "line": 8,
+   "start": 32.19,
+   "end": 32.27,
+   "startFrame": 1931,
+   "endFrame": 1936
+  },
+  {
+   "word": "hall",
+   "line": 9,
+   "start": 32.82,
+   "end": 33.045,
+   "startFrame": 1969,
+   "endFrame": 1983
+  },
+  {
+   "word": "ka",
+   "line": 9,
+   "start": 33.15,
+   "end": 33.255,
+   "startFrame": 1989,
+   "endFrame": 1995
+  },
+  {
+   "word": "mahine",
+   "line": 9,
+   "start": 33.27,
+   "end": 33.735,
+   "startFrame": 1996,
+   "endFrame": 2024
+  },
+  {
+   "word": "ka",
+   "line": 9,
+   "start": 33.78,
+   "end": 33.885,
+   "startFrame": 2027,
+   "endFrame": 2033
+  },
+  {
+   "word": "rent",
+   "line": 9,
+   "start": 33.99,
+   "end": 34.335,
+   "startFrame": 2039,
+   "endFrame": 2060
+  },
+  {
+   "word": "ya",
+   "line": 9,
+   "start": 34.44,
+   "end": 34.575,
+   "startFrame": 2066,
+   "endFrame": 2074
+  },
+  {
+   "word": "loan",
+   "line": 9,
+   "start": 34.71,
+   "end": 34.965,
+   "startFrame": 2083,
+   "endFrame": 2098
+  },
+  {
+   "word": "EMI",
+   "line": 9,
+   "start": 35.07,
+   "end": 35.385,
+   "startFrame": 2104,
+   "endFrame": 2123
+  },
+  {
+   "word": "marketing",
+   "line": 9,
+   "start": 36.0,
+   "end": 36.525,
+   "startFrame": 2160,
+   "endFrame": 2192
+  },
+  {
+   "word": "aur",
+   "line": 9,
+   "start": 36.9,
+   "end": 37.005,
+   "startFrame": 2214,
+   "endFrame": 2220
+  },
+  {
+   "word": "baaki",
+   "line": 9,
+   "start": 37.11,
+   "end": 37.455,
+   "startFrame": 2227,
+   "endFrame": 2247
+  },
+  {
+   "word": "fixed",
+   "line": 9,
+   "start": 37.59,
+   "end": 37.815,
+   "startFrame": 2255,
+   "endFrame": 2269
+  },
+  {
+   "word": "kharch",
+   "line": 9,
+   "start": 37.92,
+   "end": 38.025,
+   "startFrame": 2275,
+   "endFrame": 2282
+  },
+  {
+   "word": "bhi",
+   "line": 9,
+   "start": 38.16,
+   "end": 38.295,
+   "startFrame": 2290,
+   "endFrame": 2298
+  },
+  {
+   "word": "hote",
+   "line": 9,
+   "start": 38.31,
+   "end": 38.565,
+   "startFrame": 2299,
+   "endFrame": 2314
+  },
+  {
+   "word": "hain",
+   "line": 9,
+   "start": 38.58,
+   "end": 38.8,
+   "startFrame": 2315,
+   "endFrame": 2328
+  },
+  {
+   "word": "maan",
+   "line": 10,
+   "start": 39.31,
+   "end": 39.55,
+   "startFrame": 2359,
+   "endFrame": 2373
+  },
+  {
+   "word": "lo",
+   "line": 10,
+   "start": 39.57,
+   "end": 39.705,
+   "startFrame": 2374,
+   "endFrame": 2382
+  },
+  {
+   "word": "mahine",
+   "line": 10,
+   "start": 39.99,
+   "end": 40.335,
+   "startFrame": 2399,
+   "endFrame": 2420
+  },
+  {
+   "word": "mein",
+   "line": 10,
+   "start": 40.35,
+   "end": 40.455,
+   "startFrame": 2421,
+   "endFrame": 2427
+  },
+  {
+   "word": "teen",
+   "line": 10,
+   "start": 40.5,
+   "end": 40.785,
+   "startFrame": 2430,
+   "endFrame": 2447
+  },
+  {
+   "word": "shaadiyan",
+   "line": 10,
+   "start": 40.86,
+   "end": 41.235,
+   "startFrame": 2452,
+   "endFrame": 2474
+  },
+  {
+   "word": "huin",
+   "line": 10,
+   "start": 41.4,
+   "end": 41.48,
+   "startFrame": 2484,
+   "endFrame": 2489
+  },
+  {
+   "word": "kul",
+   "line": 11,
+   "start": 42.0,
+   "end": 42.195,
+   "startFrame": 2520,
+   "endFrame": 2532
+  },
+  {
+   "word": "revenue",
+   "line": 11,
+   "start": 42.3,
+   "end": 42.645,
+   "startFrame": 2538,
+   "endFrame": 2559
+  },
+  {
+   "word": "do",
+   "line": 11,
+   "start": 43.02,
+   "end": 43.125,
+   "startFrame": 2581,
+   "endFrame": 2588
+  },
+  {
+   "word": "lakh",
+   "line": 11,
+   "start": 43.26,
+   "end": 43.545,
+   "startFrame": 2596,
+   "endFrame": 2613
+  },
+  {
+   "word": "chausath",
+   "line": 11,
+   "start": 43.62,
+   "end": 44.025,
+   "startFrame": 2617,
+   "endFrame": 2642
+  },
+  {
+   "word": "hazaar",
+   "line": 11,
+   "start": 44.04,
+   "end": 44.265,
+   "startFrame": 2642,
+   "endFrame": 2656
+  },
+  {
+   "word": "rupaye",
+   "line": 11,
+   "start": 44.31,
+   "end": 44.565,
+   "startFrame": 2659,
+   "endFrame": 2674
+  },
+  {
+   "word": "event",
+   "line": 12,
+   "start": 45.12,
+   "end": 45.465,
+   "startFrame": 2707,
+   "endFrame": 2728
+  },
+  {
+   "word": "ka",
+   "line": 12,
+   "start": 45.48,
+   "end": 45.56,
+   "startFrame": 2729,
+   "endFrame": 2734
+  },
+  {
+   "word": "kharch",
+   "line": 12,
+   "start": 45.63,
+   "end": 45.975,
+   "startFrame": 2738,
+   "endFrame": 2758
+  },
+  {
+   "word": "saath",
+   "line": 12,
+   "start": 46.2,
+   "end": 46.47,
+   "startFrame": 2772,
+   "endFrame": 2788
+  },
+  {
+   "word": "hazaar",
+   "line": 12,
+   "start": 46.47,
+   "end": 46.695,
+   "startFrame": 2788,
+   "endFrame": 2802
+  },
+  {
+   "word": "rupaye",
+   "line": 12,
+   "start": 46.74,
+   "end": 47.025,
+   "startFrame": 2804,
+   "endFrame": 2822
+  },
+  {
+   "word": "aur",
+   "line": 13,
+   "start": 47.52,
+   "end": 47.625,
+   "startFrame": 2851,
+   "endFrame": 2858
+  },
+  {
+   "word": "mahine",
+   "line": 13,
+   "start": 47.67,
+   "end": 48.015,
+   "startFrame": 2860,
+   "endFrame": 2881
+  },
+  {
+   "word": "ke",
+   "line": 13,
+   "start": 48.06,
+   "end": 48.165,
+   "startFrame": 2884,
+   "endFrame": 2890
+  },
+  {
+   "word": "fixed",
+   "line": 13,
+   "start": 48.3,
+   "end": 48.525,
+   "startFrame": 2898,
+   "endFrame": 2912
+  },
+  {
+   "word": "kharch",
+   "line": 13,
+   "start": 48.6,
+   "end": 48.945,
+   "startFrame": 2916,
+   "endFrame": 2937
+  },
+  {
+   "word": "ek",
+   "line": 13,
+   "start": 49.32,
+   "end": 49.545,
+   "startFrame": 2959,
+   "endFrame": 2973
+  },
+  {
+   "word": "lakh",
+   "line": 13,
+   "start": 49.62,
+   "end": 49.875,
+   "startFrame": 2977,
+   "endFrame": 2992
+  },
+  {
+   "word": "bees",
+   "line": 13,
+   "start": 50.04,
+   "end": 50.265,
+   "startFrame": 3002,
+   "endFrame": 3016
+  },
+  {
+   "word": "hazaar",
+   "line": 13,
+   "start": 50.28,
+   "end": 50.505,
+   "startFrame": 3017,
+   "endFrame": 3030
+  },
+  {
+   "word": "rupaye",
+   "line": 13,
+   "start": 50.55,
+   "end": 50.835,
+   "startFrame": 3033,
+   "endFrame": 3050
+  },
+  {
+   "word": "ab",
+   "line": 14,
+   "start": 51.42,
+   "end": 51.585,
+   "startFrame": 3085,
+   "endFrame": 3095
+  },
+  {
+   "word": "uncle",
+   "line": 14,
+   "start": 51.66,
+   "end": 51.915,
+   "startFrame": 3100,
+   "endFrame": 3115
+  },
+  {
+   "word": "ke",
+   "line": 14,
+   "start": 52.02,
+   "end": 52.08,
+   "startFrame": 3121,
+   "endFrame": 3125
+  },
+  {
+   "word": "paas",
+   "line": 14,
+   "start": 52.08,
+   "end": 52.305,
+   "startFrame": 3125,
+   "endFrame": 3138
+  },
+  {
+   "word": "bacha",
+   "line": 14,
+   "start": 52.35,
+   "end": 52.455,
+   "startFrame": 3141,
+   "endFrame": 3147
+  },
+  {
+   "word": "chaurasi",
+   "line": 14,
+   "start": 52.5,
+   "end": 53.295,
+   "startFrame": 3150,
+   "endFrame": 3198
+  },
+  {
+   "word": "hazaar",
+   "line": 14,
+   "start": 53.34,
+   "end": 53.565,
+   "startFrame": 3200,
+   "endFrame": 3214
+  },
+  {
+   "word": "rupaye",
+   "line": 14,
+   "start": 53.61,
+   "end": 53.895,
+   "startFrame": 3217,
+   "endFrame": 3234
+  },
+  {
+   "word": "operating",
+   "line": 14,
+   "start": 54.48,
+   "end": 55.005,
+   "startFrame": 3269,
+   "endFrame": 3300
+  },
+  {
+   "word": "profit",
+   "line": 14,
+   "start": 55.05,
+   "end": 55.545,
+   "startFrame": 3303,
+   "endFrame": 3333
+  },
+  {
+   "word": "yaani",
+   "line": 15,
+   "start": 56.04,
+   "end": 56.385,
+   "startFrame": 3362,
+   "endFrame": 3383
+  },
+  {
+   "word": "is",
+   "line": 15,
+   "start": 56.76,
+   "end": 56.925,
+   "startFrame": 3406,
+   "endFrame": 3416
+  },
+  {
+   "word": "udaharan",
+   "line": 15,
+   "start": 56.94,
+   "end": 57.375,
+   "startFrame": 3416,
+   "endFrame": 3442
+  },
+  {
+   "word": "mein",
+   "line": 15,
+   "start": 57.42,
+   "end": 57.525,
+   "startFrame": 3445,
+   "endFrame": 3452
+  },
+  {
+   "word": "ek",
+   "line": 15,
+   "start": 57.9,
+   "end": 57.98,
+   "startFrame": 3474,
+   "endFrame": 3479
+  },
+  {
+   "word": "shaadi",
+   "line": 15,
+   "start": 58.02,
+   "end": 58.335,
+   "startFrame": 3481,
+   "endFrame": 3500
+  },
+  {
+   "word": "se",
+   "line": 15,
+   "start": 58.41,
+   "end": 58.515,
+   "startFrame": 3505,
+   "endFrame": 3511
+  },
+  {
+   "word": "ausatan",
+   "line": 15,
+   "start": 58.77,
+   "end": 59.235,
+   "startFrame": 3526,
+   "endFrame": 3554
+  },
+  {
+   "word": "athaais",
+   "line": 15,
+   "start": 59.4,
+   "end": 59.91,
+   "startFrame": 3564,
+   "endFrame": 3595
+  },
+  {
+   "word": "hazaar",
+   "line": 15,
+   "start": 59.91,
+   "end": 60.135,
+   "startFrame": 3595,
+   "endFrame": 3608
+  },
+  {
+   "word": "rupaye",
+   "line": 15,
+   "start": 60.18,
+   "end": 60.465,
+   "startFrame": 3611,
+   "endFrame": 3628
+  },
+  {
+   "word": "lekin",
+   "line": 16,
+   "start": 61.11,
+   "end": 61.365,
+   "startFrame": 3667,
+   "endFrame": 3682
+  },
+  {
+   "word": "asli",
+   "line": 16,
+   "start": 61.56,
+   "end": 61.905,
+   "startFrame": 3694,
+   "endFrame": 3714
+  },
+  {
+   "word": "twist",
+   "line": 16,
+   "start": 61.95,
+   "end": 62.205,
+   "startFrame": 3717,
+   "endFrame": 3732
+  },
+  {
+   "word": "suno",
+   "line": 16,
+   "start": 62.31,
+   "end": 62.535,
+   "startFrame": 3739,
+   "endFrame": 3752
+  },
+  {
+   "word": "agar",
+   "line": 17,
+   "start": 63.09,
+   "end": 63.345,
+   "startFrame": 3785,
+   "endFrame": 3801
+  },
+  {
+   "word": "hall",
+   "line": 17,
+   "start": 63.42,
+   "end": 63.705,
+   "startFrame": 3805,
+   "endFrame": 3822
+  },
+  {
+   "word": "apni",
+   "line": 17,
+   "start": 63.78,
+   "end": 64.005,
+   "startFrame": 3827,
+   "endFrame": 3840
+  },
+  {
+   "word": "zameen",
+   "line": 17,
+   "start": 64.14,
+   "end": 64.485,
+   "startFrame": 3848,
+   "endFrame": 3869
+  },
+  {
+   "word": "par",
+   "line": 17,
+   "start": 64.53,
+   "end": 64.665,
+   "startFrame": 3872,
+   "endFrame": 3880
+  },
+  {
+   "word": "bana",
+   "line": 17,
+   "start": 64.71,
+   "end": 64.905,
+   "startFrame": 3883,
+   "endFrame": 3894
+  },
+  {
+   "word": "hai",
+   "line": 17,
+   "start": 64.98,
+   "end": 65.085,
+   "startFrame": 3899,
+   "endFrame": 3905
+  },
+  {
+   "word": "to",
+   "line": 17,
+   "start": 65.49,
+   "end": 65.57,
+   "startFrame": 3929,
+   "endFrame": 3934
+  },
+  {
+   "word": "maalik",
+   "line": 17,
+   "start": 65.67,
+   "end": 65.955,
+   "startFrame": 3940,
+   "endFrame": 3957
+  },
+  {
+   "word": "ko",
+   "line": 17,
+   "start": 66.03,
+   "end": 66.135,
+   "startFrame": 3962,
+   "endFrame": 3968
+  },
+  {
+   "word": "rent",
+   "line": 17,
+   "start": 66.24,
+   "end": 66.495,
+   "startFrame": 3974,
+   "endFrame": 3990
+  },
+  {
+   "word": "nahi",
+   "line": 17,
+   "start": 66.54,
+   "end": 66.735,
+   "startFrame": 3992,
+   "endFrame": 4004
+  },
+  {
+   "word": "dena",
+   "line": 17,
+   "start": 66.75,
+   "end": 66.975,
+   "startFrame": 4005,
+   "endFrame": 4018
+  },
+  {
+   "word": "pad",
+   "line": 17,
+   "start": 67.02,
+   "end": 67.125,
+   "startFrame": 4021,
+   "endFrame": 4028
+  },
+  {
+   "word": "sakta",
+   "line": 17,
+   "start": 67.17,
+   "end": 67.395,
+   "startFrame": 4030,
+   "endFrame": 4044
+  },
+  {
+   "word": "aur",
+   "line": 18,
+   "start": 67.96,
+   "end": 68.12,
+   "startFrame": 4078,
+   "endFrame": 4087
+  },
+  {
+   "word": "zameen",
+   "line": 18,
+   "start": 68.16,
+   "end": 68.475,
+   "startFrame": 4090,
+   "endFrame": 4108
+  },
+  {
+   "word": "ki",
+   "line": 18,
+   "start": 68.52,
+   "end": 68.625,
+   "startFrame": 4111,
+   "endFrame": 4118
+  },
+  {
+   "word": "keemat",
+   "line": 18,
+   "start": 68.7,
+   "end": 69.015,
+   "startFrame": 4122,
+   "endFrame": 4141
+  },
+  {
+   "word": "badhe",
+   "line": 18,
+   "start": 69.09,
+   "end": 69.315,
+   "startFrame": 4145,
+   "endFrame": 4159
+  },
+  {
+   "word": "to",
+   "line": 18,
+   "start": 69.69,
+   "end": 69.77,
+   "startFrame": 4181,
+   "endFrame": 4186
+  },
+  {
+   "word": "uski",
+   "line": 18,
+   "start": 69.84,
+   "end": 70.095,
+   "startFrame": 4190,
+   "endFrame": 4206
+  },
+  {
+   "word": "prope",
+   "line": 18,
+   "start": 70.11,
+   "end": 70.545,
+   "startFrame": 4207,
+   "endFrame": 4233
+  }
+ ]
+}
