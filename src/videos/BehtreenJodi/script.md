@@ -3,7 +3,7 @@
 Status: SCRIPT ONLY (2026-11-30). Waiting for the user's recording voice/behtreenjodi.mp3.
 Genre: EMOTIONAL STORY / reality check. **No puzzle, no A-D, no "answer in the next reel"** (user instruction). The 5 parts
 are kept; FINAL BODY = the payoff, CLIFFHANGER = the closing line + comment ask + follow.
-Voice language: Hinglish (Roman script), 112 words. Handle: **@rehanfact**. Look: HOUSE STYLE v2 (NOTES.md), warm home-verandah evening light.
+Voice language: Hinglish (Roman script), 108 words. Handle: **@rehanfact**. Look: HOUSE STYLE v2 (NOTES.md), warm home-verandah evening light.
 
 ## Reference study: refs/ref20.mp4 (27 s, 720x1280, live action, "Aaj ki sabse behtreen jodi ... #lovebirds")
 Whisper is still blocked and the reel has no captions, so what is SAID could not be understood; studied from 1 fps frames.
@@ -18,64 +18,64 @@ Because it shows real people, nothing of them is used (no look, no names, no lin
 "the best pair sees beyond appearance and limits", with our own cartoon characters, and treats disability with respect:
 the person who can't see is capable and successful, never the joke.
 
-## Our version (v3, user: "beti ne papa se poocha", improve the last line)
-Same face-to-face Q and A format as the reference, but the pair is now a **daughter (Pihu) and her Papa**, and the "behtreen
-jodi" she asks about is **Papa and Mummy**. Humour first (Papa's joke), then the emotional reveal, then a stronger last line.
-One narrator voice tells the dialogue. (v1 wedding story and v2 two-friends story are replaced.)
+## Our version (v4, user: "topic chappal hona chahiye" — the reference's "behtreen jodi" is a PAIR OF CHAPPALS)
+The rough phone read of the reference audio does contain "...jodi ... chappal ki...", so the reel's joke/insight is that the
+best "jodi" in the world is a pair of chappals. Our version keeps that idea, in the daughter-asks-Papa format the user asked
+for, with our own lines and examples, and ends on Papa linking it to him and Mummy, plus a stronger last line.
 
 ## Script with parts (for checking)
 **1 HOOK (0-3 s)**
-1. [curious] Beti ne papa se ek sawaal poocha, jawab sunkar aankhein bhar aayi.
+1. [curious] Beti ne papa se poocha, duniya ki sabse behtreen jodi kaunsi hai?
 
 **2 BODY**
-2. Pihu boli, papa, mummy itna daantti hain, aap chup kyun rehte ho?
-3. [playful] Papa hanse, pachchees saal se daant kha raha hoon, ab aadat hai.
-4. Pihu ne phir poocha, sach batao, mummy mein aisa kya dekha?
+2. Papa muskuraaye, aur apni purani chappal ki taraf ishara kiya.
+3. [playful] Pihu hansi, chappal? Papa bole, haan, dhyan se dekh.
+4. Dono ek jaisi nahi, ek left, ek right, phir bhi saath chalti hain.
 
 **3 RE-HOOK**
-5. [softly] Papa chup ho gaye, jab meri naukri gayi thi, sabne saath chhoda, usne nahi.
+5. [curious] Ek aage badhe, toh doosri jalti nahi, peeche se saath deti hai.
 
 **4 FINAL BODY (the payoff)**
-6. Kangan bech kar ghar chalaya, aur mujhe kabhi chhota nahi hone diya.
-7. Tabse samjha, uski daant mein bhi, meri fikar hoti hai.
+6. Ek toot jaye, toh doosri bhi kisi kaam ki nahi rehti.
+7. [softly] Aur dono milkar, kaanton aur kaanch se pairon ko bachati hain, bilkul main aur tumhari mummy.
 
 **5 CLIFFHANGER (closing line, improved; no puzzle)**
-8. Behtreen jodi woh nahi jo kabhi na lade, woh hai jo bure waqt mein haath aur kas ke pakad le.
-9. Mummy papa ko ye reel bhejo, follow karo @rehanfact!
+8. Behtreen jodi wahi, jo alag hokar bhi saath chale, aur ek doosre ko kabhi akela na chhode.
+9. Apni jodi ko tag karo, follow karo @rehanfact!
 
 ## Clean text for ElevenLabs
 ```
-[curious] Beti ne papa se ek sawaal poocha, jawab sunkar aankhein bhar aayi.
-Pihu boli, papa, mummy itna daantti hain, aap chup kyun rehte ho?
-[playful] Papa hanse, pachchees saal se daant kha raha hoon, ab aadat hai.
-Pihu ne phir poocha, sach batao, mummy mein aisa kya dekha?
-[softly] Papa chup ho gaye, jab meri naukri gayi thi, sabne saath chhoda, usne nahi.
-Kangan bech kar ghar chalaya, aur mujhe kabhi chhota nahi hone diya.
-Tabse samjha, uski daant mein bhi, meri fikar hoti hai.
-Behtreen jodi woh nahi jo kabhi na lade, woh hai jo bure waqt mein haath aur kas ke pakad le.
-Mummy papa ko ye reel bhejo, follow karo @rehanfact!
+[curious] Beti ne papa se poocha, duniya ki sabse behtreen jodi kaunsi hai?
+Papa muskuraaye, aur apni purani chappal ki taraf ishara kiya.
+[playful] Pihu hansi, chappal? Papa bole, haan, dhyan se dekh.
+Dono ek jaisi nahi, ek left, ek right, phir bhi saath chalti hain.
+[curious] Ek aage badhe, toh doosri jalti nahi, peeche se saath deti hai.
+Ek toot jaye, toh doosri bhi kisi kaam ki nahi rehti.
+[softly] Aur dono milkar, kaanton aur kaanch se pairon ko bachati hain, bilkul main aur tumhari mummy.
+Behtreen jodi wahi, jo alag hokar bhi saath chale, aur ek doosre ko kabhi akela na chhode.
+Apni jodi ko tag karo, follow karo @rehanfact!
 ```
 
 ## On-screen chips (Roman capitals, 2-4 words) + house-style v2 UI
 | Line | Chips |
 |---|---|
-| 1 | top banner `BETI KA EK SAWAAL,` / `PAPA KA JAWAB` from frame 0 |
-| 2 | name pills `PIHU` · `PAPA` · `CHUP KYUN RAHTE HO?` |
-| 3 | `25 SAAL KI AADAT!` (Papa laughs; Mummy in the kitchen door rolls her eyes, smiling) |
-| 4 | `MUMMY MEIN KYA DEKHA?` |
-| 5 | `NAUKRI GAYI THI` · flashback tint (warm sepia sheet) |
-| 6 | `KANGAN BECH DIYE` (Mummy hands her gold bangles over a counter) |
-| 7 | `DAANT = FIKAR` |
-| 8 | `LADNA NAHI,` / `HAATH PAKADNA` (Papa's and Mummy's hands clasp, close-up) |
-| 9 | `MUMMY PAPA KO BHEJO` · @rehanfact profile card, Follow tapped |
-Karaoke captions on every word, above the bottom 300 px.
+| 1 | top banner `DUNIYA KI SABSE` / `BEHTREEN JODI?` from frame 0 |
+| 2 | name pills `PIHU` · `PAPA` · close-up of an old pair of chappals, worn but polished |
+| 3 | `CHAPPAL?!` (Pihu laughs) |
+| 4 | `LEFT + RIGHT` · `ALAG, PHIR BHI SAATH` (the two chappals side by side, labels L and R) |
+| 5 | `AAGE-PEECHE, JALAN NAHI` (walking feet, one chappal steps ahead, the other follows) |
+| 6 | `EK TOOTI, DONO BEKAAR` (a strap snaps; the other chappal "slumps") |
+| 7 | `KAANTE, KAANCH` · `MAIN AUR MUMMY` (Mummy appears in the doorway, smiling) |
+| 8 | `SAATH CHALO,` / `AKELA NA CHHODO` |
+| 9 | `JODI KO TAG KARO` · @rehanfact profile card, Follow tapped |
+Karaoke captions on every word, above the bottom 300 px. The chappals get tiny cute faces (paper-cut eyes) so they can "act".
 
 ## Frame 0
-Evening on a home verandah: Papa (chunky, big head, grey temples, half-sleeve shirt, reading glasses on his head) on a plastic
-chair with tea; Pihu (17, ponytail, college bag) drops onto the step in front of him mid-question, phone in hand; through the
-door Mummy is visible in the kitchen with a ladle. Camera low and side-on to both faces, slow push-in. Banner `BETI KA EK
-SAWAAL, / PAPA KA JAWAB` on screen; a soft thump + kettle whistle + gentle guitar at 0 s.
+Evening verandah: Papa (chunky, grey temples, half-sleeve shirt) on a chair with tea; Pihu (17, ponytail) sits on the step
+asking; in the foreground at the door step, a big close-up of an old pair of blue-strap chappals, side by side. Camera low at
+chappal level, rack focus from the chappals up to the two faces. Banner `DUNIYA KI SABSE / BEHTREEN JODI?` on screen; a soft
+thump + kettle whistle + gentle guitar at 0 s.
 
 ## Meaning (no puzzle, so no secret answer)
-The best couple is not the one that never fights; it's the one that holds on tighter when times are bad. Mummy's scolding is
-her worry for Papa; Papa's silence is his respect for what she did when nobody else stayed.
+A pair of chappals: never identical, never jealous when one steps ahead, useless without each other, and together they keep the
+thorns and glass off your feet. That's the best jodi, and it's Papa and Mummy.

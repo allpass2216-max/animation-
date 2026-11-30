@@ -180,10 +180,10 @@
   cut-paper hills under a paper moon. `Sheet` = lighter sliver offset up-left (paper thickness) + the sheet with a soft
   feDropShadow on the sheet behind; concentric moon sheets, punched-out stars, scalloped pines, paper clouds, contact shadow
   on each landing, fibre texture (feTurbulence). 8 s, no voice. Not a reel yet; reusable if the user picks this style.
-- `BehtreenJodi` (src/videos/BehtreenJodi): SCRIPT v3 ONLY (2026-11-30), ref refs/ref20.mp4 (Q&A format only; audio not
-  understood, real people not used). User: "beti ne papa se poocha" + better last line. Pihu asks Papa why he stays quiet when
-  Mummy scolds ("25 saal ki aadat"), then what he saw in Mummy: when he lost his job she sold her bangles and kept the house.
-  Last line: "Behtreen jodi woh nahi jo kabhi na lade, woh hai jo bure waqt mein haath aur kas ke pakad le." NO PUZZLE. Style v2.
+- `BehtreenJodi` (src/videos/BehtreenJodi): SCRIPT v4 ONLY (2026-11-30), ref refs/ref20.mp4. MAIN TOPIC = CHAPPAL (the
+  ref's "behtreen jodi" is a pair of chappals). Pihu asks Papa the best jodi; Papa points at his old chappals: left/right but
+  together, no jealousy when one steps ahead, one breaks = both useless, together they guard the feet, "bilkul main aur tumhari
+  mummy". Last line: "Behtreen jodi wahi, jo alag hokar bhi saath chale, aur ek doosre ko kabhi akela na chhode." NO PUZZLE.
 - `OyoSecret` (src/videos/OyoSecret): FINAL DONE (2026-11-17). out/oyosecret_final.mp4: 36.1 s, -14.0 LUFS, TP -2.7 dBTP,
   watermark @rehanfact (public/watermark.png now = @rehanfact). Caption + pinned comment in post.md. Part 2: answer A.
   TOON experiment (round heads, stick limbs; composition `OyoSecretToon`, src/lib/ToonCharacter.tsx, src/lib/atmosphere.tsx,
